@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 1,
+  "latestVersionCode": 3032,
   "minVersionCode": 1,
-  "latestVersionName": "1.0.0",
-  "apkUrl": "",
-  "notes": "",
+  "latestVersionName": "3.0.32",
+  "apkUrl": "https://github.com/sovandey/SA-TV_Mobile_version_onlineplaylist/releases/download/v3.0.32/SA-TV.apk",
+  "notes": "v3: SA TV watermark",
   "autoSources": true,
   "blocked": []
 }
