@@ -130,3 +130,8 @@ Note: Android-e "unknown source" install-er permission user ke dite hobe (protho
 - Prothom bar "Install unknown apps" allow korte bolbe (Android-er niyom, eriye jawa jay na). Allow kore Back chepe abar "Update now" chaao.
 - "App not installed as package conflicts" mane: ager app ar notun APK **alada signing key** diye sign kora. Ager build gulo debug key (protibar notun) diye hoyechhilo, ekhon permanent key. Ei **ek bar** purano app uninstall kore notun APK install korte hobe. Tarpor theke sob update thik thak install hobe, karon key ekhon sobsomoy ek.
 - Check: Actions log-e "Using your permanent signing key." likha thaka chai. "KEYSTORE_BASE64 secret not set" warning ashle secret set nei, update install hobe na.
+
+## 11. Version 3 (notun)
+- App ekhon **v3.0.N** (versionCode = 3000 + N). v2 ba tar age-r app-e update dialog ashbe.
+- Video te "SA TV" watermark (chhoto logo + likha) dan upor kone. Controls dekhale lukiye jay, PiP te chhoto hoye thake. Radio te dekhay na.
+- Push korar niyom: file replace -> commit -> Actions -> Run workflow -> publish tick, notes e "v3: SA TV watermark".

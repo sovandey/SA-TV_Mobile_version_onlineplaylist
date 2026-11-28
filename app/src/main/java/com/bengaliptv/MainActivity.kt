@@ -1249,6 +1249,13 @@ private fun LivePlayerScreen(
             if (isRadio) RadioArt(current.name, playing)
             else VideoSurface(exoPlayer, fitMode, videoRatio, Modifier.fillMaxSize())
 
+            if (!isRadio) {
+                SaTvWatermark(
+                    Modifier.align(Alignment.TopEnd).padding(top = if (landscape) 14.dp else 8.dp, end = if (landscape) 20.dp else 10.dp),
+                    visible = !controlsVisible && errorText == null
+                )
+            }
+
             if (buffering && errorText == null) {
                 CircularProgressIndicator(Modifier.align(Alignment.Center).size(46.dp), color = Accent)
             }
@@ -1462,6 +1469,7 @@ private fun LivePlayerScreen(
         Box(Modifier.fillMaxSize().background(Color.Black)) {
             if (isRadio) RadioArt(current.name, playing)
             else VideoSurface(exoPlayer, 0, videoRatio, Modifier.fillMaxSize())
+            if (!isRadio) SaTvWatermark(Modifier.align(Alignment.TopEnd).padding(6.dp), visible = true, compact = true)
         }
         return
     }
@@ -1504,6 +1512,32 @@ private fun LivePlayerScreen(
                 item { Spacer(Modifier.navigationBarsPadding().height(12.dp)) }
             }
         }
+    }
+}
+
+/** "SA TV" brand mark shown on top of the video (hidden while the controls are on screen). */
+@Composable
+private fun SaTvWatermark(modifier: Modifier = Modifier, visible: Boolean, compact: Boolean = false) {
+    val a by animateFloatAsState(targetValue = if (visible) 0.7f else 0f, label = "wm")
+    if (a <= 0.01f) return
+    Row(
+        modifier.graphicsLayer { alpha = a }
+            .clip(RoundedCornerShape(50))
+            .background(Color(0x55000000))
+            .padding(start = 4.dp, end = if (compact) 8.dp else 12.dp, top = 3.dp, bottom = 3.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Image(
+            painter = painterResource(id = R.drawable.satv_logo),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.size(if (compact) 16.dp else 24.dp).clip(CircleShape)
+        )
+        Spacer(Modifier.width(if (compact) 4.dp else 6.dp))
+        Text(
+            "SA TV", color = Color.White, fontWeight = FontWeight.Bold,
+            fontSize = if (compact) 9.sp else 13.sp, letterSpacing = 1.sp
+        )
     }
 }
 
