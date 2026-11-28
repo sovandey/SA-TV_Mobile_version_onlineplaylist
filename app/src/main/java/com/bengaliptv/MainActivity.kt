@@ -346,6 +346,8 @@ private fun SATVApp(bundled: List<Channel>) {
 @Composable
 private fun UpdateDialog(cfg: RemoteConfig, force: Boolean, onLater: () -> Unit) {
     val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var progress by remember { mutableStateOf(-1) }
     AlertDialog(
         onDismissRequest = { if (!force) onLater() },
         properties = DialogProperties(dismissOnBackPress = !force, dismissOnClickOutside = !force),
@@ -357,25 +359,31 @@ private fun UpdateDialog(cfg: RemoteConfig, force: Boolean, onLater: () -> Unit)
                     if (cfg.latestVersionName.isNotBlank()) append(" (v${cfg.latestVersionName})")
                     append(" is ready.")
                     if (cfg.notes.isNotBlank()) append("\n\n${cfg.notes}")
-                    if (cfg.apkUrl.isNotBlank()) append("\n\nDownload link:\n${cfg.apkUrl}")
                     if (force) append("\n\nPlease update to keep watching.")
                 }
             )
         },
         confirmButton = {
-            TextButton(onClick = {
-                if (cfg.apkUrl.isNotBlank()) {
+            TextButton(enabled = progress < 0, onClick = {
+                if (cfg.apkUrl.isBlank()) return@TextButton
+                progress = 0
+                scope.launch {
                     try {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(cfg.apkUrl)))
+                        val apk = Updater.download(context, cfg.apkUrl) { progress = it }
+                        progress = -1
+                        if (!Updater.install(context, apk)) {
+                            Toast.makeText(context, "Allow \"Install unknown apps\" for SA-TV, press Back, then tap Update now again.", Toast.LENGTH_LONG).show()
+                        }
                     } catch (e: Exception) {
-                        Toast.makeText(
-                            context,
-                            "No browser found. On Android TV open the Downloader app and type:\n${cfg.apkUrl}",
-                            Toast.LENGTH_LONG
-                        ).show()
+                        progress = -1
+                        try {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(cfg.apkUrl)))
+                        } catch (e2: Exception) {
+                            Toast.makeText(context, "Download failed. Open this link in a browser / Downloader app:\n${cfg.apkUrl}", Toast.LENGTH_LONG).show()
+                        }
                     }
                 }
-            }) { Text("Update now") }
+            }) { Text(if (progress >= 0) "Downloading $progress%" else "Update now") }
         },
         dismissButton = {
             if (!force) TextButton(onClick = onLater) { Text("Later") }

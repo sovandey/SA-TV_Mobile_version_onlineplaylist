@@ -124,3 +124,9 @@ Note: Android-e "unknown source" install-er permission user ke dite hobe (protho
 - Notun v2 APK sorasori install korle ar update dekhabe na (karon ota-i latest).
 - Logo: adaptive full-bleed icon + Android 12 splash er logo/background fix kora hoyeche.
 - TV te Back chaple sorasori channel list e fire jay.
+
+## 10. In-app update + "package conflict" (notun)
+- "Update now" chaple ekhon app-er bhetorei APK download hoy (percent dekhay), tarpor installer nijei khule. Browser lage na.
+- Prothom bar "Install unknown apps" allow korte bolbe (Android-er niyom, eriye jawa jay na). Allow kore Back chepe abar "Update now" chaao.
+- "App not installed as package conflicts" mane: ager app ar notun APK **alada signing key** diye sign kora. Ager build gulo debug key (protibar notun) diye hoyechhilo, ekhon permanent key. Ei **ek bar** purano app uninstall kore notun APK install korte hobe. Tarpor theke sob update thik thak install hobe, karon key ekhon sobsomoy ek.
+- Check: Actions log-e "Using your permanent signing key." likha thaka chai. "KEYSTORE_BASE64 secret not set" warning ashle secret set nei, update install hobe na.
