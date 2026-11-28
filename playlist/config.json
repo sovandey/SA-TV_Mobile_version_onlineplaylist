@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 1,
+  "latestVersionCode": 2027,
   "minVersionCode": 1,
-  "latestVersionName": "1.0.0",
-  "apkUrl": "",
-  "notes": "",
+  "latestVersionName": "2.0.27",
+  "apkUrl": "https://github.com/sovandey/SA-TV_Mobile_version_onlineplaylist/releases/download/v2.0.27/SA-TV.apk",
+  "notes": "This is a test update for all",
   "autoSources": true,
   "blocked": []
 }
