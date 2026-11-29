@@ -1,0 +1,120 @@
+## SA-TV: wanted channels added - 2026-11-29 14:55 UTC
+
+- Wanted: **106**
+- Added, link tested and works: **0**
+- Added but NOT verified (include_unverified): **0**
+- Already in the playlist (skipped): **2**
+- Skipped, its only link is already used by another channel: **0**
+- Link found but no link works from the test server (not added): **0**
+- No link found in iptv-org (not added): **104**
+- Exact duplicate lines removed: **0**
+
+### Already in the playlist
+- News 24
+- DD National HD
+
+### No link found
+- Aaj Tak
+- Aaj Tak HD
+- ABP News
+- APN News
+- Bharat 24
+- Bharat Express
+- CNBC Awaaz
+- DD News
+- DD News HD
+- Good News Today
+- India News
+- India TV
+- Jantantra
+- Live Times
+- NDTV India
+- News Nation
+- News 1 India
+- Republic Bharat
+- Sansad TV 1
+- Sansad TV 1 HD
+- Sansad TV 2
+- Sansad TV 2 HD
+- Sudarshan News
+- TV9 Bharatvarsh
+- Times Now Navbharat
+- Times Now Navbharat HD
+- Zee Bharat
+- Zee Business
+- Zee News
+- Zee News HD
+- ET Now Swadesh
+- Anjan TV
+- Anmol TV
+- Big Magic
+- Colors
+- Colors HD
+- Colors Rishtey
+- Dangal
+- Dangal 2
+- DD National
+- EPIC Bharat
+- EPIC Parivar
+- &TV
+- &TV HD
+- Shemaroo TV
+- Shemaroo Umang
+- Sony Pal
+- Sony Entertainment Television
+- Sony Entertainment Television HD
+- Sony SAB
+- Sony SAB HD
+- Star Bharat
+- Star Bharat HD
+- Star Plus
+- Star Plus HD
+- Star Utsav
+- Sun Neo
+- Sun Neo HD
+- Zee TV
+- Zee TV HD
+- ALL Time MOVIES
+- Action Cinema
+- Anmol Cinema
+- B4U Kadak
+- B4U Movies
+- Colors Cineplex
+- Colors Cineplex HD
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
+- Goldmines
+- Goldmines Movies
+- Manoranjan TV
+- Shemaroo Josh
+- Shemaroo Bollywood
+- Sony MAX
+- Sony MAX HD
+- Sony MAX 2
+- Sony MAX 1
+- Sony Wah
+- Star Gold
+- Star Gold HD
+- Star Gold 2
+- Star Gold 2 HD
+- Star Gold Select
+- Star Gold Select HD
+- Star Gold Romance
+- Star Gold Thrills
+- Star Utsav Movies
+- Zee Bollywood
+- Zee Cinema
+- Zee Cinema HD
+- &pictures
+- &pictures HD
+- &Xplor HD
+- 9XM
+- B4U Music
+- EPIC Music
+- Mastiii
+- MTV
+- MTV HD
+- MTV Beats
+- Showbox
+- Zing
+- Zoom
