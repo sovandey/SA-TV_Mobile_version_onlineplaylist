@@ -1,9 +1,9 @@
-## SA-TV channel check - 2026-11-28 23:16 UTC
+## SA-TV channel check - 2026-11-29 05:17 UTC
 
-- Working links: **100 / 132**
+- Working links: **99 / 132**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **31**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **33**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -23,8 +23,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Jonmobhumi TV
+- ME TV
 - Nagorik TV
 - NAN TV
+- News 21 Bangla TV
 - RTV
 - Star News
 - Sony Sports Ten 1
