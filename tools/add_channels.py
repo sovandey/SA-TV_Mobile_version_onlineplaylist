@@ -24,10 +24,21 @@ import check_channels as cc
 
 WANTED_FILE = os.environ.get("WANTED_FILE", "tools/wanted_hindi.txt")
 ADDED_FILE = os.environ.get("ADDED_FILE", "playlist/ADDED.md")
+SOURCES_FILE = os.environ.get("SOURCES_FILE", "tools/sources.txt")
 GROUP = os.environ.get("ADD_GROUP", "Hindi")
 LANG_CODE = os.environ.get("ADD_LANG", "hin")
 INCLUDE_UNVERIFIED = os.environ.get("INCLUDE_UNVERIFIED", "false").strip().lower() == "true"
 MAX_ADD = 2
+
+
+def clean(name):
+    """iptv-org names look like 'Aaj Tak (1080p) [Not 24/7]': drop the (..) and [..] parts."""
+    return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", name)).strip()
+
+
+def quality(raw_name):
+    m = re.search(r"(\d{3,4})p", raw_name)
+    return int(m.group(1)) if m else 0
 
 
 def key(name):
@@ -50,16 +61,30 @@ def read_wanted():
     return out
 
 
+def read_sources():
+    try:
+        lines = open(SOURCES_FILE, encoding="utf-8").read().splitlines()
+    except OSError:
+        return [cc.INDEX_URL]
+    return [l.strip() for l in lines if l.strip() and not l.strip().startswith("#")]
+
+
 def build_pool():
-    """{exact key: [(url, extinf)]} and {nohd key: [...]}, Hindi list first, Indian index entries after."""
+    """{exact key: [(url, extinf, quality)]} and {nohd key: [...]} from iptv-org's Hindi list first,
+    then every URL in tools/sources.txt (the big iptv-org index is used for Indian channels only)."""
     texts = []
     lang_file = os.path.join(cc.LANG_DIR, LANG_CODE + ".m3u") if cc.LANG_DIR else ""
     texts.append((cc._fetch(cc.LANG_URL.format(code=LANG_CODE), lang_file), False))
-    try:
-        texts.append((cc._fetch(cc.INDEX_URL, cc.INDEX_FILE), True))
-    except Exception as e:
-        print("full iptv-org index not reachable (only the Hindi list is used):", e)
-    exact, nohd = {}, {}
+    for src in read_sources():
+        try:
+            if src.startswith("file:"):  # only for offline tests
+                text = open(src[5:], encoding="utf-8").read()
+            else:
+                text = cc._fetch(src)
+            texts.append((text, src.rstrip("/").endswith("/index.m3u")))
+        except Exception as e:
+            print("source not reachable, skipped:", src, e)
+    exact, nohd, names = {}, {}, []
     for text, only_india in texts:
         for extinf, url in cc._scan(text):
             if "," not in extinf:
@@ -68,18 +93,26 @@ def build_pool():
             tid = (m.group(1) if m else "").split("@")[0].lower()
             if only_india and not tid.endswith(".in"):
                 continue  # the big index is only a fallback and only for Indian channels
-            nm = extinf.rsplit(",", 1)[1].strip()
-            exact.setdefault(key(nm), []).append((url, extinf))
-            nohd.setdefault(key_nohd(nm), []).append((url, extinf))
-    return exact, nohd
+            raw = extinf.rsplit(",", 1)[1].strip()
+            nm = clean(raw)
+            names.append(nm)
+            q = quality(raw)
+            feed = (m.group(1).split("@")[1].lower() if m and "@" in m.group(1) else "")
+            # iptv-org marks HD streams with tvg-id "...@HD": register them as "<name> HD"
+            exact_key = key(nm + " HD") if feed == "hd" and not re.search(r"\bhd\b", nm.lower()) else key(nm)
+            exact.setdefault(exact_key, []).append((url, extinf, q))
+            nohd.setdefault(key_nohd(nm), []).append((url, extinf, q))
+    return exact, nohd, names
 
 
 def candidates_for(name, exact, nohd, known_urls):
     found = list(exact.get(key(name), []))
     if not found and not re.search(r"\bhd\b", name.lower()):
         found = list(nohd.get(key_nohd(name), []))  # plain name wanted: any quality will do
+    # an "X HD" name is only matched by a real HD entry, so SD and HD never get mixed up
+    found.sort(key=lambda t: -t[2])  # best quality first
     out, seen = [], set()
-    for url, extinf in found:
+    for url, extinf, _q in found:
         if url not in known_urls and url not in seen:
             seen.add(url)
             out.append((url, extinf))
@@ -114,7 +147,7 @@ def main():
         print("playlist empty - nothing to do")
         return 1
     try:
-        exact, nohd = build_pool()
+        exact, nohd, pool_names = build_pool()
     except Exception as e:
         print("iptv-org Hindi list not reachable - nothing changed:", e)
         return 1
@@ -194,6 +227,17 @@ def main():
             print("Safety check failed - playlist NOT changed.")
             return 1
 
+    similar = {}
+    for w in notfound:
+        kw = key_nohd(w)
+        hits = []
+        for pn in pool_names:
+            kp = key_nohd(pn)
+            if len(kw) >= 4 and len(kp) >= 4 and (kw in kp or kp in kw) and pn not in hits:
+                hits.append(pn)
+        if hits:
+            similar[w] = hits[:3]
+
     # 4) report
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
     rep = [f"## SA-TV: wanted channels added - {stamp}", "",
@@ -212,6 +256,11 @@ def main():
                          ("No link found", notfound), ("Duplicate lines removed", removed)):
         if names:
             rep += [f"### {title}"] + [f"- {n}" for n in names] + [""]
+    if similar:
+        rep += ["### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)"]
+        rep += [f"- {w}  ->  {', '.join(v)}" for w, v in similar.items()] + [""]
+    rep += ["### Debug", f"- iptv-org names read: **{len(pool_names)}**",
+            "- first names: " + ", ".join(pool_names[:12]), ""]
     text = "\n".join(rep)
     open(ADDED_FILE, "w", encoding="utf-8").write(text)
     print(text)

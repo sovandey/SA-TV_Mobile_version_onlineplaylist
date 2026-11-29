@@ -1,0 +1,5 @@
+# Extra places to look for channel links (one URL per line). The tool searches ALL of them,
+# matches the channel NAME exactly, TESTS every link and adds only what works.
+# iptv-org Hindi list is always used first (see ADD_LANG in tools/add_channels.py).
+https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u
+https://iptv-org.github.io/iptv/index.m3u

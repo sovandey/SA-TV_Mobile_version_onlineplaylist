@@ -112,7 +112,8 @@ def parse(path):
 
 
 def norm_name(n):
-    # only quality words are dropped; "bangla", "tv", "news" ... stay, they tell channels apart
+    # (1080p) / [Not 24/7] tags and quality words are dropped; "bangla", "tv", "news" ... stay
+    n = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", n)
     n = re.sub(r"\b(hd|sd|fhd|uhd)\b", " ", n.lower())
     return re.sub(r"[^a-z0-9]+", "", n)
 

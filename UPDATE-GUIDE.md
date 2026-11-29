@@ -161,3 +161,16 @@ Notun channel list `tools/wanted_hindi.txt` e ache (106 ta naam, ekta line e ekt
 - HD ar non-HD alada. "Aaj Tak HD" er HD link na thakle seta add hoy na (SD link ta "Aaj Tak" e jabe).
 - GitHub server USA te, tai India-only link test e fail dekhate pare. Oi channel gulor jonno workflow chalate **include_unverified** tick dao. Tokhon shobcheye bhalo link ta add hobe kintu ADDED.md te "not verified" lekha thakbe, tumi phone/TV te dekhe nio.
 - Playlist change e notun APK lage na.
+
+## 15. Fixed17: Hindi channel add bug fix
+- Fixed16 e "No link found" asto, karon iptv-org channel er naam `Aaj Tak (1080p) [Not 24/7]` er moto lekha, ar tool `(1080p)` bad dito na. Ekhon `(...)` ar `[...]` ongsho bad diye naam milay (`tools/add_channels.py` ar `tools/check_channels.py` duto-te).
+- "X HD" chaile iptv-org er 720p/1080p link o nibe. Plain naam chaile shobcheye bhalo quality age.
+- `playlist/ADDED.md` e ekhon "Similar names found in iptv-org" ar "Debug" section ashe. Kono channel na pele eder dekhe `tools/wanted_hindi.txt` e naam thik koro, tarpor abar workflow chalao.
+- Shudhu 2 ta file replace korlei hoy: `tools/add_channels.py` ar `tools/check_channels.py`. Notun APK lagbe na.
+
+## 16. Fixed18: extra source list (tools/sources.txt)
+- `tools/sources.txt` e jei URL gulo thake, add-channels tool sob gulo te channel khuje. Ekhon ache: `gnaidu05/iptv india-active.m3u` ar `iptv-org index.m3u` (shudhu Indian channel). iptv-org Hindi list ager moto shobar age dekha hoy.
+- Notun playlist source jora dite oi file e ekta line e raw `.m3u` URL boshao (`#` diye shuru hole comment). GitHub repo page URL (`github.com/...`) cholbe na, raw `.m3u` file URL lagbe.
+- HD ar non-HD alada: "X HD" shudhu asol HD entry (iptv-org e `@HD`) pele add hoy. HD na pele "Similar names" e dekhabe.
+- Je entry te alada header/referrer lage (`#EXTVLCOPT` line thake), oigulo bad dewa hoy, karon app oi header pathay na.
+- Bengali/Bangladesh er source (`ben.m3u`, BDIX list) Hindi list er jonno na, oi gulo Bengali/Bangladesh channel er jonno pore kaje lagbe.
