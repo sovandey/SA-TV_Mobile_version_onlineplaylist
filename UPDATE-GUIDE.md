@@ -135,3 +135,13 @@ Note: Android-e "unknown source" install-er permission user ke dite hobe (protho
 - App ekhon **v3.0.N** (versionCode = 3000 + N). v2 ba tar age-r app-e update dialog ashbe.
 - Video te "SA TV" watermark (chhoto logo + likha) dan upor kone. Controls dekhale lukiye jay, PiP te chhoto hoye thake. Radio te dekhay na.
 - Push korar niyom: file replace -> commit -> Actions -> Run workflow -> publish tick, notes e "v3: SA TV watermark".
+
+## 12. Playlist agent (notun)
+`Actions -> "Playlist agent (check + auto-update)"` protibar 3 ghontay nijei chale (ba Run workflow diye ekhoni chalao). Kaj:
+1. `playlist/channels.m3u` er sob link test kore (HLS manifest + prothom segment).
+2. Kono channel er **sob** link fail korle iptv-org index theke (tvg-id, na thakle channel er naam diye) notun link khuje. Prottek candidate **age test hoy**, shudhu je gulo sotti chole segulo-i max 2 ta jora hoy (notun link age, tomar purano link backup hishebe thake).
+3. Save er age safety check: kono channel hariyeche ki na, file thik ache ki na. Thik na hole kichu change hoy na.
+4. Sob link fail hole (runner block) kichu likhe na. Kono link/channel **delete hoy na** (GitHub server USA te, India-only stream USA theke fail dekhay).
+5. `playlist/STATUS.md` te dekhay kon channel ekhono fail. Oi gulo tumi dekhe remove/replace koro.
+- Playlist change e notun APK lage na. App khulle/Reload chaple notun playlist ashe.
+- Eta AI model noy, ekta automatic script (kono API key/khoroch nei).
