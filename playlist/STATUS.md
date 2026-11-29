@@ -1,12 +1,12 @@
-## SA-TV channel check - 2026-11-29 13:46 UTC
+## SA-TV channel check - 2026-11-29 19:38 UTC
 
-- Working links: **99 / 132**
+- Working links: **153 / 199**
 - Replaced automatically: **1**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **32**
+- Still failing from the test server: **45**
 
 ### Replaced automatically
-- R Plus
+- Matri Bhumi TV
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -17,6 +17,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV National
 - BTV News
 - Channel 24
+- Channel I
 - Deepto TV
 - Ekhon TV
 - Enter TV
@@ -43,3 +44,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 5 HD
 - RED FM 93.5
 - Friends FM 91.9
+- Republic Bharat
+- ET Now Swadesh
+- Colors Rishtey
+- DD National
+- Sony Pal
+- Star Utsav
+- ALL Time MOVIES
+- Colors Cineplex
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
+- Sony Wah
+- Star Utsav Movies
