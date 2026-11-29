@@ -62,8 +62,11 @@ jobs:
       - name: Build APK
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          VERSION_CODE: ${{ github.run_number }}
+          RUN: ${{ github.run_number }}
+          VERSION_OFFSET: ${{ vars.VERSION_OFFSET }}
         run: |
+          # build number = run number + optional offset (repo variable VERSION_OFFSET), so a moved repo never goes backwards
+          export VERSION_CODE=$(( ${VERSION_OFFSET:-0} + RUN ))
           gradle --no-daemon :app:assembleRelease
           cp app/build/outputs/apk/release/app-release.apk SA-TV.apk
 
@@ -82,10 +85,12 @@ jobs:
           NOTES: ${{ inputs.notes }}
           REPO: ${{ github.repository }}
           RUN: ${{ github.run_number }}
+          VERSION_OFFSET: ${{ vars.VERSION_OFFSET }}
         run: |
-          TAG="v3.0.$RUN"
+          N=$(( ${VERSION_OFFSET:-0} + RUN ))
+          TAG="v3.0.$N"
           gh release create "$TAG" SA-TV.apk --title "SA-TV $TAG" --notes "${NOTES:-SA-TV update}"
-          python3 tools/update_config.py "$((3000 + RUN))" "$TAG" "$REPO" "$NOTES"
+          python3 tools/update_config.py "$((3000 + N))" "$TAG" "$REPO" "$NOTES"
           git config user.name "satv-bot"
           git config user.email "satv-bot@users.noreply.github.com"
           git add playlist/config.json
