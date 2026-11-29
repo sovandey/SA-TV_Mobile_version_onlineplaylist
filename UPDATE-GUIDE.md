@@ -151,3 +151,13 @@ Note: Android-e "unknown source" install-er permission user ke dite hobe (protho
 - `playlist/STATUS.md` ekhon shudhu tokhon-i change hoy jokhon asol result badle (ager moto prottek 3 ghontay commit hoy na).
 - **Version offset**: repo notun account e nile GitHub er run number 1 theke shuru hoy, tokhon versionCode ager theke choto hoye update atke jay. Eta thik korte repo te `Settings -> Secrets and variables -> Actions -> Variables` e `VERSION_OFFSET` naam e ekta variable banao. Value = ager repo te shesh release er run number (ba tar cheye boro). Build number = offset + run number. Variable na dile 0 dhora hoy.
 - App: `PlaylistMonitorWorker` (6 ghontay phone e shudhu data nosto korto) ar 3 ta unused class delete hoyeche. Video TextureView leak fix. Phone e hardware Back ar gesture Back ekoi kaj kore. Update link khali thakle toast dekhay.
+
+## 14. Hindi channels add korar tool (Fixed16)
+Notun channel list `tools/wanted_hindi.txt` e ache (106 ta naam, ekta line e ekta). Naam bodlate/bariye nite ei file edit koro.
+1. Actions -> **"Add wanted channels (tested links only)"** -> Run workflow.
+2. Tool iptv-org er Hindi list theke **hubohu same naam** diye channel khuje, prottek link **test kore** (HLS manifest + prothom segment). Shudhu je link chole segulo `playlist/channels.m3u` e `Hindi` group e jora hoy (max 2 ta: prothom link + backup).
+3. Je channel playlist e already ache, seta abar add hoy na. Same channel naam + same link duibar thakle ekta rekhe baki ta delete hoy. Tomar onno kono channel delete hoy na.
+4. `playlist/ADDED.md` e dekhabe: ki add holo, ki already chilo, ki khuje paoa jay ni, ki link test e fail korlo.
+- HD ar non-HD alada. "Aaj Tak HD" er HD link na thakle seta add hoy na (SD link ta "Aaj Tak" e jabe).
+- GitHub server USA te, tai India-only link test e fail dekhate pare. Oi channel gulor jonno workflow chalate **include_unverified** tick dao. Tokhon shobcheye bhalo link ta add hobe kintu ADDED.md te "not verified" lekha thakbe, tumi phone/TV te dekhe nio.
+- Playlist change e notun APK lage na.
