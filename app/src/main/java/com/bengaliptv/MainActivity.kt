@@ -102,14 +102,12 @@ import androidx.media3.session.SessionToken
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.ui.AspectRatioFrameLayout
-import androidx.work.*
 import coil.compose.SubcomposeAsyncImage
 import coil.request.ImageRequest
 import com.bengaliptv.data.Channel
 import com.bengaliptv.data.M3uParser
 import com.bengaliptv.data.PlaylistSource
 import com.bengaliptv.data.RemoteSources
-import com.bengaliptv.work.PlaylistMonitorWorker
 import com.bengaliptv.data.RemoteConfig
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -172,12 +170,6 @@ class MainActivity : ComponentActivity() {
             window.attributes = lp
         }
 
-        val request = PeriodicWorkRequestBuilder<PlaylistMonitorWorker>(6, TimeUnit.HOURS)
-            .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
-            .build()
-        WorkManager.getInstance(this).enqueueUniquePeriodicWork(
-            "satv_playlist_monitor", ExistingPeriodicWorkPolicy.KEEP, request
-        )
         val base = loadBundled()
         setContent { SATVApp(base) }
     }
@@ -365,7 +357,10 @@ private fun UpdateDialog(cfg: RemoteConfig, force: Boolean, onLater: () -> Unit)
         },
         confirmButton = {
             TextButton(enabled = progress < 0, onClick = {
-                if (cfg.apkUrl.isBlank()) return@TextButton
+                if (cfg.apkUrl.isBlank()) {
+                    Toast.makeText(context, "Update link is not set yet. Try again later.", Toast.LENGTH_LONG).show()
+                    return@TextButton
+                }
                 progress = 0
                 scope.launch {
                     try {
@@ -1093,7 +1088,7 @@ private fun LivePlayerScreen(
         when (code) {
             // Back on the remote: straight to the channel list
             KeyEvent.KEYCODE_BACK, KeyEvent.KEYCODE_ESCAPE ->
-                if (inPipMode || qualityOpen) false
+                if (!isTv || inPipMode || qualityOpen) false
                 else if (locked) { lockHint = true; lockTick++; true }
                 else { backNow.value(); true }
             KeyEvent.KEYCODE_DPAD_UP, KeyEvent.KEYCODE_CHANNEL_UP, KeyEvent.KEYCODE_MEDIA_NEXT ->
@@ -1567,6 +1562,10 @@ private fun VideoSurface(player: ExoPlayer, fitMode: Int, ratio: Float, modifier
                 )
             )
             holder
+        },
+        onRelease = { holder ->
+            val tv = (holder.getChildAt(0) as? AspectRatioFrameLayout)?.getChildAt(0) as? android.view.TextureView
+            if (tv != null) player.clearVideoTextureView(tv)
         },
         update = { holder ->
             val frame = holder.getChildAt(0) as AspectRatioFrameLayout

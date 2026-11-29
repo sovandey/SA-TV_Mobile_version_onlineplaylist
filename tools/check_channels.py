@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """
-SA-TV channel checker (runs on GitHub Actions every 6 hours, or when someone reports a broken channel).
+SA-TV channel checker (runs on GitHub Actions every 3 hours, or when someone reports a broken channel).
 
 What it does for playlist/channels.m3u:
   * tests every link (HLS playlist + first segment, or a few bytes of an audio stream)
   * working links are moved first, so the app tries them first
-  * if EVERY link of a channel fails, it looks for replacements in the public iptv-org index
-    (same tvg-id, otherwise the same channel name), TESTS each candidate, and only adds the ones that
-    really play, as the first links (old links are kept as backups)
+  * if EVERY link of a channel fails, it looks for replacements in the public iptv-org lists:
+      - same tvg-id (exact same channel), or
+      - same channel name, but ONLY inside the list of the channel's own language (Bengali channels are
+        matched only against iptv-org's Bengali list, Hindi only against the Hindi list), so
+        "Colors Bangla" can never be replaced by the Hindi "Colors".
+      FM Radio is never touched (iptv-org has no radio). Sports/Kids are matched by tvg-id only.
+    Each candidate is TESTED, and only the ones that really play are added as the first links
+    (old links are kept as backups)
   * before saving it checks the new playlist: no channel lost, every entry well-formed
   * writes playlist/STATUS.md (+ report.md) so you can see which channels still fail
 
@@ -29,6 +34,9 @@ REPORT = os.environ.get("REPORT_FILE", "report.md")
 INDEX_URL = os.environ.get("INDEX_URL", "https://iptv-org.github.io/iptv/index.m3u")
 MAX_ADD = 2            # at most this many NEW links are added per broken channel
 INDEX_FILE = os.environ.get("INDEX_FILE", "")  # only for offline tests
+LANG_URL = os.environ.get("LANG_URL", "https://iptv-org.github.io/iptv/languages/{code}.m3u")
+LANG_DIR = os.environ.get("LANG_DIR", "")      # only for offline tests: folder with <code>.m3u
+GROUP_LANG = {"indian bengali": "ben", "bangladesh": "ben", "hindi": "hin"}
 UA = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
 
 
@@ -104,36 +112,63 @@ def parse(path):
 
 
 def norm_name(n):
-    n = re.sub(r"\b(hd|sd|fhd|uhd|tv|channel|live|bangla)\b", " ", n.lower())
+    # only quality words are dropped; "bangla", "tv", "news" ... stay, they tell channels apart
+    n = re.sub(r"\b(hd|sd|fhd|uhd)\b", " ", n.lower())
     return re.sub(r"[^a-z0-9]+", "", n)
 
 
-def load_index():
-    """Returns (by_id, by_name): candidate stream urls from the public iptv-org index."""
-    try:
-        if INDEX_FILE:
-            text = open(INDEX_FILE, encoding="utf-8").read()
-        else:
-            req = urllib.request.Request(INDEX_URL, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                text = r.read().decode("utf-8", "ignore")
-    except Exception as e:
-        print("iptv-org index not reachable:", e)
-        return {}, {}
-    by_id, by_name, lines = {}, {}, text.splitlines()
+def _fetch(url, local_file=""):
+    if local_file:
+        return open(local_file, encoding="utf-8").read()
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def _scan(text):
+    """Yields (extinf line, url) pairs of an m3u text."""
+    lines = text.splitlines()
     for i, l in enumerate(lines):
         if l.startswith("#EXTINF") and i + 1 < len(lines):
             u = lines[i + 1].strip()
-            if not u.startswith("http"):
-                continue
-            m = re.search(r'tvg-id="([^"]+)"', l)
-            if m:
-                by_id.setdefault(m.group(1).split("@")[0].lower(), []).append(u)
+            if u.startswith("http"):
+                yield l, u
+
+
+def load_index():
+    """Returns {tvg-id: [urls]} from the full public iptv-org index (exact same channel only)."""
+    try:
+        text = _fetch(INDEX_URL, INDEX_FILE)
+    except Exception as e:
+        print("iptv-org index not reachable:", e)
+        return {}
+    by_id = {}
+    for l, u in _scan(text):
+        m = re.search(r'tvg-id="([^"]+)"', l)
+        if m:
+            by_id.setdefault(m.group(1).split("@")[0].lower(), []).append(u)
+    return by_id
+
+
+_lang_cache = {}
+
+
+def load_lang(code):
+    """Returns {normalized name: [urls]} from iptv-org's list of ONE language."""
+    if code in _lang_cache:
+        return _lang_cache[code]
+    by_name = {}
+    try:
+        text = _fetch(LANG_URL.format(code=code), os.path.join(LANG_DIR, code + ".m3u") if LANG_DIR else "")
+        for l, u in _scan(text):
             if "," in l:
                 nm = norm_name(l.rsplit(",", 1)[1])
                 if len(nm) >= 4:
                     by_name.setdefault(nm, []).append(u)
-    return by_id, by_name
+    except Exception as e:
+        print(f"iptv-org '{code}' list not reachable:", e)
+    _lang_cache[code] = by_name
+    return by_name
 
 
 def sane(old_entries, new_text):
@@ -176,20 +211,25 @@ def main():
     for e in entries:
         groups.setdefault(e["name"].lower(), []).append(e)
 
-    index = None
+    index = None  # {tvg-id: [urls]}, loaded only if a channel needs a replacement
     known_urls = {e["url"] for e in entries}
     fixed, failing, reordered = [], [], []
     out_entries = []
     for key, grp in groups.items():
         if not any(e["ok"] for e in grp):
             tvg = (grp[0]["attrs"].get("tvg-id") or "").split("@")[0].lower()
-            if index is None:
-                index = load_index()
-            by_id, by_name = index
+            group = (grp[0]["attrs"].get("group-title") or "").strip().lower()
             cands = []
-            for u in (by_id.get(tvg, []) if tvg else []) + by_name.get(norm_name(grp[0]["name"]), []):
-                if u not in known_urls and u not in cands:
-                    cands.append(u)
+            if group != "fm radio":  # iptv-org has no radio, never "replace" a station with a TV channel
+                if index is None:
+                    index = load_index()
+                found = list(index.get(tvg, [])) if tvg else []
+                lang = GROUP_LANG.get(group)
+                if lang:  # name match only inside the channel's own language list
+                    found += load_lang(lang).get(norm_name(grp[0]["name"]), [])
+                for u in found:
+                    if u not in known_urls and u not in cands:
+                        cands.append(u)
             cands = cands[:8]
             if cands:
                 with cf.ThreadPoolExecutor(max_workers=8) as ex:
@@ -241,8 +281,13 @@ def main():
                 "Remove or replace them in `playlist/channels.m3u` if they are really dead.", ""]
         rep += [f"- {n}" for n in failing] + [""]
     text = "\n".join(rep)
-    open(STATUS, "w", encoding="utf-8").write(text)
     open(REPORT, "w", encoding="utf-8").write(text)
+    try:  # keep STATUS.md untouched when only the time stamp would change (no useless commits)
+        old_status = open(STATUS, encoding="utf-8").read()
+    except OSError:
+        old_status = ""
+    if old_status.split("\n", 1)[1:] != text.split("\n", 1)[1:]:
+        open(STATUS, "w", encoding="utf-8").write(text)
     print(text)
     return 0
 
