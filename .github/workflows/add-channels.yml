@@ -1,0 +1,44 @@
+name: Add wanted channels (tested links only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      include_unverified:
+        description: "Also add the best link of channels that fail the test (India-only streams look dead from USA)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist-agent
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Find, test and add the wanted channels
+        env:
+          INCLUDE_UNVERIFIED: ${{ inputs.include_unverified }}
+        run: python tools/add_channels.py
+
+      - name: Save playlist changes
+        run: |
+          git config user.name "satv-bot"
+          git config user.email "satv-bot@users.noreply.github.com"
+          git add playlist
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add wanted channels (tested links) [skip ci]"
+            git pull --rebase
+            git push
+          fi
