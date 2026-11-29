@@ -145,9 +145,3 @@ Note: Android-e "unknown source" install-er permission user ke dite hobe (protho
 5. `playlist/STATUS.md` te dekhay kon channel ekhono fail. Oi gulo tumi dekhe remove/replace koro.
 - Playlist change e notun APK lage na. App khulle/Reload chaple notun playlist ashe.
 - Eta AI model noy, ekta automatic script (kono API key/khoroch nei).
-
-## 13. Fixed15 - bug fix release (kono notun feature nei)
-- **Playlist agent (`tools/check_channels.py`)**: replacement khujar somoy ekhon shudhu *same language list* e naam match kore. Bengali channel shudhu iptv-org er Bengali list e, Hindi shudhu Hindi list e. "Colors Bangla" ke ar Hindi "Colors" diye replace kora jabe na. FM Radio kokhono touch hoy na. Sports/Kids shudhu `tvg-id` mile replace hoy. Naam theke `bangla`/`tv`/`news` word ar bad dey na, shudhu HD/SD/FHD/UHD bad jay.
-- `playlist/STATUS.md` ekhon shudhu tokhon-i change hoy jokhon asol result badle (ager moto prottek 3 ghontay commit hoy na).
-- **Version offset**: repo notun account e nile GitHub er run number 1 theke shuru hoy, tokhon versionCode ager theke choto hoye update atke jay. Eta thik korte repo te `Settings -> Secrets and variables -> Actions -> Variables` e `VERSION_OFFSET` naam e ekta variable banao. Value = ager repo te shesh release er run number (ba tar cheye boro). Build number = offset + run number. Variable na dile 0 dhora hoy.
-- App: `PlaylistMonitorWorker` (6 ghontay phone e shudhu data nosto korto) ar 3 ta unused class delete hoyeche. Video TextureView leak fix. Phone e hardware Back ar gesture Back ekoi kaj kore. Update link khali thakle toast dekhay.
