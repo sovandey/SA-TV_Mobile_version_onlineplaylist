@@ -1,9 +1,12 @@
-## SA-TV channel check - 2026-11-29 05:17 UTC
+## SA-TV channel check - 2026-11-29 13:46 UTC
 
 - Working links: **99 / 132**
-- Replaced automatically: **0**
+- Replaced automatically: **1**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **33**
+- Still failing from the test server: **32**
+
+### Replaced automatically
+- R Plus
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -13,7 +16,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Boishakhi TV
 - BTV National
 - BTV News
-- Channel 1
 - Channel 24
 - Deepto TV
 - Ekhon TV
@@ -23,12 +25,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Jonmobhumi TV
-- ME TV
 - Nagorik TV
 - NAN TV
 - News 21 Bangla TV
 - RTV
 - Star News
+- Thikana
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
