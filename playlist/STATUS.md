@@ -1,16 +1,14 @@
-## SA-TV channel check - 2026-11-29 19:38 UTC
+## SA-TV channel check - 2026-11-30 02:18 UTC
 
-- Working links: **153 / 199**
-- Replaced automatically: **1**
+- Working links: **155 / 200**
+- Replaced automatically: **0**
 - Reordered (working link moved first): **0**
 - Still failing from the test server: **45**
-
-### Replaced automatically
-- Matri Bhumi TV
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Colors Bangla Cinema
 - Sony Aath
 - Bengali Beats
 - Boishakhi TV
@@ -50,7 +48,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - DD National
 - Sony Pal
 - Star Utsav
-- ALL Time MOVIES
 - Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
