@@ -1,18 +1,15 @@
-## SA-TV channel check - 2026-11-30 13:45 UTC
+## SA-TV channel check - 2026-11-30 15:24 UTC
 
-- Working links: **156 / 200**
+- Working links: **165 / 205**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **44**
+- Still failing from the test server: **40**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Colors Bangla Cinema
-- ZB Music
-- ZB Cinema
 - Bengali Beats
-- ATN Bangla UK
 - Boishakhi TV
 - BTV National
 - BTV News
@@ -24,7 +21,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Nagorik TV
-- NAN TV
 - News 21 Bangla TV
 - RTV
 - Star News
@@ -47,7 +43,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - DD National
 - Sony Pal
 - Star Utsav
-- ALL Time MOVIES
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
