@@ -1,87 +1,80 @@
-## SA-TV: wanted channels added - 2026-11-29 15:12 UTC
+## SA-TV: wanted channels added - 2026-11-30 15:37 UTC
 
 - Wanted: **106**
-- Added, link tested and works: **45**
-- Added but NOT verified (include_unverified): **12**
-- Already in the playlist (skipped): **2**
-- Skipped, its only link is already used by another channel: **2**
+- Added, link tested and works: **0**
+- Added but NOT verified (include_unverified): **0**
+- Already in the playlist (skipped): **59**
+- Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **45**
+- No link found in iptv-org (not added): **47**
 - Exact duplicate lines removed: **0**
 
-### Added (tested)
-- Aaj Tak HD
-- DD News HD
-- Sansad TV 1 HD
-- Sansad TV 2 HD
-- Times Now Navbharat HD
-- Sony Entertainment Television HD
+### Already in the playlist
 - Aaj Tak
+- Aaj Tak HD
 - ABP News
 - Bharat 24
 - Bharat Express
 - CNBC Awaaz
 - DD News
+- DD News HD
 - Good News Today
 - India TV
 - Live Times
 - NDTV India
+- News 24
 - News Nation
 - News 1 India
+- Republic Bharat
+- Sansad TV 1 HD
 - Sansad TV 2
+- Sansad TV 2 HD
 - Sudarshan News
 - TV9 Bharatvarsh
 - Times Now Navbharat
+- Times Now Navbharat HD
 - Zee Bharat
 - Zee Business
 - Zee News
+- ET Now Swadesh
 - Anjan TV
 - Colors
+- Colors Rishtey
 - Dangal 2
+- DD National
+- DD National HD
 - EPIC Bharat
 - Shemaroo TV
 - Shemaroo Umang
+- Sony Pal
+- Sony Entertainment Television HD
 - Star Bharat
 - Star Plus
+- Star Utsav
+- ALL Time MOVIES
 - B4U Kadak
 - B4U Movies
+- Colors Cineplex
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
 - Goldmines
 - Goldmines Movies
 - Manoranjan TV
 - Shemaroo Josh
 - Sony MAX
+- Sony Wah
+- Star Utsav Movies
 - 9XM
 - B4U Music
 - EPIC Music
 - Mastiii
 - Zoom
 
-### Added but not verified
-- Republic Bharat
-- ET Now Swadesh
-- Colors Rishtey
-- DD National
-- Sony Pal
-- Star Utsav
-- ALL Time MOVIES
-- Colors Cineplex
-- Colors Cineplex Bollywood
-- Colors Cineplex Superhits
-- Sony Wah
-- Star Utsav Movies
-
-### Already in the playlist
-- News 24
-- DD National HD
-
-### Skipped: same stream as another channel
-- Sansad TV 1
-- Sony Entertainment Television
-
 ### No link found
 - APN News
 - India News
 - Jantantra
+- Sansad TV 1
 - Zee News HD
 - Anmol TV
 - Big Magic
@@ -90,6 +83,7 @@
 - EPIC Parivar
 - &TV
 - &TV HD
+- Sony Entertainment Television
 - Sony SAB
 - Sony SAB HD
 - Star Bharat HD
@@ -128,11 +122,13 @@
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - India News  ->  First India News, Living India News, India News Gujarati
 - Jantantra  ->  Jantantra TV
+- Sansad TV 1  ->  Sansad TV 1 HD
 - Zee News HD  ->  Zee News
 - Colors HD  ->  Colors, Colors Cineplex, Colors Cineplex Bollywood
 - Dangal  ->  Dangal 2, Dangal TV
 - &TV  ->  &TV International, Anand TV, Pasand TV
 - &TV HD  ->  &TV International, Anand TV, Pasand TV
+- Sony Entertainment Television  ->  Sony Entertainment Television HD, Vision
 - Star Bharat HD  ->  Star Bharat
 - Star Plus HD  ->  StarPlus, R Plus
 - Colors Cineplex HD  ->  Colors, Colors Cineplex, Colors Cineplex Bollywood
@@ -144,5 +140,5 @@
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **1955**
+- iptv-org names read: **1957**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
