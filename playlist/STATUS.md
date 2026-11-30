@@ -1,14 +1,13 @@
-## SA-TV channel check - 2026-11-30 15:47 UTC
+## SA-TV channel check - 2026-11-30 16:12 UTC
 
-- Working links: **163 / 205**
+- Working links: **162 / 206**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **42**
+- Still failing from the test server: **44**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Bangla Plus
 - Colors Bangla Cinema
 - Bengali Beats
 - Boishakhi TV
@@ -17,15 +16,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Channel 24
 - Deepto TV
 - Ekhon TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
 - Jamuna TV
 - Nagorik TV
+- NAN TV
 - News 21 Bangla TV
-- NTV Europe
 - RTV
-- SRK
+- SA TV
 - Star News
 - Sony Sports Ten 1
 - Sony Sports Ten 2
@@ -39,13 +39,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 5 HD
 - RED FM 93.5
 - Friends FM 91.9
-- CNBC Awaaz
+- Aaj Tak
 - Republic Bharat
 - ET Now Swadesh
 - Colors Rishtey
 - DD National
 - Sony Pal
 - Star Utsav
+- ALL Time MOVIES
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
