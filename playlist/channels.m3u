@@ -3,7 +3,7 @@
 # group-title must be one of: Indian Bengali, Bangladesh, Hindi, Sports, FM Radio, Kids,
 # Same channel name on more than one line = backup links (app tries the next one automatically).
 
-#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="Indian Bengali",Star Jalsha HD test
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="Hindi",Star Jalsha HD test
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="Indian Bengali",Zee Bangla HD
