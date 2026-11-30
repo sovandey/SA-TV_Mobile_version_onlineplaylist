@@ -3,8 +3,7 @@
 # group-title must be one of: Indian Bengali, Bangladesh, Hindi, Sports, FM Radio, Kids,
 # Same channel name on more than one line = backup links (app tries the next one automatically).
 
-#EXTINF:-1 tvg-id="local.072484feec7e" group-title="Indian Bengali",Zee Bangla HD
-##https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
+
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="Indian Bengali",Zee Bangla HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="Indian Bengali",Star Jalsha HD
