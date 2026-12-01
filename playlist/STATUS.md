@@ -1,9 +1,14 @@
-## SA-TV channel check - 2026-11-30 16:12 UTC
+## SA-TV channel check - 2026-12-01 05:17 UTC
 
-- Working links: **162 / 206**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **44**
+- Working links: **157 / 205**
+- Replaced automatically: **3**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **43**
+
+### Replaced automatically
+- Channel S
+- Republic Bharat
+- DD National
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -13,20 +18,20 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Boishakhi TV
 - BTV National
 - BTV News
+- Channel 16
 - Channel 24
 - Deepto TV
 - Ekhon TV
-- G TV
 - Global TV
 - Green TV
 - Independent TV
 - Jamuna TV
 - Nagorik TV
-- NAN TV
 - News 21 Bangla TV
+- Rajdhani TV
 - RTV
-- SA TV
 - Star News
+- ZB Cartoon
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
@@ -40,10 +45,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - RED FM 93.5
 - Friends FM 91.9
 - Aaj Tak
-- Republic Bharat
+- Sansad TV 2
 - ET Now Swadesh
 - Colors Rishtey
-- DD National
 - Sony Pal
 - Star Utsav
 - ALL Time MOVIES
