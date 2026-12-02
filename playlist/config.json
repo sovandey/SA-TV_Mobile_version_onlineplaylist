@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 1,
-  "minVersionCode": 1,
-  "latestVersionName": "1.0.0",
-  "apkUrl": "",
-  "notes": "",
+  "latestVersionCode": 3045,
+  "minVersionCode": 3045,
+  "latestVersionName": "3.0.45",
+  "apkUrl": "https://github.com/sovandey/SA-TV_Mobile_version_onlineplaylist/releases/download/v3.0.45/SA-TV.apk",
+  "notes": "Hi every one please update the version",
   "autoSources": true,
   "blocked": [],
   "adsEnabled": true,
@@ -11,5 +11,5 @@
   "reportEntryChannel": "",
   "reportEntryStatus": "",
   "reportEntryInfo": "",
-  "apkSha256": ""
+  "apkSha256": "35fd53bdfbe7dc53af44a4d21133608fe883519da05e3b6084c7a59cc37ea0e0"
 }
