@@ -1,13 +1,16 @@
-## SA-TV: wanted channels added - 2026-11-30 15:49 UTC
+## SA-TV: wanted channels added - 2026-12-02 03:33 UTC
 
 - Wanted: **106**
-- Added, link tested and works: **0**
+- Added, link tested and works: **1**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **59**
+- Already in the playlist (skipped): **65**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **47**
-- Exact duplicate lines removed: **0**
+- No link found in iptv-org (not added): **40**
+- Exact duplicate lines removed: **7**
+
+### Added (tested)
+- Zoom
 
 ### Already in the playlist
 - Aaj Tak
@@ -38,19 +41,26 @@
 - Zee News
 - ET Now Swadesh
 - Anjan TV
+- Anmol TV
+- Big Magic
 - Colors
 - Colors Rishtey
+- Dangal
 - Dangal 2
 - DD National
 - DD National HD
 - EPIC Bharat
+- &TV
 - Shemaroo TV
 - Shemaroo Umang
 - Sony Pal
 - Sony Entertainment Television HD
+- Sony SAB HD
 - Star Bharat
 - Star Plus
+- Star Plus HD
 - Star Utsav
+- Zee TV
 - ALL Time MOVIES
 - B4U Kadak
 - B4U Movies
@@ -68,7 +78,6 @@
 - B4U Music
 - EPIC Music
 - Mastiii
-- Zoom
 
 ### No link found
 - APN News
@@ -76,21 +85,14 @@
 - Jantantra
 - Sansad TV 1
 - Zee News HD
-- Anmol TV
-- Big Magic
 - Colors HD
-- Dangal
 - EPIC Parivar
-- &TV
 - &TV HD
 - Sony Entertainment Television
 - Sony SAB
-- Sony SAB HD
 - Star Bharat HD
-- Star Plus HD
 - Sun Neo
 - Sun Neo HD
-- Zee TV
 - Zee TV HD
 - Action Cinema
 - Anmol Cinema
@@ -119,19 +121,25 @@
 - Showbox
 - Zing
 
+### Duplicate lines removed
+- B4U Kadak
+- Colors
+- Dangal 2
+- Epic Bharat
+- Shemaroo Umang
+- Star Bharat
+- Star Plus
+
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - India News  ->  First India News, Living India News, India News Gujarati
 - Jantantra  ->  Jantantra TV
 - Sansad TV 1  ->  Sansad TV 1 HD
 - Zee News HD  ->  Zee News
-- Colors HD  ->  Colors, Colors Cineplex, Colors Cineplex Bollywood
-- Dangal  ->  Dangal 2, Dangal TV
-- &TV  ->  &TV International, Anand TV, Pasand TV
+- Colors HD  ->  Colors, Colors Cineplex, Colors MENA HD
 - &TV HD  ->  &TV International, Anand TV, Pasand TV
 - Sony Entertainment Television  ->  Sony Entertainment Television HD, Vision
 - Star Bharat HD  ->  Star Bharat
-- Star Plus HD  ->  StarPlus, R Plus
-- Colors Cineplex HD  ->  Colors, Colors Cineplex, Colors Cineplex Bollywood
+- Colors Cineplex HD  ->  Colors, Colors Cineplex
 - Sony MAX HD  ->  Sony Max
 - Sony MAX 2  ->  Sony Max
 - Sony MAX 1  ->  Sony Max
@@ -140,5 +148,5 @@
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **1957**
+- iptv-org names read: **1941**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
