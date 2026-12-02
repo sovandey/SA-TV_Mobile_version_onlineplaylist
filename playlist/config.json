@@ -5,5 +5,11 @@
   "apkUrl": "",
   "notes": "",
   "autoSources": true,
-  "blocked": []
+  "blocked": [],
+  "adsEnabled": true,
+  "reportUrl": "",
+  "reportEntryChannel": "",
+  "reportEntryStatus": "",
+  "reportEntryInfo": "",
+  "apkSha256": ""
 }

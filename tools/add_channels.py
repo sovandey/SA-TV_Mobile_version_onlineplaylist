@@ -2,7 +2,7 @@
 """
 SA-TV: add a wanted list of channels (tools/wanted_hindi.txt) to playlist/channels.m3u.
 
-  * candidates come from iptv-org's Hindi list (and, as a fallback, Indian entries of the full index)
+  * candidates come from iptv-org's list for the group (Hindi language list, or the Kids category list) (and, as a fallback, Indian entries of the full index)
   * the channel NAME must match exactly (HD / non-HD are kept apart), so no wrong channel is added
   * every candidate link is TESTED (HLS manifest + first segment); only links that really play are added
     (max 2 per channel: first link + one backup)
@@ -74,7 +74,8 @@ def build_pool():
     then every URL in tools/sources.txt (the big iptv-org index is used for Indian channels only)."""
     texts = []
     lang_file = os.path.join(cc.LANG_DIR, LANG_CODE + ".m3u") if cc.LANG_DIR else ""
-    texts.append((cc._fetch(cc.LANG_URL.format(code=LANG_CODE), lang_file), False))
+    list_url = os.environ.get("ADD_LIST_URL") or cc.LANG_URL.format(code=LANG_CODE)  # main list for this group
+    texts.append((cc._fetch(list_url, lang_file), False))
     for src in read_sources():
         try:
             if src.startswith("file:"):  # only for offline tests

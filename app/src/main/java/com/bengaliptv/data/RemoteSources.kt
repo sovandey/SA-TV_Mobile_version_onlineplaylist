@@ -18,8 +18,14 @@ data class RemoteConfig(
     val minVersionCode: Int = 0,
     val latestVersionName: String = "",
     val apkUrl: String = "",
+    val apkSha256: String = "",
     val notes: String = "",
     val autoSources: Boolean = true,
+    val adsEnabled: Boolean = true,
+    val reportUrl: String = "",
+    val reportEntryChannel: String = "",
+    val reportEntryStatus: String = "",
+    val reportEntryInfo: String = "",
     val blocked: Set<String> = emptySet()
 )
 
@@ -39,15 +45,22 @@ object RemoteSources {
         null
     }
 
+    private val fromNet = java.util.concurrent.ConcurrentHashMap<String, Boolean>()
+
+    /** Short text for the app footer: where the SA-TV playlist came from. */
+    @Volatile var curatedInfo: String = ""
+
     private fun cached(context: Context, key: String, urls: List<String>, useCache: Boolean = true): String? {
         val file = File(context.cacheDir, "src_$key.txt")
         for (u in urls) {
             val text = fetch(u)
             if (text != null) {
                 runCatching { file.writeText(text) }
+                fromNet[key] = true
                 return text
             }
         }
+        fromNet[key] = false
         return if (useCache && file.exists()) runCatching { file.readText() }.getOrNull() else null
     }
 
@@ -67,8 +80,14 @@ object RemoteSources {
                 minVersionCode = o.optInt("minVersionCode", 0),
                 latestVersionName = o.optString("latestVersionName"),
                 apkUrl = o.optString("apkUrl"),
+                apkSha256 = o.optString("apkSha256").trim(),
                 notes = o.optString("notes"),
                 autoSources = o.optBoolean("autoSources", true),
+                adsEnabled = o.optBoolean("adsEnabled", true),
+                reportUrl = o.optString("reportUrl").trim(),
+                reportEntryChannel = o.optString("reportEntryChannel").trim(),
+                reportEntryStatus = o.optString("reportEntryStatus").trim(),
+                reportEntryInfo = o.optString("reportEntryInfo").trim(),
                 blocked = blocked
             )
         } catch (e: Exception) {
@@ -81,15 +100,27 @@ object RemoteSources {
      * backup links; the player tries the next one when a link fails.
      */
     fun loadCurated(context: Context): List<Channel>? {
-        val text = cached(context, "curated", listOf(raw("playlist/channels.m3u"))) ?: return null
+        val text = cached(context, "curated", listOf(raw("playlist/channels.m3u")))
+        if (text == null) {
+            curatedInfo = "GitHub list not reachable - showing the built-in copy"
+            return null
+        }
         val all = M3uParser.parse(text, PlaylistSource("SA-TV playlist", "github", 0))
-        if (all.isEmpty()) return null
+        if (all.isEmpty()) {
+            curatedInfo = "GitHub list is empty"
+            return null
+        }
+        curatedInfo = (if (fromNet["curated"] == true) "loaded from GitHub" else "offline copy") + ": ${all.size} links"
         val byName = LinkedHashMap<String, MutableList<Channel>>()
         for (c in all) byName.getOrPut(c.name.lowercase().trim()) { mutableListOf() }.add(c)
         return byName.values.map { g ->
             g.first().copy(backupUrls = g.drop(1).map { it.url }.distinct())
         }
     }
+
+    private val tagRegex = Regex("""\s*(\([^)]*\)|\[[^\]]*\])""")
+
+    private fun cleanName(name: String): String = name.replace(tagRegex, "").trim().ifBlank { name }
 
     private fun playlist(context: Context, key: String, url: String, category: String, limit: Int): List<Channel> {
         val text = cached(context, key, listOf(url)) ?: return emptyList()
@@ -103,6 +134,8 @@ object RemoteSources {
         }
         return M3uParser.parse(text, PlaylistSource(category, url, 0))
             .filter { !it.name.contains("Geo-blocked", true) && !it.name.contains("Not 24/7", true) }
+            // "Aaj Tak (1080p)" -> "Aaj Tak", so a channel you added to channels.m3u hides its auto-list twin
+            .map { it.copy(name = cleanName(it.name)) }
             .distinctBy { it.url }
             .distinctBy { it.name.lowercase().trim() }
             .sortedBy { rank(it) }

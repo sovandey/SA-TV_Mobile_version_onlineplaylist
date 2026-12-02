@@ -16,6 +16,14 @@ android {
         // "owner/repo" of your GitHub repository. On GitHub Actions this is filled in automatically.
         val repo = System.getenv("GITHUB_REPOSITORY") ?: "OWNER/SA-TV"
         buildConfigField("String", "REPO", "\"$repo\"")
+        // AdMob ids. Default = Google's public TEST ids (safe, no real money). Real ids: GitHub repo Variables
+        // ADMOB_APP_ID and ADMOB_BANNER_ID (see UPDATE-GUIDE.md section 18).
+        val admobAppId = System.getenv("ADMOB_APP_ID")?.takeIf { it.isNotBlank() }
+            ?: "ca-app-pub-3940256099942544~3347511713"
+        val admobBanner = System.getenv("ADMOB_BANNER_ID")?.takeIf { it.isNotBlank() }
+            ?: "ca-app-pub-3940256099942544/6300978111"
+        manifestPlaceholders["admobAppId"] = admobAppId
+        buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBanner\"")
     }
     signingConfigs {
         create("release") {
@@ -69,5 +77,6 @@ dependencies {
     implementation("androidx.media3:media3-session:1.5.1")
     implementation("androidx.media3:media3-ui:1.5.1")
     implementation("io.coil-kt:coil-compose:2.7.0")
+    implementation("com.google.android.gms:play-services-ads:23.6.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 }

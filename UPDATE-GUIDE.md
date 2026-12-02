@@ -174,3 +174,51 @@ Notun channel list `tools/wanted_hindi.txt` e ache (106 ta naam, ekta line e ekt
 - HD ar non-HD alada: "X HD" shudhu asol HD entry (iptv-org e `@HD`) pele add hoy. HD na pele "Similar names" e dekhabe.
 - Je entry te alada header/referrer lage (`#EXTVLCOPT` line thake), oigulo bad dewa hoy, karon app oi header pathay na.
 - Bengali/Bangladesh er source (`ben.m3u`, BDIX list) Hindi list er jonno na, oi gulo Bengali/Bangladesh channel er jonno pore kaje lagbe.
+
+## 17. Fixed19: auto list er naam clean
+- App er auto channel list (Sports/Kids/Hindi, iptv-org) er naam theke `(1080p)` / `[Not 24/7]` bad jay. Tai tumi `playlist/channels.m3u` e "Aaj Tak" add korle auto list er "Aaj Tak (1080p)" ar alada hoye duplicate hoy na, tomar ta-i thake.
+- Eta app code, tai notun APK build + publish lagbe.
+- Playlist ba channel add korte ager moto notun APK lagbe na.
+
+## 18. Fixed20: AdMob banner (test ad)
+- Portrait player screen er ekdom niche 320x50 AdMob banner. Android TV, full screen, PiP e dekhay na.
+- Default e Google er **TEST ad id** use hoy (kono asol taka ashe na, kono risk nei). Eta notun APK build + publish korle kaj kore.
+- Nijer AdMob id: admob.google.com e account -> app add koro -> Banner ad unit banao. Tarpor GitHub repo te Settings -> Secrets and variables -> Actions -> **Variables** e duto variable banao: `ADMOB_APP_ID` (ca-app-pub-xxxx~yyyy) ar `ADMOB_BANNER_ID` (ca-app-pub-xxxx/yyyy). Notun build e real ad ashbe.
+- Ad bondho korte (notun APK chhara): `playlist/config.json` e `"adsEnabled": false`.
+- Nijer live ad e kokhono click korba na (account ban hote pare). Test korte test id i rakho.
+- Upload korar somoy `playlist/` folder replace koro na, nahole tomar `channels.m3u` (add kora channel) ar `config.json` (update version) purano zip er version diye overwrite hoye jabe.
+
+## 19. Fixed21: shobai ek version, Yes/No report, Kids ar FM add
+### A. Shobai ekoi version (force update)
+- Actions -> SA-TV Android APK Build -> Run workflow -> **publish** tick, **force_update** tick (default tick thake), notes likho.
+- force_update on thakle `playlist/config.json` e `minVersionCode` = notun version hoy. Tokhon purano app khulle update popup ashe ar **Later chaapa jay na**, update na korle app cholbe na. Mane shobai ekoi version e ashe.
+- Prothombar notun repo theke release dewar age: repo Variables e `VERSION_OFFSET` = **100** dao (Settings -> Secrets and variables -> Actions -> Variables). Nahole versionCode purano app er cheye choto hote pare ar update install hoy na.
+- Je purano APK onno repo theke build kora, se oi purano repo er `playlist/config.json` dekhe. Oi purano repo te `config.json` e `latestVersionCode` boro koro (jemon 9999), `minVersionCode` o same, ar `apkUrl` notun repo er release er link (`https://github.com/OWNER/NOTUN-REPO/releases/download/vX/SA-TV.apk`) koro. Tahole purano app o notun APK pabe (signing key same thakte hobe).
+### B. "Is this channel working? Yes / No" report
+- Player e "Is this channel working? Tell us" chaple GitHub khole na. Ekta popup ashe: **Yes, working / No, not working**. Uttor background e tomar Google Form e jay.
+- Setup (ekbar): 1) forms.google.com e notun form banao, 3 ta "Short answer" proshno rakho (Channel, Status, Info), kono ta Required na. Settings e sign-in / 1 response limit / email collect **bondho**. 2) Form e ⋮ -> **Get pre-filled link**, 3 ta proshne `a`, `b`, `c` likho -> Get link -> link copy koro. Link e `entry.111=a&entry.222=b&entry.333=c` moto thakbe. 3) `playlist/config.json` e boshao: `"reportUrl"`: `https://docs.google.com/forms/d/e/FORM_ID/formResponse` (viewform er jaygay formResponse), `"reportEntryChannel"`: `entry.111`, `"reportEntryStatus"`: `entry.222`, `"reportEntryInfo"`: `entry.333`. 4) Form er Responses tab -> Google Sheets link koro, shekhane report dekhbe.
+- Ek channel er ek-i uttor ek phone theke 6 ghontar moddhe ekbar jay (spam thamate). Notun APK lagbe.
+### C. Kids ar FM channel add korar tool
+- Actions -> **Add wanted channels (tested links only)** -> **list** dropdown theke `hindi`, `kids` ba `fm` bachho -> Run workflow. India-only link er jonno include_unverified tick koro.
+- `kids`: naam `tools/wanted_kids.txt` e. iptv-org er Kids list + `tools/sources.txt` theke khuje, test kore, `Kids` group e jore. Report `playlist/ADDED-kids.md` e.
+- `fm`: naam `tools/wanted_fm.txt` e (`Naam | khujar shobdo`). radio-browser.info (India) theke stream khuje test kore `FM Radio` group e jore. Report `playlist/ADDED-fm.md` e. Radio Nasha 94.3 ar Ishq FM 104.8 oi list e ache.
+- Upload korar somoy `playlist/` folder tomar repo er shesh version diye replace kora hobe na, ei zip e tomar latest `channels.m3u` already deya ache.
+
+## 20. Fixed21: "channel app e dekha jay na" check
+- List er ekdom niche (version er niche) ekhon duto line dekhay: `Playlist: OWNER/REPO` (app ta kon GitHub repo theke playlist pore) ar `loaded from GitHub: N links` / `offline copy` / `GitHub list not reachable - showing the built-in copy`.
+- `OWNER/REPO` tomar asol repo na hole, ba "not reachable" dekhale: repo **Public** kina dekho, ar ei repo theke build kora APK install koro.
+- "loaded from GitHub: 205 links" dekhale kintu channel na dekhale, app e ⟳ chapo ba app band kore abar kholo.
+
+## 21. Fixed22: security hardening
+- **Update install**: app ekhon APK download er por, installer khola-r age check kore: (1) link `https` kina, (2) file ta SA-TV kina, (3) **tomar signing key** diyei sign kora kina, (4) `playlist/config.json` er `apkSha256` fingerprint (build workflow nijei likhe) milche kina. Kono ta na mille install hoy na.
+- **Report**: shudhu `https://docs.google.com/forms/...` e jay.
+- **Playback service**: onno app SA-TV er player control korte pare na (shudhu SA-TV nijei ar system notification/lock screen).
+- **Manifest**: `allowBackup=false`.
+- **Workflow**: `check-channels.yml` theke GitHub Issues trigger soriye deya hoyeche (je keu issue khule workflow chalate parto). Checker tool ekhon localhost / private IP te kono link test kore na.
+- `.gitignore` jora hoyeche: `*.jks`, `*SECRET*`, `.env` ityadi vul kore repo te upload hobe na. (Web upload e `.gitignore` kaj kore na, tai keystore/secrets file kokhono repo te upload koro na.)
+- Pure signing key: backup rakho (pen drive / password manager). Haralei purano user der update install hobe na. Keu pele tomar naame update pathate parbe.
+
+## 22. Fixed23: Share button ar blog link
+- Phone e header e search (⌕) er pashe **Share** icon. Chaple WhatsApp, Telegram, Messenger, SMS ityadi share menu khole, ar app er download link pathay: `https://github.com/OWNER/REPO/releases/latest/download/SA-TV.apk` (OWNER/REPO app build er repo theke nijei nay). Prothom release publish na korle ei link kaj korbe na. Android TV te share button nei.
+- Blog (`itsupportbangla.blogspot.com`) app khulle **nijer theke browser e khole na**. Tar bodole: (1) prothom install er por ekbar "Open blog / Not now" popup, (2) list er niche "Visit our blog" link. Blog URL bodlate `app/src/main/java/com/bengaliptv/Share.kt` er `BLOG_URL`.
+- Tomar `playlist/channels.m3u` e 3 ta channel er group naam vul chhilo (`Indian Bengala`, `indian Bengali`), `Indian Bengali` kore diyechi, noile oi channel category te dekhato na.

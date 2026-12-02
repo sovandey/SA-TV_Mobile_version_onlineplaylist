@@ -21,12 +21,15 @@ only streams can look "dead" from there even though they work for your users. Yo
 """
 import concurrent.futures as cf
 import http.client
+import ipaddress
 import os
+import socket
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 PLAYLIST = os.environ.get("PLAYLIST", "playlist/channels.m3u")
 STATUS = os.environ.get("STATUS_FILE", "playlist/STATUS.md")
@@ -40,12 +43,36 @@ GROUP_LANG = {"indian bengali": "ben", "bangladesh": "ben", "hindi": "hin"}
 UA = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
 
 
+def _public(url):
+    """False for localhost / private / link-local addresses: playlists are third-party, never let them
+    make the GitHub runner call internal addresses."""
+    try:
+        host = urlparse(url).hostname
+        if not host:
+            return False
+        return all(ipaddress.ip_address(sa[0]).is_global for *_, sa in socket.getaddrinfo(host, None))
+    except Exception:
+        return False
+
+
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not _public(newurl):
+            raise urllib.error.URLError("redirect to a non-public address blocked")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_opener = urllib.request.build_opener(_SafeRedirect)
+
+
 def http_get(url, timeout=12, rng=None, maxbytes=65536):
+    if not _public(url):
+        raise OSError("non-public address blocked")
     headers = {"User-Agent": UA}
     if rng:
         headers["Range"] = rng
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with _opener.open(req, timeout=timeout) as r:
         return r.status, r.geturl(), r.read(maxbytes)
 
 

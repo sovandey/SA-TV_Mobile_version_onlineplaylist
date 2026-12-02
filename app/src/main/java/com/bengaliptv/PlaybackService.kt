@@ -52,7 +52,20 @@ class PlaybackService : MediaSessionService() {
 
     override fun onCreate() {
         super.onCreate()
-        session = MediaSession.Builder(this, Playback.get(this)).build()
+        session = MediaSession.Builder(this, Playback.get(this))
+            .setCallback(object : MediaSession.Callback {
+                override fun onConnect(
+                    session: MediaSession,
+                    controller: MediaSession.ControllerInfo
+                ): MediaSession.ConnectionResult {
+                    // other apps must not be able to control SA-TV's player
+                    val ok = controller.packageName == this@PlaybackService.packageName ||
+                        session.isMediaNotificationController(controller) || controller.isTrusted
+                    return if (ok) MediaSession.ConnectionResult.AcceptedResultBuilder(session).build()
+                    else MediaSession.ConnectionResult.reject()
+                }
+            })
+            .build()
     }
 
     override fun onGetSession(controllerInfo: MediaSession.ControllerInfo): MediaSession? = session
