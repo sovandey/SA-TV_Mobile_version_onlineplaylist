@@ -3,6 +3,14 @@ name: Add wanted channels (tested links only)
 on:
   workflow_dispatch:
     inputs:
+      list:
+        description: "Which channels to add"
+        type: choice
+        options:
+          - hindi
+          - kids
+          - fm
+        default: hindi
       include_unverified:
         description: "Also add the best link of channels that fail the test (India-only streams look dead from USA)"
         type: boolean
@@ -28,7 +36,18 @@ jobs:
       - name: Find, test and add the wanted channels
         env:
           INCLUDE_UNVERIFIED: ${{ inputs.include_unverified }}
-        run: python tools/add_channels.py
+          LIST: ${{ inputs.list }}
+        run: |
+          case "$LIST" in
+            kids)
+              WANTED_FILE=tools/wanted_kids.txt ADD_GROUP=Kids \
+              ADD_LIST_URL=https://iptv-org.github.io/iptv/categories/kids.m3u \
+              ADDED_FILE=playlist/ADDED-kids.md python tools/add_channels.py ;;
+            fm)
+              python tools/add_radio.py ;;
+            *)
+              python tools/add_channels.py ;;
+          esac
 
       - name: Save playlist changes
         run: |
