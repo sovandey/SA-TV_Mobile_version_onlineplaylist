@@ -1,16 +1,13 @@
-## SA-TV: wanted channels added - 2026-12-02 15:57 UTC
+## SA-TV: wanted channels added - 2026-12-03 05:31 UTC
 
 - Wanted: **106**
-- Added, link tested and works: **1**
+- Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **67**
+- Already in the playlist (skipped): **68**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **38**
-- Exact duplicate lines removed: **56**
-
-### Added (tested)
-- Zoom
+- Exact duplicate lines removed: **0**
 
 ### Already in the playlist
 - Aaj Tak
@@ -80,6 +77,7 @@
 - B4U Music
 - EPIC Music
 - Mastiii
+- Zoom
 
 ### No link found
 - APN News
@@ -121,64 +119,6 @@
 - Showbox
 - Zing
 
-### Duplicate lines removed
-- Anjan TV
-- Colors
-- Colors Rishtey
-- Dangal 2
-- DD National
-- Epic Bharat
-- Shemaroo TV
-- Shemaroo Umang
-- Star Bharat
-- Star Plus
-- B4U Kadak
-- Manoranjan TV
-- &TV
-- Alright! TV
-- And Picture
-- And TV
-- Anmol TV
-- Big Magic
-- Bollywood Masala
-- Colors MENA
-- Comedy Tadka
-- Dangal
-- DD Arun Prabha
-- DD Bihar
-- DD Haryana
-- DD Himachal Pradesh
-- DD Jharkhand
-- DD Madhya Pradesh
-- DD Rajasthan
-- DD Uttar Pradesh
-- DD Uttarakhand
-- Desi Channel
-- E24
-- Epic Bharat Digital
-- Epic TV Digital
-- Gangaur TV
-- Manoranjan Grand
-- MTV India
-- Network Payyanur
-- NewStar
-- Pasand TV
-- Powran Media
-- Q TV
-- SADA TV
-- Sana TV
-- Sony Entertainment
-- Sony Entertainment TV
-- Sony KAL
-- Sony SAB HD
-- Star Plus HD
-- Swastik Stories
-- The Q India
-- Utsav Plus
-- Vii MEDIA
-- Zee Anmol
-- Zee TV
-
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - India News  ->  First India News, Living India News, India News Gujarati
 - Jantantra  ->  Jantantra TV
@@ -195,5 +135,5 @@
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **1941**
+- iptv-org names read: **1940**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
