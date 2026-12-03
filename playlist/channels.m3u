@@ -544,7 +544,7 @@ https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="SonyMax2.in" tvg-name="Sony Max 2" tvg-language="hin" tvg-country="IN" group-title="Hindi",Sony Max 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 #EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony YAY!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" tvg-language="hin" tvg-country="IN" group-title="Kids",Sony YAY!
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796218072~acl=/*~id=39845976228419748470823869966727~hmac=7ca1c7be0bbe7f14d73c7cdb9b26d26b4a52115b08b963346740b71261c29ab1
+https://sliv.tgaadi.workers.dev/sonyyaysd.m3u8
 # --- Hindi channels added 2026-12-02 ---
 #EXTINF:-1 tvg-id="Zoom.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" group-title="Hindi",Zoom
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
