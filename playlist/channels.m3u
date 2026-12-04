@@ -135,21 +135,14 @@ https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Rana Movie Cables" tvg-name="Rana Movie Cables" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rana-cable-movie-110e9dc15803799c815.png" tvg-chno="899" tvg-language="hin" tvg-country="IN" group-title="Indian Bengali",Rana Movie Cables
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="MPlus.sa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sgcn-music.png" group-title="Indian Bengali",SGCN Music
 https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8
-
 #EXTINF:-1 tvg-id="Rana Cables TV" tvg-name="Rana Cables TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rana-cable-movie-110e9dc15803799c81.png" tvg-chno="899" tvg-language="hin" tvg-country="IN" group-title="Indian Bengali",Rana Cables TV
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
-
 #EXTINF:-1 tvg-id="Rana BhaktiSagor" tvg-name="Rana BhaktiSagor" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rana-cable-movie-110e9dc15803799c.png" tvg-chno="899" tvg-language="hin" tvg-country="IN" group-title="Indian Bengali",Rana BhaktiSagor
 https://ranacable.duckdns.org/BhaktiSagor/index.m3u8
-
 #EXTINF:-1 tvg-id="Rana Music" tvg-name="Rana Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rana-cable-movie-110e9dc15803799c8158.png" tvg-chno="899" tvg-language="hin" tvg-country="IN" group-title="Indian Bengali",Rana Music
 https://ranacable.duckdns.org/RanaCableMusic/index.m3u8
-
-
-
 #EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="Bangladesh",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #EXTINF:-1 tvg-id="BanglaVision.bd@SD" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="Bangladesh",Bangla Vision
