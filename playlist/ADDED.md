@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-03 05:31 UTC
+## SA-TV: wanted channels added - 2026-12-05 15:07 UTC
 
 - Wanted: **106**
 - Added, link tested and works: **0**
@@ -135,5 +135,5 @@
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **1940**
+- iptv-org names read: **1939**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
