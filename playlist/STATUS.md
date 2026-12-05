@@ -1,22 +1,22 @@
-## SA-TV channel check - 2026-12-05 15:08 UTC
+## SA-TV channel check - 2026-12-05 22:04 UTC
 
-- Working links: **265 / 318**
+- Working links: **261 / 318**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **47**
+- Still failing from the test server: **50**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Colors Bangla Cinema
-- Ananda Barta
 - Bengali Beats
-- ZB Cartoon (1080p)
+- Sonar Bangla
 - BTV National
 - BTV News
 - Channel 24
 - Deepto TV
 - Ekhon TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -24,7 +24,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - RTV
 - Star News
-- ZB Cartoon
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
@@ -39,10 +38,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
+- ALL Time MOVIES
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- Mastiii
+- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
