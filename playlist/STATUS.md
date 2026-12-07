@@ -1,19 +1,19 @@
-## SA-TV channel check - 2026-12-07 12:53 UTC
+## SA-TV channel check - 2026-12-07 13:13 UTC
 
-- Working links: **268 / 328**
+- Working links: **276 / 333**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **52**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **50**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Colors Bangla Cinema
 - Bengali Beats
 - ZB Cartoon (1080p)
 - BTV National
 - BTV News
-- Channel 1
 - Channel 24
 - Deepto TV
 - Ekhon TV
@@ -24,7 +24,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jamuna TV
 - Nagorik TV
 - News 21 Bangla TV
-- NTV Europe
 - RTV
 - Star News
 - ZB Cartoon
@@ -43,11 +42,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
-- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
@@ -55,7 +54,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
