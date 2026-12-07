@@ -1,8 +1,8 @@
-## SA-TV channel check - 2026-12-07 15:16 UTC
+## SA-TV channel check - 2026-12-07 15:18 UTC
 
-- Working links: **277 / 332**
+- Working links: **276 / 332**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
+- Reordered (working link moved first): **1**
 - Still failing from the test server: **49**
 
 ### Still failing (no working link found)
@@ -41,11 +41,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Pal
 - Star Utsav
 - ALL Time MOVIES
-- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
