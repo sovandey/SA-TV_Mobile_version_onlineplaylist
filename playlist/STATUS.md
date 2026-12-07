@@ -1,14 +1,13 @@
-## SA-TV channel check - 2026-12-07 13:13 UTC
+## SA-TV channel check - 2026-12-07 13:33 UTC
 
-- Working links: **276 / 333**
+- Working links: **275 / 334**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **50**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **51**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Colors Bangla Cinema
 - Bengali Beats
 - ZB Cartoon (1080p)
@@ -46,7 +45,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- Powran Media
+- Gangaur TV
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
@@ -57,4 +56,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Manoranjan TV (576p)
+- AIR FM Gold
