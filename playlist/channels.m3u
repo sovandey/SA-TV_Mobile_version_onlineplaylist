@@ -91,10 +91,15 @@ http://103.67.97.45:81/0.ts
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 #EXTINF:-1 tvg-id="ZillarBartaNews.in@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="Indian Bengali",ZillarBarta News
 https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD" tvg-name="Colors Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-bangla-hd.png" tvg-chno="1005" channel-id="ColorsBangla.in@HD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Colors Bangla
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+
 ##EXTINF:-1 tvg-id="ColorsBangla.in" group-title="Indian Bengali",Colors Bangla
 ##https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
-EXTINF:-1 tvg-id="local.bb3c3114fb20" group-title="Indian Bengali",Colors Bangla HD
-http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+##EXTINF:-1 tvg-id="local.bb3c3114fb20" group-title="Indian Bengali",Colors Bangla HD
+##http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+
+
 #EXTINF:-1 tvg-id="JhankarTV.ca" group-title="Indian Bengali",Jhankar TV
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 #EXTINF:-1 tvg-id="local.13a774fd5195" group-title="Indian Bengali",Jtv Classic
