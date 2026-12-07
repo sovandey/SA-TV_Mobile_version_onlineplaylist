@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-07 15:14 UTC
+## SA-TV: wanted channels added - 2026-12-07 15:17 UTC
 
 - Wanted: **110**
 - Added, link tested and works: **0**
@@ -141,5 +141,5 @@
 - Zodiak TV (1080p)  ->  Zodiak TV
 
 ### Debug
-- iptv-org names read: **1944**
+- iptv-org names read: **2038**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
