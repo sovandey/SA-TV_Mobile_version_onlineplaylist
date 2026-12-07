@@ -7,6 +7,7 @@ on:
         description: "Which channels to add"
         type: choice
         options:
+          - Indian Bengali
           - hindi
           - kids
           - fm
