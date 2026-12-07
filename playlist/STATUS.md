@@ -1,34 +1,31 @@
-## SA-TV channel check - 2026-12-07 13:50 UTC
+## SA-TV channel check - 2026-12-07 13:54 UTC
 
-- Working links: **267 / 334**
+- Working links: **271 / 331**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **58**
+- Still failing from the test server: **53**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Colors Bangla Cinema
-- Ten TV Prime
 - Bengali Beats
 - ZB Cartoon (1080p)
 - BTV National
 - BTV News
-- Channel 1
-- Channel 16
 - Channel 24
 - Deepto TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
+- Jago News 24
 - Jamuna TV
 - Nagorik TV
-- NAN TV
 - News 21 Bangla TV
+- Nexus TV
 - RTV
-- SA TV
 - Star News
 - ZB Cartoon
 - Sony Sports Ten 1
@@ -42,15 +39,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 4 HD
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
-- Republic Bharat
+- Aaj Tak
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
+- ALL Time MOVIES
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- Gangaur TV
 - Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
@@ -62,7 +60,4 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Manoranjan TV (576p)
-- AIR FM Gold
-- AIR FM Rainbow
