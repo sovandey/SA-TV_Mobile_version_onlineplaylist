@@ -1,9 +1,9 @@
-## SA-TV channel check - 2026-12-07 13:54 UTC
+## SA-TV channel check - 2026-12-07 15:16 UTC
 
-- Working links: **271 / 331**
+- Working links: **277 / 332**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **53**
+- Still failing from the test server: **49**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -16,15 +16,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Deepto TV
 - Ekhon TV
 - Enter TV
-- G TV
 - Global TV
 - Green TV
 - Independent TV
-- Jago News 24
 - Jamuna TV
 - Nagorik TV
 - News 21 Bangla TV
-- Nexus TV
 - RTV
 - Star News
 - ZB Cartoon
@@ -49,7 +46,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
