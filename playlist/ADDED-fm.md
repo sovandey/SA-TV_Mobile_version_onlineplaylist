@@ -1,19 +1,17 @@
-## SA-TV: FM radio stations - 2026-12-07 12:57 UTC
+## SA-TV: FM radio stations - 2026-12-07 13:41 UTC
 
-- Wanted: **11**
-- Added, stream tested and works: **4**
+- Wanted: **14**
+- Added, stream tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **5**
+- Already in the playlist (skipped): **9**
 - Found but no stream answers from the test server (not added): **0**
-- Not found in radio-browser: **2**
+- Not found in radio-browser: **5**
 
-### Added (tested)
+### Already in the playlist
 - Radio City 91.1
 - Vividh Bharati
 - AIR FM Gold
 - AIR FM Rainbow
-
-### Already in the playlist
 - Red FM 93.5
 - BIG FM 92.7
 - Radio Mirchi 98.3
@@ -23,3 +21,6 @@
 ### Not found
 - Radio Nasha 94.3
 - Ishq FM 104.8
+- 107.8 Power FM (Bengali)
+- Akashvani Kolkata
+- Friends FM 91.9 FM (Bengali)
