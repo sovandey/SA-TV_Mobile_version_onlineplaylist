@@ -676,3 +676,6 @@ https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio05764k
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
 #EXTINF:-1 group-title="FM Radio",AIR FM Rainbow
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/chunklist.m3u8
+# --- Kids channels added 2026-12-07 ---
+#EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",• Disney Channel HD
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
