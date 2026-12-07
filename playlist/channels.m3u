@@ -56,7 +56,7 @@ https://server.playontv.in/raatdinbangla/index.m3u8
 #EXTINF:-1 tvg-id="SangeetBangla.in@SD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png" group-title="Indian Bengali",Sangeet Bangla SD
 https://cdn.pishow.tv/ott/live/1143/master.m3u8
 
-#EXTINF:-1 tvg-id="SangeetBangla.in" group-title="Indian Bengali",Sangeet Bangla HD
+#EXTINF:-1 tvg-id="SangeetBangla.in@HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png" group-title="Indian Bengali",Sangeet Bangla HD
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 
 
