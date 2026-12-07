@@ -1,12 +1,12 @@
-## SA-TV: wanted channels added - 2026-12-07 13:48 UTC
+## SA-TV: wanted channels added - 2026-12-07 13:56 UTC
 
 - Wanted: **109**
 - Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **70**
+- Already in the playlist (skipped): **68**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **39**
+- No link found in iptv-org (not added): **41**
 - Exact duplicate lines removed: **0**
 
 ### Already in the playlist
@@ -77,8 +77,6 @@
 - B4U Music
 - EPIC Music
 - Mastiii
-- colors bangla cinema
-- colors bangla
 - Zoom
 
 ### No link found
@@ -119,6 +117,8 @@
 - MTV HD
 - MTV Beats
 - Sun Bangla
+- colors bangla cinema
+- colors bangla
 - Showbox
 - Zing
 
@@ -135,6 +135,8 @@
 - Sony MAX HD  ->  Sony Max
 - Sony MAX 1  ->  Sony Max
 - Zee Cinema HD  ->  Zee Cinema HD, Zee Cinema APAC
+- colors bangla cinema  ->  Colors
+- colors bangla  ->  Colors
 - Zing  ->  Zingabad
 
 ### Debug
