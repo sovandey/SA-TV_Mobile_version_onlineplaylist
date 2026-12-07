@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-05 15:07 UTC
+## SA-TV: wanted channels added - 2026-12-07 12:51 UTC
 
 - Wanted: **106**
 - Added, link tested and works: **0**
@@ -131,9 +131,9 @@
 - Colors Cineplex HD  ->  Colors, Colors Cineplex
 - Sony MAX HD  ->  Sony Max
 - Sony MAX 1  ->  Sony Max
-- Zee Cinema HD  ->  Zee Cinema APAC
+- Zee Cinema HD  ->  Zee Cinema HD, Zee Cinema APAC
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **1939**
+- iptv-org names read: **1944**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
