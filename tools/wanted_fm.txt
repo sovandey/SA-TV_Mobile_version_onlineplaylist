@@ -6,8 +6,12 @@ Radio City 91.1 | radio city
 Vividh Bharati | vividh bharati
 AIR FM Gold | fm gold
 AIR FM Rainbow | rainbow
-Red FM 93.5 | red fm
-BIG FM 92.7 | big fm
+Red FM 93.5 | red fm (Bengali)
+BIG FM 92.7 | big fm (bengali)
 Radio Mirchi 98.3 | radio mirchi
 Fever 104 FM | fever
 Friends FM 91.9 | friends fm
+107.8 Power FM (Bengali)
+Akashvani Kolkata
+Friends FM 91.9 FM (Bengali)
+
