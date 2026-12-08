@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-07 15:29 UTC
+## SA-TV: wanted channels added - 2026-12-08 13:23 UTC
 
 - Wanted: **109**
 - Added, link tested and works: **0**
@@ -7,7 +7,7 @@
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **40**
-- Exact duplicate lines removed: **0**
+- Exact duplicate lines removed: **1**
 
 ### Already in the playlist
 - Aaj Tak
@@ -122,6 +122,9 @@
 - Showbox
 - Zing
 
+### Duplicate lines removed
+- Unique TV (576p)
+
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - India News  ->  First India News, Living India News, India News Gujarati
 - Jantantra  ->  Jantantra TV
@@ -139,5 +142,5 @@
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **2038**
+- iptv-org names read: **2036**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
