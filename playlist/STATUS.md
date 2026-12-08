@@ -1,23 +1,14 @@
-## SA-TV channel check - 2026-12-08 13:25 UTC
+## SA-TV channel check - 2026-12-08 17:20 UTC
 
-- Working links: **254 / 334**
-- Replaced automatically: **3**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **69**
-
-### Replaced automatically
-- Ananda TV
-- Ekushey TV
-- My TV
+- Working links: **256 / 337**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **3**
+- Still failing from the test server: **68**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Rupasi Bangla
-- Dhoom Music
-- ZB Cinema
 - Bengali Beats
-- ZB Cartoon (1080p)
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -43,11 +34,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jamuna TV
 - Mohona TV
 - Nagorik TV
+- News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
 - Star News
-- ZB Cartoon
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
@@ -59,14 +50,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 4 HD
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
+- Aaj Tak
+- CNBC Awaaz
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
-- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- Gangaur TV
 - NewStar
 - Powran Media
 - Sony YAY!
@@ -76,9 +69,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Anjan TV (720p)
 - Manoranjan TV (576p)
+- AIR FM Gold
