@@ -7,7 +7,7 @@
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **40**
-- Exact duplicate lines removed: **1**
+- Exact duplicate lines removed: **0**
 
 ### Already in the playlist
 - Aaj Tak
@@ -121,9 +121,6 @@
 - colors bangla cinema
 - Showbox
 - Zing
-
-### Duplicate lines removed
-- Unique TV (576p)
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - India News  ->  First India News, Living India News, India News Gujarati
