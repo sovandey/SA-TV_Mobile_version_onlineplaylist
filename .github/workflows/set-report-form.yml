@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       form_link:
-        description: "Google Form pre-filled link (https://docs.google.com/forms/d/e/.../viewform?...)"
+        description: "Google Form pre-filled link (https://docs.google.com/forms/d/e/1FAIpQLSeTGjMvPtAJI6z4o74F7tsVM85AQtM0XRdn13pnxH7MkPaFEA/viewform?usp=pp_url)"
         type: string
         required: true
 
