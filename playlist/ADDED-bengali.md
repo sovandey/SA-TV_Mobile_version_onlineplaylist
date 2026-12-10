@@ -1,17 +1,25 @@
-## SA-TV: wanted channels added - 2026-12-10 05:53 UTC
+## SA-TV: wanted channels added - 2026-12-10 06:29 UTC
 
-- Wanted: **11**
-- Added, link tested and works: **0**
-- Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **2**
+- Wanted: **15**
+- Added, link tested and works: **1**
+- Added but NOT verified (include_unverified): **2**
+- Already in the playlist (skipped): **3**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **9**
 - Exact duplicate lines removed: **0**
 
+### Added (tested)
+- M3U World 4k
+
+### Added but not verified
+- Travelxp HD
+- Travelxp 4K HDR
+
 ### Already in the playlist
 - colors bangla
 - Zodiak TV
+- Nickelodeon
 
 ### No link found
 - Sun Bangla
