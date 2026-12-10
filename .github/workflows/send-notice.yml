@@ -1,0 +1,48 @@
+name: Send notification to all users
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Title (max 60 letters)"
+        type: string
+        required: true
+      message:
+        description: "Message (max 300 letters)"
+        type: string
+        required: true
+      link:
+        description: "Optional link that opens when the user taps (must start with https://)"
+        type: string
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist-agent
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write the notification into playlist/config.json
+        env:
+          TITLE: ${{ inputs.title }}
+          MESSAGE: ${{ inputs.message }}
+          URL: ${{ inputs.link }}
+        run: python tools/send_notice.py
+      - name: Commit
+        run: |
+          git config user.name "satv-bot"
+          git config user.email "satv-bot@users.noreply.github.com"
+          git add playlist/config.json
+          git commit -m "Send notification [skip ci]"
+          git pull --rebase
+          git push

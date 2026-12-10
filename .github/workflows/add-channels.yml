@@ -7,10 +7,11 @@ on:
         description: "Which channels to add"
         type: choice
         options:
-          - Indian Bengali
           - hindi
           - kids
           - fm
+          - hindi_more
+          - bengali
         default: hindi
       include_unverified:
         description: "Also add the best link of channels that fail the test (India-only streams look dead from USA)"
@@ -44,6 +45,12 @@ jobs:
               WANTED_FILE=tools/wanted_kids.txt ADD_GROUP=Kids \
               ADD_LIST_URL=https://iptv-org.github.io/iptv/categories/kids.m3u \
               ADDED_FILE=playlist/ADDED-kids.md python tools/add_channels.py ;;
+            hindi_more)
+              WANTED_FILE=tools/wanted_extra.txt ADD_PICK="Movies:20,Entertainment:30" \
+              ADDED_FILE=playlist/ADDED-more.md python tools/add_channels.py ;;
+            bengali)
+              WANTED_FILE=tools/wanted_bengali.txt ADD_GROUP="Indian Bengali" ADD_LANG=ben \
+              ADDED_FILE=playlist/ADDED-bengali.md python tools/add_channels.py ;;
             fm)
               python tools/add_radio.py ;;
             *)

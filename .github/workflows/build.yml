@@ -68,8 +68,6 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           RUN: ${{ github.run_number }}
           VERSION_OFFSET: ${{ vars.VERSION_OFFSET }}
-          ADMOB_APP_ID: ${{ vars.ADMOB_APP_ID }}
-          ADMOB_BANNER_ID: ${{ vars.ADMOB_BANNER_ID }}
         run: |
           # build number = run number + optional offset (repo variable VERSION_OFFSET), so a moved repo never goes backwards
           export VERSION_CODE=$(( ${VERSION_OFFSET:-0} + RUN ))
