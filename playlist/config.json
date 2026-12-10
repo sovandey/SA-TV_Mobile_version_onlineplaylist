@@ -11,8 +11,8 @@
   "reportEntryStatus": "",
   "reportEntryInfo": "",
   "apkSha256": "c9b21c457812ff44f41a7ebabb3bbf97ced3a3b5830905d3254387de64a47601",
-  "noticeId": 0,
-  "noticeTitle": "",
-  "noticeText": "",
-  "noticeUrl": ""
+  "noticeId": 1,
+  "noticeTitle": "this is a test",
+  "noticeText": "Hi all How r u",
+  "noticeUrl": "https://www.google.com/"
 }
