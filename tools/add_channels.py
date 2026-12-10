@@ -14,6 +14,7 @@ SA-TV: add a wanted list of channels (tools/wanted_hindi.txt) to playlist/channe
 GitHub servers are in the USA: an India-only stream may fail the test there. Run the workflow with
 "include_unverified" ticked to add the best candidate of those channels too (marked in ADDED.md).
 """
+import collections
 import concurrent.futures as cf
 import os
 import re
@@ -29,6 +30,12 @@ GROUP = os.environ.get("ADD_GROUP", "Hindi")
 LANG_CODE = os.environ.get("ADD_LANG", "hin")
 INCLUDE_UNVERIFIED = os.environ.get("INCLUDE_UNVERIFIED", "false").strip().lower() == "true"
 MAX_ADD = 2
+# ADD_PICK="Movies:20,Entertainment:30": also pick N working channels of these iptv-org categories
+PICKS = []
+for _p in os.environ.get("ADD_PICK", "").split(","):
+    _c, _, _n = _p.partition(":")
+    if _c.strip() and _n.strip().isdigit():
+        PICKS.append((_c.strip(), int(_n.strip())))
 
 
 def clean(name):
@@ -85,8 +92,8 @@ def build_pool():
             texts.append((text, src.rstrip("/").endswith("/index.m3u")))
         except Exception as e:
             print("source not reachable, skipped:", src, e)
-    exact, nohd, names = {}, {}, []
-    for text, only_india in texts:
+    exact, nohd, names, main = {}, {}, [], []
+    for idx, (text, only_india) in enumerate(texts):
         for extinf, url in cc._scan(text):
             if "," not in extinf:
                 continue
@@ -97,13 +104,15 @@ def build_pool():
             raw = extinf.rsplit(",", 1)[1].strip()
             nm = clean(raw)
             names.append(nm)
+            if idx == 0:
+                main.append((url, extinf))  # the main (Hindi) list, used for the category picks
             q = quality(raw)
             feed = (m.group(1).split("@")[1].lower() if m and "@" in m.group(1) else "")
             # iptv-org marks HD streams with tvg-id "...@HD": register them as "<name> HD"
             exact_key = key(nm + " HD") if feed == "hd" and not re.search(r"\bhd\b", nm.lower()) else key(nm)
             exact.setdefault(exact_key, []).append((url, extinf, q))
             nohd.setdefault(key_nohd(nm), []).append((url, extinf, q))
-    return exact, nohd, names
+    return exact, nohd, names, main
 
 
 def candidates_for(name, exact, nohd, known_urls):
@@ -148,7 +157,7 @@ def main():
         print("playlist empty - nothing to do")
         return 1
     try:
-        exact, nohd, pool_names = build_pool()
+        exact, nohd, pool_names, main_list = build_pool()
     except Exception as e:
         print("iptv-org Hindi list not reachable - nothing changed:", e)
         return 1
@@ -205,6 +214,43 @@ def main():
         else:
             (unverified if flag else added).append(w)
 
+    # 2b) pick N working channels of a category (Movies / Entertainment ...) from the main list
+    groups_seen = collections.Counter()
+    for _u, _x in main_list:
+        _g = re.search(r'group-title="([^"]*)"', _x)
+        groups_seen[_g.group(1) if _g else "(none)"] += 1
+    existing |= {key(e["name"]) for e in new_entries}
+    picked, picked_unver = {}, {}
+    for cat, n in PICKS:
+        best = {}
+        for url, extinf in main_list:
+            g = re.search(r'group-title="([^"]*)"', extinf)
+            if not g or cat.lower() not in g.group(1).lower() or "," not in extinf:
+                continue
+            raw = extinf.rsplit(",", 1)[1].strip()
+            if re.search(r"not 24/7|geo-?blocked", raw, re.I):
+                continue
+            nm = clean(raw)
+            k = key(nm)
+            if not k or k in existing or url in known_urls:
+                continue
+            q = quality(raw)
+            if k not in best or q > best[k][0]:
+                best[k] = (q, nm, url, extinf)
+        ranked = sorted(best.values(), key=lambda t: (-t[0], t[1].lower()))[: n * 3]
+        with cf.ThreadPoolExecutor(max_workers=24) as ex:
+            oks = list(ex.map(lambda t: cc.alive(t[2]), ranked))
+        good = [t for t, ok in zip(ranked, oks) if ok][:n]
+        unver = []
+        if len(good) < n and INCLUDE_UNVERIFIED:
+            unver = [t for t, ok in zip(ranked, oks) if not ok][: n - len(good)]
+        for _q, nm, url, extinf in good + unver:
+            known_urls.add(url)
+            existing.add(key(nm))
+            new_entries.append({"extinf": new_extinf(nm, extinf), "name": nm, "url": url, "comments": []})
+        picked[cat] = [t[1] for t in good]
+        picked_unver[cat] = [t[1] for t in unver]
+
     # 3) write the playlist
     lines = list(header)
     if lines and lines[-1].strip():
@@ -257,6 +303,12 @@ def main():
                          ("No link found", notfound), ("Duplicate lines removed", removed)):
         if names:
             rep += [f"### {title}"] + [f"- {n}" for n in names] + [""]
+    for cat, names in picked.items():
+        rep += [f"### Picked from category '{cat}': {len(names)} tested + {len(picked_unver[cat])} not verified"]
+        rep += [f"- {n}" for n in names] + [f"- {n}  (not verified)" for n in picked_unver[cat]] + [""]
+    if PICKS:
+        rep += ["### Categories (group-title) found in the main list"]
+        rep += [f"- {g}: {c}" for g, c in groups_seen.most_common(15)] + [""]
     if similar:
         rep += ["### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)"]
         rep += [f"- {w}  ->  {', '.join(v)}" for w, v in similar.items()] + [""]

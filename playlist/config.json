@@ -6,10 +6,13 @@
   "notes": "Hi every one please update the version",
   "autoSources": true,
   "blocked": [],
-  "adsEnabled": true,
   "reportUrl": "",
   "reportEntryChannel": "",
   "reportEntryStatus": "",
   "reportEntryInfo": "",
-  "apkSha256": "35fd53bdfbe7dc53af44a4d21133608fe883519da05e3b6084c7a59cc37ea0e0"
+  "apkSha256": "35fd53bdfbe7dc53af44a4d21133608fe883519da05e3b6084c7a59cc37ea0e0",
+  "noticeId": 0,
+  "noticeTitle": "",
+  "noticeText": "",
+  "noticeUrl": ""
 }

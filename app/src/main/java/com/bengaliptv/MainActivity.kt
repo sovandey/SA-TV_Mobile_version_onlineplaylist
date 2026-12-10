@@ -163,7 +163,9 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
         )
         super.onCreate(savedInstanceState)
-        initAds(this)
+        Stats.init(this)
+        Notices.schedule(this)
+        if (!isTvDevice(this)) Notices.askPermission(this)
         if (Build.VERSION.SDK_INT >= 28) {
             val lp = window.attributes
             lp.layoutInDisplayCutoutMode =
@@ -273,9 +275,8 @@ private fun SATVApp(bundled: List<Channel>) {
                 val cfgJob = async(Dispatchers.IO) { RemoteSources.loadConfig(app) }
                 val curatedJob = async(Dispatchers.IO) { RemoteSources.loadCurated(app) }
                 config = cfgJob.await()
-                config?.let { AdsState.enabled = it.adsEnabled }
+                config?.let { notice = Notices.pending(context, it) }
                 curated = curatedJob.await()
-                ListInfo.text = RemoteSources.curatedInfo
             }
             // 2) extra channels from public lists (Sports / Kids / Hindi / FM)
             launch {
@@ -302,6 +303,10 @@ private fun SATVApp(bundled: List<Channel>) {
             .filter { it.name.lowercase().trim() !in blocked }
     }
 
+    var notice by remember { mutableStateOf<Notice?>(null) }
+    var showStats by remember {
+        mutableStateOf(!context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).getBoolean("stats_asked", false))
+    }
     var showWelcome by remember {
         mutableStateOf(
             !isTvDevice(context) &&
@@ -344,6 +349,11 @@ private fun SATVApp(bundled: List<Channel>) {
         val updateShowing = cfg != null && cfg.latestVersionCode > BuildConfig.VERSION_CODE
         if (!splash && showWelcome && !updateShowing) {
             WelcomeDialog { showWelcome = false }
+        } else if (!splash && !showWelcome && showStats && Stats.available && !updateShowing) {
+            StatsConsentDialog { showStats = false }
+        } else {
+            val n = notice
+            if (n != null && !splash && !showWelcome && !updateShowing) NoticeDialog(n) { notice = null }
         }
     }
 }
@@ -767,8 +777,6 @@ private fun VersionFooter(onCheck: () -> Unit) {
     val footerContext = LocalContext.current
     Column(Modifier.fillMaxWidth().padding(vertical = 14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Text("SA-TV  v${BuildConfig.VERSION_NAME}  (build ${BuildConfig.VERSION_CODE})", color = Muted, fontSize = 11.sp)
-        Text("Playlist: ${BuildConfig.REPO}", color = Muted, fontSize = 10.sp)
-        if (ListInfo.text.isNotBlank()) Text(ListInfo.text, color = Muted, fontSize = 10.sp)
         TextButton(onClick = onCheck) { Text("Check for updates", color = Accent, fontSize = 13.sp) }
         if (!isTvDevice(footerContext)) {
             TextButton(onClick = { openWebsite(footerContext) }) { Text("Visit our blog", color = Accent, fontSize = 13.sp) }
@@ -962,6 +970,7 @@ private fun LivePlayerScreen(
 
     // stream loading
     LaunchedEffect(current.url, attempt) {
+        if (attempt == 0) Stats.event("channel_play", "channel" to current.name, "category" to current.group)
         errorText = null
         retryCount = 0
         buffering = true
@@ -1505,8 +1514,9 @@ private fun LivePlayerScreen(
                     Spacer(Modifier.width(6.dp))
                     Text("LIVE  •  ${channelCategory(current) ?: ""}", color = Muted, fontSize = 12.sp)
                 }
-                Text("⚑  Is this channel working? Tell us", color = Accent, fontSize = 12.sp,
-                    modifier = Modifier.clickable { showReport = true }.padding(top = 8.dp, bottom = 2.dp))
+                OutlinedButton(onClick = { showReport = true }, modifier = Modifier.padding(top = 8.dp)) {
+                    Text("⚠  Channel not working?  Tell us", fontSize = 13.sp)
+                }
                 Spacer(Modifier.height(4.dp))
                 Text("Swipe up/down: left side = brightness, right side = volume  •  Double-tap = play/pause",
                     color = Muted, fontSize = 10.sp)
@@ -1522,14 +1532,7 @@ private fun LivePlayerScreen(
                 items(channels, key = { it.url }, contentType = { "channel" }) { ch ->
                     ChannelCard(ch, ch.url == current.url) { switchTo(ch) }
                 }
-                item {
-                    val adShown = !isTv && AdsState.enabled
-                    Spacer((if (adShown) Modifier else Modifier.navigationBarsPadding()).height(12.dp))
-                }
-            }
-            // banner at the very bottom of the portrait player screen (not on TV, not in full screen / PiP)
-            if (!isTv && AdsState.enabled) {
-                AdBanner(Modifier.background(Bg).navigationBarsPadding())
+                item { Spacer(Modifier.navigationBarsPadding().height(12.dp)) }
             }
         }
     }

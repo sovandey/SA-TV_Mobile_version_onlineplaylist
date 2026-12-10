@@ -222,3 +222,47 @@ Notun channel list `tools/wanted_hindi.txt` e ache (106 ta naam, ekta line e ekt
 - Phone e header e search (⌕) er pashe **Share** icon. Chaple WhatsApp, Telegram, Messenger, SMS ityadi share menu khole, ar app er download link pathay: `https://github.com/OWNER/REPO/releases/latest/download/SA-TV.apk` (OWNER/REPO app build er repo theke nijei nay). Prothom release publish na korle ei link kaj korbe na. Android TV te share button nei.
 - Blog (`itsupportbangla.blogspot.com`) app khulle **nijer theke browser e khole na**. Tar bodole: (1) prothom install er por ekbar "Open blog / Not now" popup, (2) list er niche "Visit our blog" link. Blog URL bodlate `app/src/main/java/com/bengaliptv/Share.kt` er `BLOG_URL`.
 - Tomar `playlist/channels.m3u` e 3 ta channel er group naam vul chhilo (`Indian Bengala`, `indian Bengali`), `Indian Bengali` kore diyechi, noile oi channel category te dekhato na.
+
+## 23. Fixed24: dashboard (koto user, kon desh/shohor, online, download)
+Dashboard = **Firebase console** (console.firebase.google.com). Shudhu tomar Google account diye khola jay, onno keu dekhte pabe na.
+### Ekbar setup
+1. console.firebase.google.com -> **Add project** (Google Analytics on rakho).
+2. Project e **Add app -> Android**. Package name likho exactly: `com.bengaliptv`. App register koro.
+3. **google-services.json** download koro. Eta GitHub repo te `app/` folder e upload koro (path: `app/google-services.json`). Eta na dile statistics bondho thake, build e kono error ashe na.
+4. Build workflow chalao (publish tick) ar notun APK install koro. Prothom start e "Help improve SA-TV?" popup ashbe, **Allow** chapo (nijer phone theke test korte).
+### Dashboard e ki dekhbe
+- **Analytics -> Realtime**: ekhon koto jon online (last 30 minute), kon desh/shohor.
+- **Analytics -> Dashboard**: koto active user (din/shaptaho/mash), desh onujayi user.
+- **Analytics -> Events -> `channel_play`**: kon channel/category shobcheye beshi dekhe (parameter `channel`, `category`). `share_tap`: koto bar share chapa holo. Parameter dekhte Custom definitions e `channel` ar `category` register korte hobe (ekbar).
+- Notun data Realtime e kichu second e ashe. Baki report e 24 ghonta porjonto deri hote pare.
+### Download koto
+- GitHub: `https://api.github.com/repos/OWNER/REPO/releases` kholo (browser e), prottek release er `SA-TV.apk` er `download_count` dekhbe. Eta tomar share link ar in-app update er download gulo-o gone, tai eta "unique user" na.
+### Sabdhan
+- Shudhu je user "Allow" chapbe tar data ashbe, tai total user er cheye kom dekhabe.
+- Location approximate (IP theke desh/shohor), GPS na.
+- `PRIVACY.md` e privacy policy template ache. Eta nijer blog e page hishebe publish koro, ar email boshao. AdMob/Play Store e policy link lage.
+
+## 24. Fixed25: 4 channel + 20 Movies + 30 Entertainment (tested links)
+- Actions -> **Add wanted channels (tested links only)** -> **list = hindi_more** -> **include_unverified** tick -> Run workflow.
+- Tool iptv-org Hindi list theke: (1) `tools/wanted_extra.txt` er naam (Epic Crimes, History TV18 HD, Zee Horror Nights, Zee Dill Se), (2) **Movies** category theke 20 ta, (3) **Entertainment** category theke 30 ta channel khuje, prottek link test kore `Hindi` group e jore. Playlist e already thaka channel abar jore na. `Geo-Blocked` ar `Not 24/7` tag wala channel pick kora hoy na (kintu naam dewa History TV18 HD tool khuje, India-only hole test e fail korte pare, tai include_unverified).
+- Test e fail korle (India-only) include_unverified tick thakle shobcheye bhalo quality er untested link diye sonkha purn kore, report e "not verified" lekha thake.
+- Report: `playlist/ADDED-more.md`. Sheshe "Categories found in the main list" dekhabe, jodi category naam (Movies/Entertainment) onno rokom hoy tahole ekhane dekhe `ADD_PICK` bodlano jabe.
+- Tool ekhon playlist e thaka "same naam + same link" duplicate line o soriye dey (report e "Duplicate lines removed").
+
+## 25. Fixed26: ad soriye deya, notification, report setup
+- **Ad (AdMob)** puro soriye deya hoyeche. App e kono ad ashbe na.
+- List er niche "Playlist: repo naam / loaded from GitHub" line ar dekhabe na.
+### A. "Channel not working? Yes/No" report setup (ekbar, 5 minute)
+1. forms.google.com e notun form banao. 3 ta "Short answer" proshno: `Channel`, `Status`, `Info` (kono ta Required na). Form Settings e: sign-in lagbe na, 1 response limit bondho, email collect bondho.
+2. Form er upore ⋮ (3 dot) -> **Get pre-filled link**. Proshno gulor uttor e likho: Channel -> `channel`, Status -> `status`, Info -> `info`. **Get link** -> **Copy link**.
+3. GitHub -> Actions -> **Set report form (channel working? Yes/No)** -> Run workflow -> link ta paste koro -> Run.
+4. Form er **Responses** tab -> Sheets icon -> Google Sheet e sob report dekhbe (kon channel, Working/Not working, link). Notun APK lagbe na.
+- Setup na thakle player e "Channel not working?" chaple "Reports are not available right now" dekhay.
+### B. Notification pathano (Firebase chhara, free)
+- Actions -> **Send notification to all users** -> Run workflow -> Title, Message, (chaile https link) likho.
+- App protiti ~3 ghontay background e config check kore, notun hole phone e notification dey. Mane **instant na**, kichu ghonta lage. Phone notification bondho rakhle (ba Android 13+ e Allow na dile) next bar app khulle popup hishebe dekhay.
+- Notun install kora phone puroni notification dekhbe na.
+- Instant push chaile Firebase Cloud Messaging lagbe (free, kintu google-services.json lage).
+### C. Channel add
+- Actions -> Add wanted channels -> list: `hindi`, `hindi_more`, `bengali` (tools/wanted_bengali.txt), `kids`, `fm`.
+- Playlist e 2 ta vul group naam thik kora hoyeche (`Indian Bangla` -> `Indian Bengali`, `Entertainment;Kids` -> `Kids`), noile oi channel kono category te dekhato na.

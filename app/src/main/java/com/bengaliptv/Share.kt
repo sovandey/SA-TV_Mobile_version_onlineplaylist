@@ -21,6 +21,7 @@ const val BLOG_URL = "https://itsupportbangla.blogspot.com"
 
 /** Opens the share sheet (WhatsApp, Telegram, Messenger, SMS ...) with a download link of this app. */
 fun shareApp(context: Context) {
+    Stats.event("share_tap")
     val link = "https://github.com/${BuildConfig.REPO}/releases/latest/download/SA-TV.apk"
     val text = "SA-TV: Bengali, Bangladesh, Hindi, Sports TV ar FM Radio, free live! Download the app:\n$link"
     val send = Intent(Intent.ACTION_SEND).apply {
