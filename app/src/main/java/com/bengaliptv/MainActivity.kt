@@ -258,6 +258,7 @@ private fun categoryEmoji(cat: String?): String = when (cat) {
 @Composable
 private fun SATVApp(bundled: List<Channel>) {
     val context = LocalContext.current
+    var notice by remember { mutableStateOf<Notice?>(null) }
     var splash by remember { mutableStateOf(true) }
     var curated by remember { mutableStateOf<List<Channel>?>(null) }
     var config by remember { mutableStateOf<RemoteConfig?>(null) }
@@ -303,7 +304,6 @@ private fun SATVApp(bundled: List<Channel>) {
             .filter { it.name.lowercase().trim() !in blocked }
     }
 
-    var notice by remember { mutableStateOf<Notice?>(null) }
     var showStats by remember {
         mutableStateOf(!context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).getBoolean("stats_asked", false))
     }
@@ -970,7 +970,7 @@ private fun LivePlayerScreen(
 
     // stream loading
     LaunchedEffect(current.url, attempt) {
-        if (attempt == 0) Stats.event("channel_play", "channel" to current.name, "category" to current.group)
+        if (attempt == 0) Stats.event("channel_play", "channel" to current.name, "category" to current.group.orEmpty())
         errorText = null
         retryCount = 0
         buffering = true
