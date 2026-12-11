@@ -1,38 +1,33 @@
-## SA-TV channel check - 2026-12-10 07:13 UTC
+## SA-TV channel check - 2026-12-11 02:08 UTC
 
-- Working links: **256 / 343**
+- Working links: **268 / 345**
 - Replaced automatically: **1**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **74**
+- Still failing from the test server: **64**
 
 ### Replaced automatically
-- Travelxp HD
+- EPIC Music
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Khushboo Bangla SD
+- Jalsha Movies
 - Bengali Beats
-- ZB Cartoon (1080p)
 - ATN Bangla
 - Bangla Vision
 - NTV
 - Asian TV
-- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
-- Channel 16
 - Channel 24
 - Channel I
 - DBC News
 - Deepto TV
 - Desh TV
-- Doyel TV
 - Duronto TV
 - Ekattor TV
 - Ekhon TV
@@ -44,13 +39,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jonmobhumi TV
 - Mohona TV
 - Nagorik TV
-- NAN TV
-- News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
 - Star News
-- ZB Cartoon
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
@@ -63,17 +55,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
 - Aaj Tak
-- Sansad TV 2
+- NDTV India
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
-- ALL Time MOVIES
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
 - NewStar
-- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
