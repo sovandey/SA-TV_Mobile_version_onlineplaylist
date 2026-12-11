@@ -1,12 +1,12 @@
-## SA-TV: wanted channels added - 2026-12-08 13:23 UTC
+## SA-TV: wanted channels added - 2026-12-11 14:26 UTC
 
-- Wanted: **109**
+- Wanted: **106**
 - Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **69**
+- Already in the playlist (skipped): **68**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **40**
+- No link found in iptv-org (not added): **38**
 - Exact duplicate lines removed: **0**
 
 ### Already in the playlist
@@ -77,7 +77,6 @@
 - B4U Music
 - EPIC Music
 - Mastiii
-- colors bangla
 - Zoom
 
 ### No link found
@@ -117,8 +116,6 @@
 - MTV
 - MTV HD
 - MTV Beats
-- Sun Bangla
-- colors bangla cinema
 - Showbox
 - Zing
 
@@ -135,9 +132,8 @@
 - Sony MAX HD  ->  Sony Max
 - Sony MAX 1  ->  Sony Max
 - Zee Cinema HD  ->  Zee Cinema HD, Zee Cinema APAC
-- colors bangla cinema  ->  Colors
 - Zing  ->  Zingabad
 
 ### Debug
-- iptv-org names read: **2036**
+- iptv-org names read: **2037**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
