@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-08 13:23 UTC
+## SA-TV: wanted channels added - 2026-12-11 14:27 UTC
 
 - Wanted: **30**
 - Added, link tested and works: **0**
@@ -55,5 +55,5 @@
 - Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon, Nickelodeon HD
 
 ### Debug
-- iptv-org names read: **2157**
+- iptv-org names read: **2155**
 - first names: 3ABN Kids, 4 Fun Kids, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, ABC Entertains, ABC Kids, ADO TV, Afarin Baxcha, Afarin TV
