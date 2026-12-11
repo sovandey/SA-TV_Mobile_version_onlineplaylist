@@ -989,6 +989,9 @@ private fun LivePlayerScreen(
                     current.logo?.takeIf { it.isNotBlank() }?.let { setArtworkUri(Uri.parse(it)) }
                 }
                 .build()
+            // fresh decoder for every channel: re-using the old one is what leaves a green line on some TVs/phones
+            exoPlayer.stop()
+            exoPlayer.clearMediaItems()
             exoPlayer.setMediaItem(
                 MediaItem.Builder()
                     .setUri(links.getOrElse(attempt) { current.url })
@@ -1265,7 +1268,7 @@ private fun LivePlayerScreen(
                 }
         ) {
             if (isRadio) RadioArt(current.name, playing)
-            else VideoSurface(exoPlayer, fitMode, videoRatio, Modifier.fillMaxSize())
+            else androidx.compose.runtime.key(current.url) { VideoSurface(exoPlayer, fitMode, videoRatio, Modifier.fillMaxSize()) }
 
             if (!isRadio) {
                 SaTvWatermark(
@@ -1486,7 +1489,7 @@ private fun LivePlayerScreen(
     if (inPipMode) {
         Box(Modifier.fillMaxSize().background(Color.Black)) {
             if (isRadio) RadioArt(current.name, playing)
-            else VideoSurface(exoPlayer, 0, videoRatio, Modifier.fillMaxSize())
+            else androidx.compose.runtime.key(current.url) { VideoSurface(exoPlayer, 0, videoRatio, Modifier.fillMaxSize()) }
             if (!isRadio) SaTvWatermark(Modifier.align(Alignment.TopEnd).padding(6.dp), visible = true, compact = true)
         }
         return
