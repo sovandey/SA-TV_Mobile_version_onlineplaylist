@@ -1,17 +1,18 @@
-## SA-TV channel check - 2026-12-11 02:08 UTC
+## SA-TV channel check - 2026-12-11 14:28 UTC
 
-- Working links: **268 / 345**
-- Replaced automatically: **1**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **64**
-
-### Replaced automatically
-- EPIC Music
+- Working links: **267 / 350**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **70**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Dhoom Music
+- ZB Music
+- ZB Cinema
+- Colors Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -39,8 +40,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jonmobhumi TV
 - Mohona TV
 - Nagorik TV
+- NAN TV
 - News 24
 - Nexus TV
+- NTV Europe
 - RTV
 - Star News
 - Sony Sports Ten 1
@@ -54,11 +57,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 4 HD
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
-- Aaj Tak
-- NDTV India
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
@@ -75,3 +77,4 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Hindi (576p)
 - Manoranjan TV (576p)
 - Travelxp 4K HDR
+- Pocket Films
