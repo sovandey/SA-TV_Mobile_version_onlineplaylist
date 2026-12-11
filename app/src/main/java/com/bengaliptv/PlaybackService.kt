@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
+import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy
@@ -22,7 +23,10 @@ object Playback {
             .setConnectTimeoutMs(15_000)
             .setReadTimeoutMs(20_000)
             .setUserAgent("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36")
-        val p = ExoPlayer.Builder(app)
+        // If the hardware decoder fails to start, Android tries the next decoder (often a software one)
+        // instead of giving a black screen / "Stream could not be played".
+        val renderers = DefaultRenderersFactory(app).setEnableDecoderFallback(true)
+        val p = ExoPlayer.Builder(app, renderers)
             .setMediaSourceFactory(
                 DefaultMediaSourceFactory(app)
                     .setDataSourceFactory(http)

@@ -1615,6 +1615,18 @@ private fun RadioArt(name: String, playing: Boolean) {
     val b2 = transition.animateFloat(0.25f, 1f, infiniteRepeatable(tween(430, easing = LinearEasing), RepeatMode.Reverse), label = "b2")
     val b3 = transition.animateFloat(0.25f, 1f, infiniteRepeatable(tween(580, easing = LinearEasing), RepeatMode.Reverse), label = "b3")
     val b4 = transition.animateFloat(0.25f, 1f, infiniteRepeatable(tween(470, easing = LinearEasing), RepeatMode.Reverse), label = "b4")
+    // SA-TV logo: gentle pulse + two sound-wave rings that grow and fade
+    val pulse = transition.animateFloat(
+        1f, 1.07f,
+        infiniteRepeatable(tween(900, easing = androidx.compose.animation.core.FastOutSlowInEasing), RepeatMode.Reverse),
+        label = "pulse"
+    )
+    val ring1 = transition.animateFloat(0f, 1f, infiniteRepeatable(tween(1800, easing = LinearEasing), RepeatMode.Restart), label = "ring1")
+    val ring2 = transition.animateFloat(
+        0f, 1f,
+        infiniteRepeatable(tween(1800, easing = LinearEasing), RepeatMode.Restart, androidx.compose.animation.core.StartOffset(900)),
+        label = "ring2"
+    )
     Box(
         Modifier.fillMaxSize().background(
             Brush.verticalGradient(listOf(Color(0xFF16324A), Color(0xFF0B1220)))
@@ -1622,10 +1634,35 @@ private fun RadioArt(name: String, playing: Boolean) {
         contentAlignment = Alignment.Center
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("📻", fontSize = 46.sp)
-            Spacer(Modifier.height(8.dp))
+            Box(Modifier.size(116.dp), contentAlignment = Alignment.Center) {
+                androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) {
+                    if (playing) {
+                        val maxRadius = size.minDimension / 2f
+                        for (p in listOf(ring1.value, ring2.value)) {
+                            drawCircle(
+                                color = Accent.copy(alpha = (1f - p) * 0.55f),
+                                radius = maxRadius * (0.62f + 0.38f * p),
+                                style = androidx.compose.ui.graphics.drawscope.Stroke(width = 3.dp.toPx())
+                            )
+                        }
+                    }
+                }
+                Image(
+                    painter = painterResource(id = R.drawable.satv_logo),
+                    contentDescription = "SA-TV",
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.size(70.dp)
+                        .graphicsLayer {
+                            val s = if (playing) pulse.value else 1f
+                            scaleX = s
+                            scaleY = s
+                        }
+                        .clip(CircleShape)
+                )
+            }
+            Spacer(Modifier.height(6.dp))
             Row(
-                Modifier.height(34.dp),
+                Modifier.height(28.dp),
                 horizontalArrangement = Arrangement.spacedBy(5.dp),
                 verticalAlignment = Alignment.Bottom
             ) {
