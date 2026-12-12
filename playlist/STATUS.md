@@ -1,16 +1,15 @@
-## SA-TV channel check - 2026-12-11 18:48 UTC
+## SA-TV channel check - 2026-12-12 10:49 UTC
 
-- Working links: **270 / 350**
+- Working links: **274 / 350**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **69**
+- Still failing from the test server: **64**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Bangla Plus
-- Ten TV Prime
+- Colors Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -22,7 +21,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- CBN TV USA
 - Channel 24
 - Channel I
 - DBC News
@@ -32,18 +30,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
-- G TV
 - Global TV
 - Green TV
 - Independent TV
 - Jamuna TV
-- Jonmobhumi TV
 - Mohona TV
 - Nagorik TV
 - News 24
 - Nexus TV
+- NTV Europe
 - RTV
-- SRK
+- SA TV
 - Star News
 - Sony Sports Ten 1
 - Sony Sports Ten 2
@@ -59,12 +56,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
-- ALL Time MOVIES
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- NewStar
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
