@@ -1,13 +1,13 @@
-## SA-TV: wanted channels added - 2026-12-13 18:29 UTC
+## SA-TV: wanted channels added - 2026-12-13 21:30 UTC
 
 - Wanted: **106**
 - Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **68**
+- Already in the playlist (skipped): **80**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **38**
-- Exact duplicate lines removed: **0**
+- No link found in iptv-org (not added): **26**
+- Exact duplicate lines removed: **18**
 
 ### Already in the playlist
 - Aaj Tak
@@ -19,6 +19,7 @@
 - DD News
 - DD News HD
 - Good News Today
+- India News
 - India TV
 - Live Times
 - NDTV India
@@ -26,6 +27,7 @@
 - News Nation
 - News 1 India
 - Republic Bharat
+- Sansad TV 1
 - Sansad TV 1 HD
 - Sansad TV 2
 - Sansad TV 2 HD
@@ -41,6 +43,7 @@
 - Anmol TV
 - Big Magic
 - Colors
+- Colors HD
 - Colors Rishtey
 - Dangal
 - Dangal 2
@@ -48,12 +51,15 @@
 - DD National HD
 - EPIC Bharat
 - &TV
+- &TV HD
 - Shemaroo TV
 - Shemaroo Umang
 - Sony Pal
 - Sony Entertainment Television HD
+- Sony SAB
 - Sony SAB HD
 - Star Bharat
+- Star Bharat HD
 - Star Plus
 - Star Plus HD
 - Star Utsav
@@ -62,6 +68,7 @@
 - B4U Kadak
 - B4U Movies
 - Colors Cineplex
+- Colors Cineplex HD
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Goldmines
@@ -69,70 +76,75 @@
 - Manoranjan TV
 - Shemaroo Josh
 - Sony MAX
+- Sony MAX HD
 - Sony MAX 2
 - Sony Wah
+- Star Gold HD
 - Star Utsav Movies
+- Zee Bollywood
 - Zee Cinema
+- &pictures
 - 9XM
 - B4U Music
 - EPIC Music
 - Mastiii
+- Zing
 - Zoom
 
 ### No link found
 - APN News
-- India News
 - Jantantra
-- Sansad TV 1
 - Zee News HD
-- Colors HD
 - EPIC Parivar
-- &TV HD
 - Sony Entertainment Television
-- Sony SAB
-- Star Bharat HD
 - Sun Neo
 - Sun Neo HD
 - Zee TV HD
 - Action Cinema
 - Anmol Cinema
-- Colors Cineplex HD
 - Shemaroo Bollywood
-- Sony MAX HD
 - Sony MAX 1
 - Star Gold
-- Star Gold HD
 - Star Gold 2
 - Star Gold 2 HD
 - Star Gold Select
 - Star Gold Select HD
 - Star Gold Romance
 - Star Gold Thrills
-- Zee Bollywood
 - Zee Cinema HD
-- &pictures
 - &pictures HD
 - &Xplor HD
 - MTV
 - MTV HD
 - MTV Beats
 - Showbox
-- Zing
+
+### Duplicate lines removed
+- Aaj Tak HD
+- News 1 India
+- Republic Bharat
+- SANSAD TV 2
+- Anjan TV
+- Manoranjan TV
+- Shemaroo Josh
+- Mastiii
+- Anmol TV
+- BIG MAGIC
+- Comedy Tadka
+- DD Himachal Pradesh
+- Q TV
+- Star Plus HD
+- The Q India
+- Utsav Plus
+- Vii MEDIA
+- Zee TV
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
-- India News  ->  First India News, Living India News, India News Gujarati
 - Jantantra  ->  Jantantra TV
-- Sansad TV 1  ->  Sansad TV 1 HD
 - Zee News HD  ->  Zee News
-- Colors HD  ->  Colors, Colors Cineplex, Colors MENA HD
-- &TV HD  ->  &TV International, Anand TV, Pasand TV
 - Sony Entertainment Television  ->  Sony Entertainment Television HD, Vision
-- Star Bharat HD  ->  Star Bharat
-- Colors Cineplex HD  ->  Colors, Colors Cineplex
-- Sony MAX HD  ->  Sony Max
 - Sony MAX 1  ->  Sony Max
 - Zee Cinema HD  ->  Zee Cinema HD, Zee Cinema APAC
-- Zing  ->  Zingabad
 
 ### Debug
 - iptv-org names read: **2025**
