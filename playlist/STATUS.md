@@ -1,26 +1,29 @@
-## SA-TV channel check - 2026-12-12 10:49 UTC
+## SA-TV channel check - 2026-12-13 03:27 UTC
 
-- Working links: **274 / 350**
+- Working links: **263 / 350**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **64**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **72**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Colors Bangla
+- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
 - Asian TV
+- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -36,9 +39,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jamuna TV
 - Mohona TV
 - Nagorik TV
+- NAN TV
 - News 24
 - Nexus TV
-- NTV Europe
 - RTV
 - SA TV
 - Star News
@@ -60,15 +63,20 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Manoranjan TV (576p)
+- AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
