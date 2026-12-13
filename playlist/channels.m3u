@@ -145,6 +145,10 @@ https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 https://ranacable.duckdns.org/BhaktiSagor/index.m3u8
 #EXTINF:-1 tvg-id="Rana Music" tvg-name="Rana Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rana-cable-movie-110e9dc15803799c8158.png" tvg-chno="899" tvg-language="hin" tvg-country="IN" group-title="Indian Bengali",Rana Music
 https://ranacable.duckdns.org/RanaCableMusic/index.m3u8
+
+#EXTINF:-1 tvg-id="test" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/amar_bangla.png" group-title="Indian Bangla",Test
+http://103.172.152.218:8086/0.m3u8
+
 #EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-logo="https://i.imgur.com/K1HmMRz.png" group-title="Bangladesh",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8
 #EXTINF:-1 tvg-id="BanglaVision.bd@SD" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="Bangladesh",Bangla Vision
