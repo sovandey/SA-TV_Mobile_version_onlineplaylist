@@ -1,9 +1,13 @@
-## SA-TV channel check - 2026-12-13 20:31 UTC
+## SA-TV channel check - 2026-12-13 21:24 UTC
 
-- Working links: **269 / 350**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **68**
+- Working links: **491 / 590**
+- Replaced automatically: **2**
+- Reordered (working link moved first): **5**
+- Still failing from the test server: **82**
+
+### Replaced automatically
+- 9X Jalwa
+- 9X Tashan
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -11,7 +15,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jalsha Movies
 - Amar Bangla Digital
 - Mon Bangla
-- Jhankar TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -23,7 +26,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
 - Channel 24
 - Channel I
 - DBC News
@@ -36,14 +38,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
+- Jago News 24
 - Jamuna TV
 - Mohona TV
+- My TV
 - Nagorik TV
 - NAN TV
 - News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
+- SA TV
 - Star News
 - Sony Sports Ten 1
 - Sony Sports Ten 2
@@ -76,3 +81,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Manoranjan TV (576p)
 - Travelxp 4K HDR
 - Pocket Films
+- &TV HD
+- Zee Cafe
+- Sony SAB
+- The Q TV
+- TLC (India)
+- History TV18 HD Hindi
+- Zee Bollywood
+- & Pictures
+- Hindi Movie Classic 24
+- Zing
+- Only Music
+- SSLC Music
+- NDTV 24x7
