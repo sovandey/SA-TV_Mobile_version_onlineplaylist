@@ -1,15 +1,15 @@
-## SA-TV: wanted channels added - 2026-12-11 14:26 UTC
+## SA-TV: wanted channels added - 2026-12-13 18:30 UTC
 
 - Wanted: **4**
-- Added, link tested and works: **1**
+- Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **0**
+- Already in the playlist (skipped): **1**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **3**
 - Exact duplicate lines removed: **0**
 
-### Added (tested)
+### Already in the playlist
 - History TV18 HD
 
 ### No link found
@@ -17,10 +17,7 @@
 - Zee Horror Nights
 - Zee Dill Se
 
-### Picked from category 'Movies': 2 tested + 1 not verified
-- Bollywood Classic Romania
-- Bollywood HD Russia
-- Pocket Films  (not verified)
+### Picked from category 'Movies': 0 tested + 0 not verified
 
 ### Picked from category 'Entertainment': 0 tested + 0 not verified
 
@@ -34,9 +31,9 @@
 - Undefined: 15
 - Culture: 5
 - Sports: 4
-- Kids: 4
 - Education: 3
 - Business: 3
+- Kids: 3
 - Legislative: 3
 - Lifestyle: 2
 - Documentary: 2
@@ -46,5 +43,5 @@
 - Zee Horror Nights  ->  Zee Horror Nights
 
 ### Debug
-- iptv-org names read: **2037**
+- iptv-org names read: **2025**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
