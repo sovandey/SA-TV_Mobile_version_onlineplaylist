@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-11 14:22 UTC
+## SA-TV: wanted channels added - 2026-12-13 18:31 UTC
 
 - Wanted: **15**
 - Added, link tested and works: **0**
@@ -31,9 +31,8 @@
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - colors bangla cinema  ->  Colors
 - Colors Bangla HD  ->  Colors
-- nickelodeon sonic bangla  ->  Nickelodeon
 - Channel Vision  ->  Vision
 
 ### Debug
-- iptv-org names read: **1843**
+- iptv-org names read: **1831**
 - first names: Aakaash Aath, ABP Ananda, AKD Calcutta News, Akhon Kolkata, Ananda Barta, Ananda TV, ATN Bangla, ATN Bangla UK, ATN Music, Azan TV, Bangla Jago, Bangla Vision
