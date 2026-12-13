@@ -1,16 +1,17 @@
-## SA-TV channel check - 2026-12-13 18:32 UTC
+## SA-TV channel check - 2026-12-13 20:31 UTC
 
-- Working links: **266 / 350**
+- Working links: **269 / 350**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **1**
-- Still failing from the test server: **71**
+- Still failing from the test server: **68**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
-- Ten TV Prime
+- Amar Bangla Digital
+- Mon Bangla
+- Jhankar TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -23,7 +24,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV National
 - BTV News
 - Channel 1
-- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -44,7 +44,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - RTV
-- SA TV
 - Star News
 - Sony Sports Ten 1
 - Sony Sports Ten 2
@@ -74,8 +73,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Manoranjan TV (576p)
-- AIR FM Gold
 - Travelxp 4K HDR
 - Pocket Films
