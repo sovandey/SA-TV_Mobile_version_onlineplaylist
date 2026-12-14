@@ -1,19 +1,21 @@
-## SA-TV channel check - 2026-12-13 21:24 UTC
+## SA-TV channel check - 2026-12-14 09:15 UTC
 
-- Working links: **491 / 590**
-- Replaced automatically: **2**
-- Reordered (working link moved first): **5**
-- Still failing from the test server: **82**
+- Working links: **460 / 574**
+- Replaced automatically: **3**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **89**
 
 ### Replaced automatically
-- 9X Jalwa
-- 9X Tashan
+- NDTV Good Times
+- Bansal News
+- NDTV Profit
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
 - Amar Bangla Digital
+- Ten TV Prime
 - Mon Bangla
 - Bengali Beats
 - ATN Bangla
@@ -26,6 +28,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -38,12 +42,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
-- Jago News 24
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
-- NAN TV
 - News 21 Bangla TV
 - News 24
 - Nexus TV
@@ -61,13 +62,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 4 HD
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
+- Aaj Tak
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
+- ALL Time MOVIES
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
+- DD Bihar
+- Gangaur TV
 - Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
@@ -78,6 +83,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Manoranjan TV (576p)
 - Travelxp 4K HDR
 - Pocket Films
@@ -86,11 +92,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
-- History TV18 HD Hindi
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- Gangaur
 - Only Music
 - SSLC Music
-- NDTV 24x7
+- KBC News
+- MNS News
