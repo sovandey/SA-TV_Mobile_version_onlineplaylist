@@ -1,22 +1,14 @@
-## SA-TV channel check - 2026-12-14 09:15 UTC
+## SA-TV channel check - 2026-12-15 09:02 UTC
 
-- Working links: **460 / 574**
-- Replaced automatically: **3**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **89**
-
-### Replaced automatically
-- NDTV Good Times
-- Bansal News
-- NDTV Profit
+- Working links: **483 / 577**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **79**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Amar Bangla Digital
-- Ten TV Prime
-- Mon Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -28,8 +20,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
-- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -45,11 +35,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jamuna TV
 - Mohona TV
 - Nagorik TV
-- News 21 Bangla TV
+- NAN TV
 - News 24
 - Nexus TV
 - RTV
-- SA TV
 - Star News
 - Sony Sports Ten 1
 - Sony Sports Ten 2
@@ -67,13 +56,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Pal
 - Star Utsav
 - ALL Time MOVIES
+- Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- DD Bihar
-- Gangaur TV
-- Powran Media
+- Pasand TV
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
@@ -83,7 +71,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Manoranjan TV (576p)
 - Travelxp 4K HDR
 - Pocket Films
@@ -92,13 +79,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
+- History TV18 HD Hindi
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- Gangaur
+- MTV Local
 - Only Music
-- SSLC Music
-- KBC News
-- MNS News
+- NDTV 24x7
