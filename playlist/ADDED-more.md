@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-13 21:31 UTC
+## SA-TV: wanted channels added - 2026-12-16 18:42 UTC
 
 - Wanted: **4**
 - Added, link tested and works: **0**
@@ -43,5 +43,5 @@
 - Zee Horror Nights  ->  Zee Horror Nights
 
 ### Debug
-- iptv-org names read: **2025**
+- iptv-org names read: **2004**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
