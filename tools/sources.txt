@@ -4,3 +4,4 @@
 https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u
 https://iptv-org.github.io/iptv/index.m3u
 https://iptv-org.github.io/iptv/languages/ben.m3u
+https://github.com/skt019/iPlay/blob/main/assets/custom_iptv_playlist.m3u
