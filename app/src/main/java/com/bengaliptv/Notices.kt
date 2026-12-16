@@ -61,11 +61,19 @@ object Notices {
     }
 
     fun schedule(ctx: Context) {
-        val work = PeriodicWorkRequestBuilder<NoticeWorker>(3, TimeUnit.HOURS)
+        val work = PeriodicWorkRequestBuilder<NoticeWorker>(15, TimeUnit.MINUTES)
             .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
             .build()
         WorkManager.getInstance(ctx.applicationContext)
-            .enqueueUniquePeriodicWork("satv_notice", ExistingPeriodicWorkPolicy.KEEP, work)
+            .enqueueUniquePeriodicWork("satv_notice", ExistingPeriodicWorkPolicy.UPDATE, work)
+    }
+
+    /** The notification channel must exist before the first notification (also used by Firebase push). */
+    fun ensureChannel(ctx: Context) {
+        if (Build.VERSION.SDK_INT >= 26) {
+            val m = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            m.createNotificationChannel(NotificationChannel(CHANNEL_ID, "SA-TV news", NotificationManager.IMPORTANCE_DEFAULT))
+        }
     }
 
     /** Android 13+: ask once for the notification permission. */
@@ -83,10 +91,7 @@ object Notices {
     fun post(ctx: Context, n: Notice): Boolean {
         val nm = NotificationManagerCompat.from(ctx)
         if (!nm.areNotificationsEnabled()) return false
-        if (Build.VERSION.SDK_INT >= 26) {
-            val m = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-            m.createNotificationChannel(NotificationChannel(CHANNEL_ID, "SA-TV news", NotificationManager.IMPORTANCE_DEFAULT))
-        }
+        ensureChannel(ctx)
         val intent = if (n.url.startsWith("https://")) Intent(Intent.ACTION_VIEW, Uri.parse(n.url))
         else ctx.packageManager.getLaunchIntentForPackage(ctx.packageName) ?: Intent()
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)

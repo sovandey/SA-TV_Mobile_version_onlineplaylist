@@ -29,6 +29,8 @@ data class RemoteConfig(
     val reportEntryChannel: String = "",
     val reportEntryStatus: String = "",
     val reportEntryInfo: String = "",
+    val reportCooldownHours: Int = 6,
+    val statsUrl: String = "",
     val blocked: Set<String> = emptySet()
 )
 
@@ -94,6 +96,8 @@ object RemoteSources {
                 reportEntryChannel = o.optString("reportEntryChannel").trim(),
                 reportEntryStatus = o.optString("reportEntryStatus").trim(),
                 reportEntryInfo = o.optString("reportEntryInfo").trim(),
+                reportCooldownHours = o.optInt("reportCooldownHours", 6),
+                statsUrl = o.optString("statsUrl").trim(),
                 blocked = blocked
             )
         } catch (e: Exception) {

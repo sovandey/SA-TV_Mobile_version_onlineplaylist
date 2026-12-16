@@ -18,7 +18,7 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.util.concurrent.TimeUnit
 
-enum class ReportResult { SENT, FAILED, NOT_SET }
+enum class ReportResult { SENT, FAILED, NOT_SET, DUPLICATE }
 
 /**
  * "Is this channel working? Yes / No" report. No GitHub page opens: the answer is sent in the background
@@ -36,10 +36,14 @@ object Reporter {
             val prefs = app.getSharedPreferences("satv_reports", Context.MODE_PRIVATE)
             val key = "r_" + channel.url.hashCode() + "_" + working
             val now = System.currentTimeMillis()
-            if (now - prefs.getLong(key, 0L) < 6 * 60 * 60 * 1000L) return@withContext ReportResult.SENT // no spam
             try {
                 val cfg = RemoteSources.loadConfig(app) ?: return@withContext ReportResult.FAILED
-                if (!cfg.reportUrl.startsWith("https://docs.google.com/forms/")) return@withContext ReportResult.NOT_SET
+                // same phone + same channel + same answer is sent only once per "reportCooldownHours" (config.json, 0 = always send)
+                val cooldownMs = cfg.reportCooldownHours.coerceAtLeast(0) * 60L * 60L * 1000L
+                if (cooldownMs > 0 && now - prefs.getLong(key, 0L) < cooldownMs) return@withContext ReportResult.DUPLICATE
+                // a pasted ".../viewform?..." link is turned into the ".../formResponse" address that accepts answers
+                val formUrl = cfg.reportUrl.substringBefore('?').replace("/viewform", "/formResponse")
+                if (!formUrl.startsWith("https://docs.google.com/forms/")) return@withContext ReportResult.NOT_SET
                 val form = FormBody.Builder()
                 fun put(entry: String, value: String) {
                     if (entry.isNotBlank()) form.add(entry, value)
@@ -47,7 +51,7 @@ object Reporter {
                 put(cfg.reportEntryChannel, channel.name)
                 put(cfg.reportEntryStatus, if (working) "Working" else "Not working")
                 put(cfg.reportEntryInfo, "$category | v${BuildConfig.VERSION_NAME} | ${channel.url}")
-                val req = Request.Builder().url(cfg.reportUrl).post(form.build()).build()
+                val req = Request.Builder().url(formUrl).post(form.build()).build()
                 client.newCall(req).execute().use { r ->
                     if (r.isSuccessful) {
                         prefs.edit().putLong(key, now).apply()
@@ -71,6 +75,7 @@ fun ReportDialog(channel: Channel, category: String, onDismiss: () -> Unit) {
                 ReportResult.SENT -> "Thank you for your feedback!"
                 ReportResult.FAILED -> "Could not send. Please check your internet."
                 ReportResult.NOT_SET -> "Reports are not available right now."
+                ReportResult.DUPLICATE -> "You already sent this report recently. Thank you!"
             }
             Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
         }

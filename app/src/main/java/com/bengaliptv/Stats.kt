@@ -1,42 +1,87 @@
 package com.bengaliptv
 
+import android.app.UiModeManager
 import android.content.Context
-import android.os.Bundle
+import android.content.res.Configuration
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
-import com.google.firebase.analytics.FirebaseAnalytics
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import org.json.JSONObject
+import java.util.UUID
+import java.util.concurrent.TimeUnit
 
 /**
- * Anonymous usage statistics (Firebase Analytics) - only AFTER the user taps "Allow".
- * Works only when app/google-services.json exists; without it every call is silently ignored.
+ * Anonymous usage statistics for YOUR OWN free Cloudflare dashboard (cloudflare/worker.js).
+ * Only after the user taps "Allow", and only when playlist/config.json has "statsUrl".
+ * Sent: a random install id, app version, phone/tv. Cloudflare adds country/city; no IP address is stored.
  */
 object Stats {
-    @Volatile private var analytics: FirebaseAnalytics? = null
-    @Volatile private var allowed = false
-    @Volatile var available = false  // true only when app/google-services.json was added
+    @Volatile var foreground = false
+    private var baseUrl = ""
+    var available by mutableStateOf(false)  // config.json has a statsUrl
+    var allowed by mutableStateOf(false)    // the user tapped Allow
+    val ready: Boolean get() = available && allowed
+
+    private val client = OkHttpClient.Builder()
+        .connectTimeout(10, TimeUnit.SECONDS)
+        .readTimeout(10, TimeUnit.SECONDS)
+        .build()
+
+    private fun prefs(context: Context) = context.applicationContext.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE)
 
     fun init(context: Context) {
-        val app = context.applicationContext
-        allowed = app.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).getBoolean("stats_ok", false)
-        available = runCatching { com.google.firebase.FirebaseApp.getApps(app).isNotEmpty() }.getOrDefault(false)
-        analytics = if (available) runCatching { FirebaseAnalytics.getInstance(app) }.getOrNull() else null
-        runCatching { analytics?.setAnalyticsCollectionEnabled(allowed) }
+        allowed = prefs(context).getBoolean("stats_ok", false)
+    }
+
+    fun configure(url: String) {
+        val u = url.trim().trimEnd('/')
+        baseUrl = if (u.startsWith("https://")) u else ""
+        available = baseUrl.isNotEmpty()
     }
 
     fun setAllowed(context: Context, value: Boolean) {
         allowed = value
-        context.applicationContext.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE)
-            .edit().putBoolean("stats_ok", value).putBoolean("stats_asked", true).apply()
-        runCatching { analytics?.setAnalyticsCollectionEnabled(value) }
+        prefs(context).edit().putBoolean("stats_ok", value).putBoolean("stats_asked", true).apply()
     }
 
+    /** kept so older callers still compile; per-channel events are not collected */
+    @Suppress("UNUSED_PARAMETER")
     fun event(name: String, vararg params: Pair<String, String>) {
-        if (!allowed) return
-        runCatching {
-            analytics?.logEvent(name, Bundle().apply { params.forEach { (k, v) -> putString(k, v.take(100)) } })
+    }
+
+    private fun installId(context: Context): String {
+        val p = prefs(context)
+        return p.getString("install_id", null) ?: UUID.randomUUID().toString().also { p.edit().putString("install_id", it).apply() }
+    }
+
+    private fun isTv(context: Context): Boolean =
+        (context.getSystemService(Context.UI_MODE_SERVICE) as? UiModeManager)?.currentModeType == Configuration.UI_MODE_TYPE_TELEVISION
+
+    /** One "I am online" message. Does nothing unless the user allowed it and statsUrl is set. */
+    fun ping(context: Context) {
+        if (!ready || baseUrl.isEmpty()) return
+        val app = context.applicationContext
+        val url = "$baseUrl/ping"
+        val id = installId(app)
+        val platform = if (isTv(app)) "tv" else "phone"
+        CoroutineScope(Dispatchers.IO).launch {
+            runCatching {
+                val body = JSONObject().put("id", id).put("v", BuildConfig.VERSION_NAME).put("p", platform).toString()
+                    .toRequestBody("application/json".toMediaType())
+                client.newCall(Request.Builder().url(url).post(body).build()).execute().close()
+            }
         }
     }
 }
@@ -51,7 +96,7 @@ fun StatsConsentDialog(onDone: () -> Unit) {
         text = {
             Text(
                 "Allow anonymous usage statistics: approximate location (country/city, from your internet connection), " +
-                    "app version, device model and which channels are watched. No name, phone number or contacts are collected."
+                    "app version and whether you use a phone or TV. No name, phone number or contacts are collected."
             )
         },
         confirmButton = { TextButton(onClick = { Stats.setAllowed(context, true); onDone() }) { Text("Allow") } },

@@ -164,6 +164,7 @@ class MainActivity : ComponentActivity() {
         )
         super.onCreate(savedInstanceState)
         Stats.init(this)
+        Notices.ensureChannel(this)
         Notices.schedule(this)
         if (!isTvDevice(this)) Notices.askPermission(this)
         if (Build.VERSION.SDK_INT >= 28) {
@@ -190,6 +191,16 @@ class MainActivity : ComponentActivity() {
         } catch (e: Exception) {
             // not supported on this device
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        Stats.foreground = true
+    }
+
+    override fun onStop() {
+        super.onStop()
+        Stats.foreground = false
     }
 
     override fun onUserLeaveHint() {
@@ -276,7 +287,14 @@ private fun SATVApp(bundled: List<Channel>) {
                 val cfgJob = async(Dispatchers.IO) { RemoteSources.loadConfig(app) }
                 val curatedJob = async(Dispatchers.IO) { RemoteSources.loadCurated(app) }
                 config = cfgJob.await()
-                config?.let { notice = Notices.pending(context, it) }
+                config?.let { cfg ->
+                    Stats.configure(cfg.statsUrl)
+                    val n = Notices.pending(context, cfg)
+                    if (n != null) {
+                        // a real phone notification; only when notifications are switched off we show a popup instead
+                        if (Notices.post(context, n)) Notices.markSeen(context, n.id) else notice = n
+                    }
+                }
                 curated = curatedJob.await()
             }
             // 2) extra channels from public lists (Sports / Kids / Hindi / FM)
@@ -344,6 +362,15 @@ private fun SATVApp(bundled: List<Channel>) {
             val force = cfg.minVersionCode > BuildConfig.VERSION_CODE
             if (force || !updateDismissed) {
                 UpdateDialog(cfg, force) { updateDismissed = true }
+            }
+        }
+        val statsReady = Stats.ready
+        LaunchedEffect(statsReady) {
+            if (!statsReady) return@LaunchedEffect
+            while (true) {
+                // "online" = app on screen, or radio/video still playing in the background
+                if (Stats.foreground || Playback.get(context).isPlaying) Stats.ping(context)
+                kotlinx.coroutines.delay(5 * 60 * 1000L)
             }
         }
         val updateShowing = cfg != null && cfg.latestVersionCode > BuildConfig.VERSION_CODE

@@ -266,3 +266,31 @@ Dashboard = **Firebase console** (console.firebase.google.com). Shudhu tomar Goo
 ### C. Channel add
 - Actions -> Add wanted channels -> list: `hindi`, `hindi_more`, `bengali` (tools/wanted_bengali.txt), `kids`, `fm`.
 - Playlist e 2 ta vul group naam thik kora hoyeche (`Indian Bangla` -> `Indian Bengali`, `Entertainment;Kids` -> `Kids`), noile oi channel kono category te dekhato na.
+
+## 26. Fixed29: asol phone notification + report fix
+- **Report**: `reportUrl` e `.../viewform?...` link boshano thakleo app ekhon nijei `.../formResponse` kore nay. Tobuo form er 3 ta proshno **Short answer** hote hobe (Multiple choice / Dropdown hole channel er naam reject hoy).
+- **Notification (Firebase chhara)**: "Send notification" workflow chalale app ekhon asol phone notification dey (app khola thakle sathe sathe, bondho thakle ~15 minute er moddhe, phone er battery setting allow korle). Android 13+ e prothom bar "Allow notifications" chapte hobe. Notification bondho thakle popup dekhay.
+- **Instant push (Firebase Cloud Messaging, free)**: 1) console.firebase.google.com e project banao (Google Analytics ichchhe hole off rakhte paro), 2) Add app -> Android -> package `com.bengaliptv`, 3) `google-services.json` download kore GitHub e `app/google-services.json` e upload koro, 4) notun APK build + publish, 5) Firebase -> **Messaging** -> New campaign -> Notifications -> title/text likho -> Target: **App `com.bengaliptv`** -> Send. App bondho thakleo (force stop chhara) phone e sathe sathe notification ashbe.
+
+## 27. Fixed31: nijer FREE dashboard (Cloudflare, kono subscription / card lage na)
+Dashboard e dekhbe: **online now**, active 24h / 7d / 30d, total user, **kon desh ar kon shohor**, app version, ar **APK download count**. Shudhu tumi dekhbe (secret key diye khulte hoy).
+Kivabe kaj kore: app "Allow" chapa user der phone theke prottek ~5 minute e ekta anonymous ping pathay (random id, app version, phone/TV). Cloudflare desh/shohor nijei jane. IP address save hoy na.
+### Ekbar setup (10-15 minute, shob browser e)
+1. dash.cloudflare.com e free account khulo (card lage na).
+2. **Workers & Pages -> Create -> Create Worker** -> naam `satv-stats` -> **Deploy**. Tarpor **Edit code** -> puro code muche `cloudflare/worker.js` file er sob code paste koro -> **Deploy**.
+3. **Storage & databases -> D1 SQL database -> Create** -> naam `satv` -> Create. (Table nijei toiri hoy, SQL lagbe na.)
+4. Worker `satv-stats` -> **Settings -> Bindings -> Add -> D1 database** -> Variable name exactly `DB` -> database `satv` -> Save.
+5. Worker -> **Settings -> Variables and Secrets -> Add**: (a) Type **Secret**, naam `DASH_KEY`, value = ekta lomba random text (kom pokkhe 20 akkhor, kauke dio na). (b) Type **Text**, naam `GITHUB_REPO`, value = `sovandey/SA-TV_Mobile_version_onlineplaylist` (download count er jonno). Deploy.
+6. Worker er URL copy koro (`https://satv-stats.XXXX.workers.dev`). Browser e kholo: `https://satv-stats.XXXX.workers.dev/dash?key=TOMAR_DASH_KEY` -> dashboard ashbe (prothome shob 0).
+7. GitHub `playlist/config.json` e ekta line jore dao: `"statsUrl": "https://satv-stats.XXXX.workers.dev",`
+8. Notun APK build + publish. User ra prothom start e "Help improve SA-TV?" popup e **Allow** chapbe. Nijer phone e Allow chapo, 1-2 minute por dashboard e "Online now 1" dekhbe.
+### Free limit (Cloudflare Workers Free + D1)
+- 100,000 request/din, D1 100,000 write/din, 5 million read/din. Eta onek hajar user er jonno jothesto. Limit pouchale query fail kore, **taka katey na**, porer din (UTC 00:00) abar chole.
+- Dashboard er boro sonkhya gulo 10 minute cache hoy, "online now" 30 second por por update hoy.
+### Sabdhan
+- Dashboard er link (`?key=...`) kauke dio na. Key bodlate Cloudflare e `DASH_KEY` bodlao.
+- Shudhu je user "Allow" chapbe tar data ashbe, tai asol user er cheye kom dekhabe.
+- Shohor approximate (mobile network e kokhono onno shohor dekhay), desh prai thik.
+- Kew chaile fake ping pathate pare (sonkha barano), tai eta dekhar jonno, hisab er jonno na.
+- Download count GitHub release er APK download gune (repeat download ar in-app update soho), unique manush na.
+- Firebase Analytics ar lagbe na, `google-services.json` na dilao cholbe. (Instant push notification er jonno Firebase Messaging alada, section 26.)
