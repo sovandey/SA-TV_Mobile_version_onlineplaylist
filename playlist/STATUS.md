@@ -1,14 +1,22 @@
-## SA-TV channel check - 2026-12-15 09:02 UTC
+## SA-TV channel check - 2026-12-16 05:20 UTC
 
-- Working links: **483 / 577**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **79**
+- Working links: **471 / 577**
+- Replaced automatically: **1**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **87**
+
+### Replaced automatically
+- 9X Jhakaas
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Khushboo Bangla SD
+- ZB Cinema
+- Ten TV Prime
+- Sony Aath
+- Ananda Barta
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -35,7 +43,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jamuna TV
 - Mohona TV
 - Nagorik TV
-- NAN TV
+- News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
@@ -55,13 +63,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ET Now Swadesh
 - Sony Pal
 - Star Utsav
-- ALL Time MOVIES
 - Colors Cineplex
 - Colors Cineplex Bollywood
 - Colors Cineplex Superhits
 - Sony Wah
 - Star Utsav Movies
-- Pasand TV
+- Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
@@ -72,6 +79,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Manoranjan TV (576p)
+- Cartoon Network HD
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -79,11 +87,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
-- History TV18 HD Hindi
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
 - MTV Local
 - Only Music
+- Steelbird Music
+- CVR English
+- HNN 24x7
 - NDTV 24x7
+- Oscar Movies Bhojpuri
