@@ -1,22 +1,14 @@
-## SA-TV channel check - 2026-12-16 05:20 UTC
+## SA-TV channel check - 2026-12-16 16:25 UTC
 
-- Working links: **471 / 577**
-- Replaced automatically: **1**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **87**
-
-### Replaced automatically
-- 9X Jhakaas
+- Working links: **491 / 581**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **74**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Khushboo Bangla SD
-- ZB Cinema
-- Ten TV Prime
-- Sony Aath
-- Ananda Barta
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -37,6 +29,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -48,6 +41,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nexus TV
 - RTV
 - Star News
+- Thikana
 - Sony Sports Ten 1
 - Sony Sports Ten 2
 - Sony Sports Ten 3
@@ -61,13 +55,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Sony Pal
-- Star Utsav
-- Colors Cineplex
-- Colors Cineplex Bollywood
-- Colors Cineplex Superhits
-- Sony Wah
-- Star Utsav Movies
 - Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
@@ -78,23 +65,20 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Manoranjan TV (576p)
 - Cartoon Network HD
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
 - Zee Cafe
+- Kadak
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
 - MTV Local
 - Only Music
-- Steelbird Music
-- CVR English
 - HNN 24x7
-- NDTV 24x7
-- Oscar Movies Bhojpuri
