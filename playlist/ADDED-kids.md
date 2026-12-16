@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-13 21:30 UTC
+## SA-TV: wanted channels added - 2026-12-16 18:42 UTC
 
 - Wanted: **30**
 - Added, link tested and works: **0**
@@ -44,16 +44,16 @@
 - Kochu TV (Malayalam)
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
-- Nick  ->  Nick Jr., Nick Jr. Club, Nick Jr. Club BR
-- Nick HD+  ->  Nick Jr., Nick Jr. Club, Nick Jr. Club BR
+- Nick  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
+- Nick HD+  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
 - Discovery Kids  ->  Discovery Kids Latin America, Discovery Kids Latin America Brazil, Discovery Kids Latin America Chile
 - Super Hungama  ->  Super!
-- Baby TV  ->  BabyTV Latin America, BabyTV Turkiye
+- Baby TV  ->  BabyTV Latin America, BabyTV MENA, BabyTV Turkiye
 - Nickelodeon (Nick)  ->  Nickelodeon, Nickelodeon HD
 - Nickelodeon Sonic (Sonic)  ->  Nickelodeon, Nickelodeon HD
 - EPIC Kids  ->  Epic Kids Digital
 - Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon, Nickelodeon HD
 
 ### Debug
-- iptv-org names read: **2146**
+- iptv-org names read: **2134**
 - first names: 3ABN Kids, 4 Fun Kids, 4Kids TV, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, ADO TV
