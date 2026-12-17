@@ -1,22 +1,24 @@
-## SA-TV channel check - 2026-12-17 12:00 UTC
+## SA-TV channel check - 2026-12-17 17:42 UTC
 
-- Working links: **485 / 582**
-- Replaced automatically: **2**
+- Working links: **480 / 584**
+- Replaced automatically: **1**
 - Reordered (working link moved first): **1**
-- Still failing from the test server: **76**
+- Still failing from the test server: **86**
 
 ### Replaced automatically
-- Manoranjan Prime
-- News24
+- NH BollyRaga
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Sony Aath
+- SNB Cinema
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
+- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -33,18 +35,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
-- Jago News 24
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
 - News 21 Bangla TV
 - News 24
 - Nexus TV
-- Rajdhani TV
+- NTV Europe
 - RTV
 - Somoy TV
 - Star News
@@ -60,7 +61,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
 - Aaj Tak
+- Sansad TV 2
 - ET Now Swadesh
+- Colors Cineplex
+- Gangaur TV
 - Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
@@ -71,7 +75,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Cartoon Network HD
+- AIR FM Gold
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -83,8 +89,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- Gangaur
 - MTV Local
 - Only Music
+- Public Music
 - SSLC Music
+- Tunes 6
 - HNN 24x7
 - NDTV 24x7
