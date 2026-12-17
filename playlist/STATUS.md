@@ -1,21 +1,23 @@
-## SA-TV channel check - 2026-12-16 23:39 UTC
+## SA-TV channel check - 2026-12-17 03:43 UTC
 
-- Working links: **480 / 581**
-- Replaced automatically: **0**
+- Working links: **484 / 581**
+- Replaced automatically: **1**
 - Reordered (working link moved first): **1**
-- Still failing from the test server: **83**
+- Still failing from the test server: **80**
+
+### Replaced automatically
+- Kappa TV
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
 - Raatdin Bangla
+- Bangla Plus
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
-- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -23,7 +25,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -38,7 +40,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
 - News 21 Bangla TV
 - News 24
@@ -59,6 +60,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- ALL Time MOVIES
+- Colors Cineplex
 - Powran Media
 - Sony YAY!
 - Zee Horror Nights (1080p)
@@ -66,7 +69,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
@@ -79,7 +81,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - The Q TV
 - TLC (India)
 - History TV18 HD Hindi
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
@@ -88,6 +89,5 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - MTV Local
 - Only Music
 - SSLC Music
-- Tunes 6
 - HNN 24x7
 - NDTV 24x7
