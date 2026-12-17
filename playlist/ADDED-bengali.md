@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-13 21:31 UTC
+## SA-TV: wanted channels added - 2026-12-17 19:17 UTC
 
 - Wanted: **15**
 - Added, link tested and works: **0**
@@ -34,5 +34,5 @@
 - Channel Vision  ->  Vision
 
 ### Debug
-- iptv-org names read: **1831**
+- iptv-org names read: **1774**
 - first names: Aakaash Aath, ABP Ananda, AKD Calcutta News, Akhon Kolkata, Ananda Barta, Ananda TV, ATN Bangla, ATN Bangla UK, ATN Music, Azan TV, Bangla Jago, Bangla Vision
