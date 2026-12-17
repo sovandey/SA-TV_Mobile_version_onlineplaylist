@@ -1,13 +1,13 @@
-## SA-TV: wanted channels added - 2026-12-16 18:41 UTC
+## SA-TV: wanted channels added - 2026-12-17 19:16 UTC
 
-- Wanted: **127**
+- Wanted: **106**
 - Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **82**
+- Already in the playlist (skipped): **80**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **45**
-- Exact duplicate lines removed: **0**
+- No link found in iptv-org (not added): **26**
+- Exact duplicate lines removed: **1**
 
 ### Already in the playlist
 - Aaj Tak
@@ -90,8 +90,6 @@
 - Mastiii
 - Zing
 - Zoom
-- History TV18 HD
-- Epic Crimes (1080p)
 
 ### No link found
 - APN News
@@ -120,42 +118,17 @@
 - MTV HD
 - MTV Beats
 - Showbox
-- Discovery Channel HD
-- Discovery Science
-- Discovery Turbo
-- Animal Planet HD
-- Sony BBC Earth HD
-- HISTORY TV18 Hindi
-- RT DOCUMENTARY
-- HISTORY TV18
-- History & Warfare
-- True History
-- History Hit
-- BBC History
-- DocuBay TV (1080p)
-- History TV18 HD (1080p)
-- History TV18 HD Hindi (1080p)
-- India TV Aap Ki Adalat (1080p)
-- Safari TV (480p)
-- Safari TV (576p)
-- INWILD (1080p)
+
+### Duplicate lines removed
+- Epic Crimes (1080p)
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - Jantantra  ->  Jantantra TV
 - Zee News HD  ->  Zee News
 - Sony Entertainment Television  ->  Sony Entertainment Television HD, Vision
 - Sony MAX 1  ->  Sony Max
-- Zee Cinema HD  ->  Zee Cinema HD, Zee Cinema APAC
-- HISTORY TV18 Hindi  ->  History TV18 HD
-- HISTORY TV18  ->  History TV18 HD
-- DocuBay TV (1080p)  ->  DocuBay TV
-- History TV18 HD (1080p)  ->  History TV18 HD
-- History TV18 HD Hindi (1080p)  ->  History TV18 HD
-- India TV Aap Ki Adalat (1080p)  ->  India TV, India TV Aap Ki Adalat
-- Safari TV (480p)  ->  Safari TV
-- Safari TV (576p)  ->  Safari TV
-- INWILD (1080p)  ->  INWILD
+- Zee Cinema HD  ->  Zee Cinema HD
 
 ### Debug
-- iptv-org names read: **2004**
+- iptv-org names read: **1968**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
