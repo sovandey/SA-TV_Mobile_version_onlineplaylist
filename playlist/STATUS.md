@@ -1,14 +1,13 @@
-## SA-TV channel check - 2026-12-18 09:00 UTC
+## SA-TV channel check - 2026-12-18 15:38 UTC
 
-- Working links: **540 / 640**
+- Working links: **543 / 640**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
+- Reordered (working link moved first): **0**
 - Still failing from the test server: **79**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
 - Bengali Beats
 - ATN Bangla
@@ -22,6 +21,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV National
 - BTV News
 - Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -30,6 +30,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Duronto TV
 - Ekattor TV
 - Ekhon TV
+- Ekushey TV
 - Enter TV
 - Global TV
 - Green TV
@@ -56,7 +57,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Colors Cineplex
 - Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -73,6 +73,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Pocket Films
 - &TV HD
 - Zee Cafe
+- Kadak
 - Sony SAB
 - The Q TV
 - TLC (India)
@@ -80,10 +81,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- DS9 Music
 - Only Music
 - Public Music
 - SSLC Music
 - HNN 24x7
-- NDTV 24x7
+- KBC News
 - BBC History
