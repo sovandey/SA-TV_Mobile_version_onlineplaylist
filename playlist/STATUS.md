@@ -1,12 +1,9 @@
-## SA-TV channel check - 2026-12-17 21:36 UTC
+## SA-TV channel check - 2026-12-18 02:58 UTC
 
-- Working links: **538 / 639**
-- Replaced automatically: **1**
+- Working links: **540 / 640**
+- Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **81**
-
-### Replaced automatically
-- KTV Bangla
+- Still failing from the test server: **79**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -17,6 +14,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Bangla Vision
 - NTV
 - Asian TV
+- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
@@ -38,13 +36,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Jago News 24
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
 - News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports Ten 1
@@ -59,7 +55,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports Ten 5 HD
 - Friends FM 91.9
 - Aaj Tak
-- Sansad TV 2
 - ET Now Swadesh
 - Powran Media
 - WOW Kidz (720p)
@@ -80,15 +75,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- DS9 Music
 - MTV Local
 - Only Music
 - Public Music
 - SSLC Music
+- Tunes 6
 - HNN 24x7
-- NDTV 24x7
 - BBC History
