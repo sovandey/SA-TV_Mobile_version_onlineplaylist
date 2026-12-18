@@ -1,20 +1,20 @@
-## SA-TV channel check - 2026-12-18 18:32 UTC
+## SA-TV channel check - 2026-12-18 18:42 UTC
 
-- Working links: **522 / 641**
+- Working links: **528 / 641**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **94**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **89**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Zee Bangla HD
 - Jalsha Movies
-- Amar Bangla Digital
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
+- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -22,6 +22,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 24
 - Channel I
 - DBC News
@@ -41,7 +42,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - RTV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -58,7 +58,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Powran Media
+- ALL Time MOVIES
 - PowerKids TV
 - Hooray Kids
 - Epic Kids
@@ -72,7 +72,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
 - Bollygold (1080p)
-- NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
@@ -86,6 +85,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
@@ -96,9 +96,4 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - HNN 24x7
 - KBC News
 - NDTV 24x7
-- HISTORY TV18 Hindi
-- HISTORY TV18
-- History & Warfare
-- True History
-- History Hit
 - BBC History
