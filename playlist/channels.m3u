@@ -287,8 +287,6 @@ http://maxotts.maxdigitaltv.com/x-media/C244/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8
 #EXTINF:-1 tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_165_1729083997_thumb.png" group-title="Sports",A SPORTS HD
 http://maxotts.maxdigitaltv.com/x-media/C213/master.m3u8
-
-
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sports",Sony Sports 1
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
 #EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sports",Sony Sports 1 HD
@@ -311,9 +309,6 @@ https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=17976
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sports",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1797629186~acl=/*~id=20652038468521461611699160672494~hmac=f987d55841f0e63c409f66c5a3439cadc29c3dc22d359d510d4da26a39eb6fbe
-
-
-
 #EXTINF:-1 group-title="FM Radio",Radio Mirchi 98.3
 https://eu8.fastcast4u.com/proxy/clyedupq?mp=%2F1
 #EXTINF:-1 group-title="FM Radio",BIG FM 92.7
@@ -657,10 +652,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.
 http://87.120.179.187:8000/play/a00x
 #EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nick India
 http://maxotts.maxdigitaltv.com/x-media/C186/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UEg6mJd.jpg" group-title="Kids",Green Gold TV India
-https://jmp2.uk/stvp-IN4000625P
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/green-gold-tv-india.png" group-title="Kids",Green Gold TV India
 https://vglivessai.akamaized.net/eu/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/675a37e5-f517-434e-adae-d25ae1706340/playlist.m3u8?ads.channel=7120&ads.content_custom_1_param=FAST&ads.user=2&hdnts=st=1794278407~exp=1794300007~acl=!*/eu/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/675a37e5-f517-434e-adae-d25ae1706340/*!/payload/yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_326_-1/*~data=yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_130.131.231.50_yuppfast_2_channel_326_-1~hmac=9d74523aa904c313259e585c801b8e2820ac8a8e78bcc4868ceea318622df8a7&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=GreenGoldTVIndia&ads.language=HIN&ads.user=0
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UEg6mJd.jpg" group-title="Kids",Green Gold TV India
+https://jmp2.uk/stvp-IN4000625P
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2500003JW_20261006T042333SQUARE.png" group-title="Kids",PowerKids TV
 https://jmp2.uk/stvp-IN2500003JW
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600009F9_20260623T015044SQUARE.png" group-title="Kids",Hooray Kids
@@ -1038,9 +1033,9 @@ https://cdn.pishow.tv/ott/live/1253/master.m3u8
 #EXTINF:-1 tvg-id="MTV.in" tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel-logo-C907-1760172306.png" group-title="Hindi",MTV Local
 https://mumbai-edge.smartplaytv.in/MTV/index.m3u8
 #EXTINF:-1 tvg-id="NH BollyRaga" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_nh_bollyraga.png" group-title="Hindi",NH BollyRaga
-https://jmp2.uk/stvp-IN460001373
-#EXTINF:-1 tvg-id="NH BollyRaga" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_nh_bollyraga.png" group-title="Hindi",NH BollyRaga
 https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/f935ee75-bf1b-4bf6-a30c-1f096a0083c5/0.m3u8
+#EXTINF:-1 tvg-id="NH BollyRaga" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_nh_bollyraga.png" group-title="Hindi",NH BollyRaga
+https://jmp2.uk/stvp-IN460001373
 #EXTINF:-1 tvg-id="Only Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/only_music.png" group-title="Hindi",Only Music
 https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8
 #EXTINF:-1 tvg-id="OyeMusic.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/oye_music.png" group-title="Hindi",Oye Music

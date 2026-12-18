@@ -1,14 +1,16 @@
-## SA-TV channel check - 2026-12-18 15:38 UTC
+## SA-TV channel check - 2026-12-18 18:32 UTC
 
-- Working links: **543 / 640**
+- Working links: **522 / 641**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **79**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **94**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Jalsha Movies
+- Amar Bangla Digital
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -20,8 +22,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
-- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -30,7 +30,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Duronto TV
 - Ekattor TV
 - Ekhon TV
-- Ekushey TV
 - Enter TV
 - Global TV
 - Green TV
@@ -42,27 +41,38 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - RTV
+- SA TV
 - Somoy TV
 - Star News
-- Sony Sports Ten 1
-- Sony Sports Ten 2
-- Sony Sports Ten 3
-- Sony Sports Ten 4
-- Sony Sports Ten 5
-- Sony Sports Ten 1 HD
-- Sony Sports Ten 2 HD
-- Sony Sports Ten 3 HD
-- Sony Sports Ten 4 HD
-- Sony Sports Ten 5 HD
+- Sony Sports 1
+- Sony Sports 1 HD
+- Sony Sports 2
+- Sony Sports 2 HD
+- Sony Sports 3 Hindi
+- Sony Sports 3 Hindi HD
+- Sony Sports 4 Tamil
+- Sony Sports 4 Telugu
+- Sony Sports 4 Kannada
+- Sony Sports 5
+- Sony Sports 5 HD
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
 - Powran Media
+- PowerKids TV
+- Hooray Kids
+- Epic Kids
+- Teen Nick
+- Nickelodeon Toons
+- Nick Pluto TV
+- Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
+- Bollygold (1080p)
+- NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
@@ -73,7 +83,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Pocket Films
 - &TV HD
 - Zee Cafe
-- Kadak
 - Sony SAB
 - The Q TV
 - TLC (India)
@@ -82,8 +91,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Hindi Movie Classic 24
 - Zing
 - Only Music
-- Public Music
+- Oye Music
 - SSLC Music
 - HNN 24x7
 - KBC News
+- NDTV 24x7
+- HISTORY TV18 Hindi
+- HISTORY TV18
+- History & Warfare
+- True History
+- History Hit
 - BBC History
