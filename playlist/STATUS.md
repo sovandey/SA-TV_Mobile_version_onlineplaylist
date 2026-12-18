@@ -1,9 +1,9 @@
-## SA-TV channel check - 2026-12-18 18:49 UTC
+## SA-TV channel check - 2026-12-18 21:23 UTC
 
 - Working links: **542 / 641**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **79**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **80**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -13,7 +13,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ATN Bangla
 - Bangla Vision
 - NTV
-- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -21,6 +20,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 24
 - Channel I
 - DBC News
@@ -30,6 +30,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -40,7 +41,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - RTV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -57,8 +57,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- ALL Time MOVIES
-- Nick en Español
+- Colors Cineplex
+- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -86,4 +86,5 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - SSLC Music
 - HNN 24x7
 - KBC News
+- NDTV 24x7
 - BBC History
