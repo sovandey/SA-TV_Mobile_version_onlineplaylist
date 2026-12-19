@@ -311,8 +311,6 @@ https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=17977
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797701331~acl=/*~id=45526384682704257083638945192876~hmac=3a023b2845374dde7dbe220fd758ed4609aed8d05180b2e261a62776e09fff5c
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sports",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1797701331~acl=/*~id=45526384682704257083638945192876~hmac=3a023b2845374dde7dbe220fd758ed4609aed8d05180b2e261a62776e09fff5c
-
-
 #EXTINF:-1 group-title="FM Radio",Radio Mirchi 98.3
 https://eu8.fastcast4u.com/proxy/clyedupq?mp=%2F1
 #EXTINF:-1 group-title="FM Radio",BIG FM 92.7
@@ -1072,6 +1070,8 @@ https://amg01448-samsungin-news18india-samsungin-ad-gx.amagi.tv/ts-ap-s1-n1/play
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="DDINDIA.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_india.png" group-title="Hindi",DD INDIA
 https://cdn.pishow.tv/ott/live/20/master.m3u8
+#EXTINF:-1 tvg-id="indiatoday.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_india_today.png" group-title="Hindi",India Today
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
 #EXTINF:-1 tvg-id="indiatoday.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_india_today.png" group-title="Hindi",India Today
 https://feeds.intoday.in/hltapps/api/master.m3u8
 #EXTINF:-1 tvg-id="AagaazTimes.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/aagaaz_times.png" group-title="Hindi",Aagaaz Times
