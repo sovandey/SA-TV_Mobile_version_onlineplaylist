@@ -1,19 +1,19 @@
-## SA-TV channel check - 2026-12-19 02:54 UTC
+## SA-TV channel check - 2026-12-19 08:46 UTC
 
-- Working links: **539 / 641**
+- Working links: **537 / 641**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **82**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **84**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Mon Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
-- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -22,6 +22,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -31,18 +32,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
-- G TV
 - Global TV
 - Green TV
 - Independent TV
 - Jamuna TV
-- ME TV
 - Mohona TV
 - Nagorik TV
 - News 21 Bangla TV
 - News 24
 - Nexus TV
 - RTV
+- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -59,6 +59,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- ALL Time MOVIES
 - Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -67,6 +68,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
@@ -82,11 +84,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- MTV Local
 - Only Music
-- Oye Music
 - SSLC Music
-- Steelbird Music
-- Bharat AtoZ
 - HNN 24x7
 - KBC News
+- NDTV 24x7
+- NDTV MP
 - BBC History
