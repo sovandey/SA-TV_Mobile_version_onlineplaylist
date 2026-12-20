@@ -1,18 +1,17 @@
-## SA-TV channel check - 2026-12-20 07:53 UTC
+## SA-TV channel check - 2026-12-20 08:50 UTC
 
-- Working links: **533 / 665**
+- Working links: **539 / 670**
 - Replaced automatically: **1**
 - Reordered (working link moved first): **0**
 - Still failing from the test server: **108**
 
 ### Replaced automatically
-- News18 Bangla
+- Bhojpuri Cinema
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -43,10 +42,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ME TV
 - Mohona TV
 - Nagorik TV
+- NAN TV
 - News 24
 - Nexus TV
-- RTV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -63,9 +61,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Colors Cineplex
 - Gangaur TV
-- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -87,7 +83,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
@@ -97,6 +92,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Oye Music
 - SSLC Music
 - Steelbird Music
+- Tunes 6
 - CNBC TV18
 - Bharat AtoZ
 - HNN 24x7
@@ -119,3 +115,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Star Gold Romance
 - Star Gold Thrills
 - MTV
+- Colors Bangla HD
+- colors bangla cinema
+- Discovery Bangla
+- nick bangla
