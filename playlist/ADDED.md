@@ -1,13 +1,34 @@
-## SA-TV: wanted channels added - 2026-12-17 19:16 UTC
+## SA-TV: wanted channels added - 2026-12-20 07:51 UTC
 
 - Wanted: **106**
-- Added, link tested and works: **0**
-- Added but NOT verified (include_unverified): **0**
+- Added, link tested and works: **1**
+- Added but NOT verified (include_unverified): **16**
 - Already in the playlist (skipped): **80**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **26**
-- Exact duplicate lines removed: **1**
+- No link found in iptv-org (not added): **9**
+- Exact duplicate lines removed: **0**
+
+### Added (tested)
+- Star Gold Select
+
+### Added but not verified
+- Zee TV HD
+- Star Gold 2 HD
+- Star Gold Select HD
+- Zee Cinema HD
+- &pictures HD
+- &Xplor HD
+- MTV HD
+- EPIC Parivar
+- Sony Entertainment Television
+- Anmol Cinema
+- Sony MAX 1
+- Star Gold
+- Star Gold 2
+- Star Gold Romance
+- Star Gold Thrills
+- MTV
 
 ### Already in the playlist
 - Aaj Tak
@@ -95,40 +116,19 @@
 - APN News
 - Jantantra
 - Zee News HD
-- EPIC Parivar
-- Sony Entertainment Television
 - Sun Neo
 - Sun Neo HD
-- Zee TV HD
 - Action Cinema
-- Anmol Cinema
 - Shemaroo Bollywood
-- Sony MAX 1
-- Star Gold
-- Star Gold 2
-- Star Gold 2 HD
-- Star Gold Select
-- Star Gold Select HD
-- Star Gold Romance
-- Star Gold Thrills
-- Zee Cinema HD
-- &pictures HD
-- &Xplor HD
-- MTV
-- MTV HD
 - MTV Beats
 - Showbox
-
-### Duplicate lines removed
-- Epic Crimes (1080p)
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - Jantantra  ->  Jantantra TV
 - Zee News HD  ->  Zee News
-- Sony Entertainment Television  ->  Sony Entertainment Television HD, Vision
-- Sony MAX 1  ->  Sony Max
-- Zee Cinema HD  ->  Zee Cinema HD
+- Action Cinema  ->  Cinema
+- Shemaroo Bollywood  ->  Bollywood
 
 ### Debug
-- iptv-org names read: **1968**
+- iptv-org names read: **4068**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
