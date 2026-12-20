@@ -294,3 +294,48 @@ Kivabe kaj kore: app "Allow" chapa user der phone theke prottek ~5 minute e ekta
 - Kew chaile fake ping pathate pare (sonkha barano), tai eta dekhar jonno, hisab er jonno na.
 - Download count GitHub release er APK download gune (repeat download ar in-app update soho), unique manush na.
 - Firebase Analytics ar lagbe na, `google-services.json` na dilao cholbe. (Instant push notification er jonno Firebase Messaging alada, section 26.)
+
+## 28. Fixed32: "Select tracks" menu + Slow internet mode
+- Player e quality pill (AUTO) chaple ekhon **Select tracks** window khole: **VIDEO** tab (None / Auto / prottek quality, resolution + Mbps, checkbox) ar **AUDIO** tab (audio track thakle).
+- Ekadhik quality tick dile player shudhu oi gulor moddhe auto chole (jemon 480p + 360p tick koro, 720p te jabe na).
+- **Slow internet mode** (niche switch): stream e ekadhik quality thakle shobcheye kom ta nei, ar live theke ~30 second pichone thake jate kom atke. Notun channel e-o on thake. Apply chaple channel ta abar shuru hoy.
+- **Jodi channel e shudhu ekta quality (jemon sudhu 720p ba 1080p) thake**, tahole nicher quality nei, menu te "only one video quality" likha thake. Tokhon slow mode shudhu kom atkate help kore, kintu internet speed stream er bitrate er cheye kom hole kono app e-i smooth cholbe na. (Quality kombanor jonno server e lower quality stream lage, seta channel er source theke ashe.)
+- "None (no video)" video bondho kore, shudhu awaj. HLS e video segment tao download hoy, tai data kom bachay na (shudhu screen kalo).
+
+## 29. Fixed33: security hardening (dashboard)
+- **Dashboard key web address e jay na**: ekhon `https://<worker>.workers.dev/dash` kholo, tarpor key ekbar likho (tab bondho hole abar chay). Purano `/dash?key=...` link ar kaj kore na, bookmark bodlao. Key ta browser history / log e thake na.
+- **Fake ping theke bachano**: prottek din max `MAX_NEW_PER_DAY` (default 3000) ta notun device nibe. Beshi hole notun gulo refuse hoy, ager user der ping thik thake. Chaile Worker e Text variable `MAX_NEW_PER_DAY` dao.
+- **Worker bodlano**: Cloudflare -> satv-stats -> Edit code -> puro purano code muche notun `worker.js` paste -> Deploy. (App bodlate hobe na.)
+- `.github/dependabot.yml`: GitHub maase ekbar library/Action er notun version er pull request khole dey. Merge korar age build kore dekho.
+- `PRIVACY.md` notun app er sathe mele (Firebase Analytics ar ad bad, Cloudflare stats jora).
+- **GitHub e chalu koro**: Settings -> Code security -> **Dependabot alerts** ar **Dependabot security updates** on. Kono library te security bug dhora porle GitHub nijei janay (free).
+- **Tomar GitHub account e 2-step verification (2FA) chalu koro** (Settings -> Password and authentication). Keu account pele notification, playlist, config shob bodle dite parbe.
+
+## 30. Fixed34: user report diye shotti channel replace (shohoj, free)
+**Keno dorkar:** GitHub er test server USA te. Bangladesh/India-only channel (BDIX ityadi) oi server theke kokhono khule na, tai "Replaced automatically: 0" ashe. Tumi nijer user ra kintu bujhe channel cholche kina. Eta oi user der "Is this channel working? Yes / No" uttor diye channel thik kore.
+### Ekbar setup
+1. Google Sheet (form er Responses sheet) kholo -> **File -> Share -> Publish to web**.
+2. Link tab e: sheet tab bachho (jemon "Form Responses 1"), format **Comma-separated values (.csv)** -> **Publish** -> link copy koro.
+   (Eta public hoy: channel naam, Working/Not working, app version, link thake. Kono personal info (naam, phone) form e rakhbe na.)
+3. GitHub repo -> **Settings -> Secrets and variables -> Actions -> Variables -> New repository variable**: naam `REPORTS_CSV_URL`, value = oi link.
+4. `.github/workflows/apply-reports.yml` hate create koro (hidden folder), ar `tools/apply_reports.py` upload koro.
+5. Actions -> **Apply user reports (fix broken channels)** -> Run workflow. Tarpor `playlist/REPORTS.md` dekho.
+### Ki kore
+- Cholbe prottek 6 ghontay ar hate chalano jay.
+- Last 14 din er report dhore. Je channel e kom-pokkhe **3 ta "Not working"** ar "Not working" ta "Working" er **2 gun** ba beshi, oi channel er jonno iptv-org (Bengali/Hindi list, tools/sources.txt) theke notun link khuje, **test kore**, shudhu working gulo **prothome** boshay. **Tomar purano link gulo backup hishebe thake** (app nijei porer link e jay), kichu delete hoy na.
+- Fake report diye kharap kora jay na: shudhu "tested working link prothome" jora hoy.
+- India/Bangladesh-only link USA theke test fail hoy. Workflow chalate **include_unverified** tick dile shobcheye bhalo untested link prothome boshbe ("not verified" lekha thakbe).
+- `playlist/REPORTS.md`: kon channel kotobar report holo, ki replace holo, kon channel er replacement paoa jay ni (tumi nijer link dao).
+- Je channel automatic list (iptv-org) theke ashe, tomar playlist e nei, tar report "not in your playlist" e dekhay. Oi channel add korte add-channels workflow use koro.
+
+## 31. Bangladesh channel iptv-org theke, prottek ghontay (Fixed35)
+- Workflow: **Sync Bangladesh channels (iptv-org, every hour)** (`.github/workflows/sync-bangladesh.yml`, hate create korte hobe). Prottek ghontay nijei chole, hate-o chalano jay (Actions -> Run workflow).
+- Source: `https://iptv-org.github.io/iptv/countries/bd.m3u` (iptv-org er public Bangladesh list).
+- Ki kore:
+  1. List e ja channel tomar playlist e nei, shegulor link **test kore**, shudhu je **link chole** segulo `Bangladesh` group e jore (max 2 ta link, bhalo quality age). Kharap link / chole na emon channel add hoy na.
+  2. Tomar Bangladesh channel er **shob link** fail korle, iptv-org theke tested working link **prothome** boshay. Tomar purano link backup hishebe thake.
+  3. `[Not 24/7]` ar adult channel bad. Kono channel kokhono **delete** hoy na.
+- Report: `playlist/SYNC-BD.md` (kon channel add holo, kon gulo fix holo, kon gulo ekhono kharap).
+- **Seema:** test server USA te, tai je link shudhu Bangladesh er bhetor khole (BDIX), oigulo test e pass korbe na, tai add hobe na. Eta shobar jonno ek-i (tomar user der phone e chollew USA theke fail hole add hobe na).
+- GitHub public repo te 60 din kono activity na thakle schedule workflow bondho kore dey. Bondho dekhle Actions tab e "Enable workflow" chapo.
+- Ei workflow ar check-channels (3 ghontay) ek shathe chole na (ek-i `playlist-agent` queue). Check interval 1 ghonta korte `check-channels.yml` e cron `0 */3 * * *` ke `0 * * * *` koro.
