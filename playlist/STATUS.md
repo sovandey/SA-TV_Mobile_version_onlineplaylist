@@ -1,9 +1,12 @@
-## SA-TV channel check - 2026-12-20 14:57 UTC
+## SA-TV channel check - 2026-12-20 18:59 UTC
 
 - Working links: **544 / 671**
-- Replaced automatically: **0**
+- Replaced automatically: **1**
 - Reordered (working link moved first): **1**
 - Still failing from the test server: **104**
+
+### Replaced automatically
+- PTC Music
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -20,7 +23,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -40,7 +42,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - News 24
 - Nexus TV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -57,8 +58,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Powran Media
-- SADA TV
+- Gangaur TV
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -70,27 +70,30 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
+- AIR FM Gold
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
+- Colors HD
 - &TV HD
 - Zee Cafe
 - DD Bharati
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- Gangaur
 - Only Music
 - Oye Music
 - SSLC Music
 - Steelbird Music
+- Tunes 6
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
-- Oscar Movies Bhojpuri
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
