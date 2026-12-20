@@ -1,0 +1,36 @@
+name: Sync Sony Sports signed links
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist-agent
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh signed Sony Sports links
+        run: python tools/sync_sony.py
+      - name: Save playlist changes
+        run: |
+          git config user.name "satv-bot"
+          git config user.email "satv-bot@users.noreply.github.com"
+          git add playlist/channels.m3u
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh Sony Sports links [skip ci]"
+            git pull --rebase
+            git push
+          fi
