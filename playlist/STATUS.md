@@ -1,20 +1,18 @@
-## SA-TV channel check - 2026-12-20 02:38 UTC
+## SA-TV channel check - 2026-12-20 07:53 UTC
 
-- Working links: **540 / 643**
+- Working links: **533 / 665**
 - Replaced automatically: **1**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **82**
+- Still failing from the test server: **108**
 
 ### Replaced automatically
-- RTV
+- News18 Bangla
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- BHI Channel
-- ZB Cinema
-- Mon Bangla
+- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -27,6 +25,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -40,13 +39,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
-- Jago News 24
 - Jamuna TV
 - ME TV
 - Mohona TV
 - Nagorik TV
 - News 24
 - Nexus TV
+- RTV
+- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -63,6 +63,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Colors Cineplex
+- Gangaur TV
 - Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -74,7 +76,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Cartoon Network HD
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -83,13 +87,35 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- Gangaur
 - Only Music
 - Oye Music
 - SSLC Music
+- Steelbird Music
+- CNBC TV18
+- Bharat AtoZ
 - HNN 24x7
+- India Daily 24x7
 - KBC News
 - BBC History
+- Zee TV HD
+- Star Gold 2 HD
+- Star Gold Select HD
+- Zee Cinema HD
+- &pictures HD
+- &Xplor HD
+- MTV HD
+- EPIC Parivar
+- Sony Entertainment Television
+- Anmol Cinema
+- Sony MAX 1
+- Star Gold
+- Star Gold 2
+- Star Gold Romance
+- Star Gold Thrills
+- MTV
