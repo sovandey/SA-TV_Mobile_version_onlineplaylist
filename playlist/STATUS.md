@@ -1,17 +1,19 @@
-## SA-TV channel check - 2026-12-19 23:38 UTC
+## SA-TV channel check - 2026-12-20 02:38 UTC
 
-- Working links: **534 / 643**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **86**
+- Working links: **540 / 643**
+- Replaced automatically: **1**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **82**
+
+### Replaced automatically
+- RTV
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Amar Bangla
+- BHI Channel
 - ZB Cinema
-- Sananda WB
 - Mon Bangla
 - Bengali Beats
 - ATN Bangla
@@ -38,13 +40,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
+- Jago News 24
 - Jamuna TV
 - ME TV
 - Mohona TV
 - Nagorik TV
 - News 24
 - Nexus TV
-- RTV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -61,6 +63,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -72,17 +75,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
-- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
 - Zee Cafe
 - DD Bharati
-- Kadak
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
@@ -91,6 +91,5 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Oye Music
 - SSLC Music
 - HNN 24x7
-- India Daily 24x7
 - KBC News
 - BBC History
