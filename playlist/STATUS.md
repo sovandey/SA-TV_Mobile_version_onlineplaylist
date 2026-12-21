@@ -1,19 +1,19 @@
-## SA-TV channel check - 2026-12-21 00:00 UTC
+## SA-TV channel check - 2026-12-21 04:08 UTC
 
-- Working links: **547 / 673**
+- Working links: **540 / 673**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **104**
+- Still failing from the test server: **111**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
-- Ananda TV
 - Asian TV
 - ATN News
 - Bangla TV
@@ -21,6 +21,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -41,6 +42,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - NAN TV
 - News 24
 - Nexus TV
+- RTV
+- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -57,6 +60,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Gangaur TV
+- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -64,14 +69,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Cartoon Network HD
-- M3U World 4k
+- AIR FM Gold
 - Travelxp 4K HDR
 - Pocket Films
-- Colors HD
 - &TV HD
 - Zee Cafe
 - Sony SAB
@@ -81,16 +87,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- Gangaur
 - Only Music
 - Oye Music
 - SSLC Music
 - Steelbird Music
+- Aagaaz Times
 - Bharat AtoZ
 - HNN 24x7
 - India Daily 24x7
 - KBC News
-- NDTV 24x7
-- True History
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
@@ -112,3 +118,4 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - colors bangla cinema
 - Discovery Bangla
 - nick bangla
+- Disney International HD
