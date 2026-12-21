@@ -1,20 +1,15 @@
-## SA-TV channel check - 2026-12-21 13:43 UTC
+## SA-TV channel check - 2026-12-21 22:18 UTC
 
-- Working links: **536 / 673**
-- Replaced automatically: **2**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **113**
-
-### Replaced automatically
-- Balle Balle
-- PTC PUNJABI
+- Working links: **541 / 676**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **109**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
-- Ten TV Prime
+- Republic Bangla New
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -26,7 +21,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -40,14 +34,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
-- Jago News 24
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
-- NAN TV
 - News 24
 - Nexus TV
+- RTV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -65,23 +57,22 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Aaj Tak
 - ET Now Swadesh
 - ALL Time MOVIES
-- Colors Cineplex
 - Gangaur TV
+- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
+- B4U Kadak (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Cartoon Network HD
 - AIR FM Gold
-- AIR FM Rainbow
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -89,7 +80,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
@@ -97,12 +87,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - 9X Jalwa
 - Gangaur
 - Only Music
+- Public Music
 - SSLC Music
 - Steelbird Music
 - Tunes 6
 - HNN 24x7
 - India Daily 24x7
 - KBC News
+- News India 24X7
 - TNP News
 - BBC History
 - Zee TV HD
