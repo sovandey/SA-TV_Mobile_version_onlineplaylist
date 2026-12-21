@@ -1,13 +1,18 @@
-## SA-TV channel check - 2026-12-21 04:08 UTC
+## SA-TV channel check - 2026-12-21 13:43 UTC
 
-- Working links: **540 / 673**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **111**
+- Working links: **536 / 673**
+- Replaced automatically: **2**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **113**
+
+### Replaced automatically
+- Balle Balle
+- PTC PUNJABI
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Jalsha Movies
 - Ten TV Prime
 - Bengali Beats
@@ -35,15 +40,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Global TV
 - Green TV
 - Independent TV
+- Jago News 24
 - Jamuna TV
-- ME TV
 - Mohona TV
+- My TV
 - Nagorik TV
 - NAN TV
 - News 24
 - Nexus TV
-- RTV
-- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -60,8 +64,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- ALL Time MOVIES
+- Colors Cineplex
 - Gangaur TV
-- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -76,6 +81,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Gangaur TV (1080p)
 - Cartoon Network HD
 - AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -83,20 +89,21 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
+- 9X Jalwa
 - Gangaur
 - Only Music
-- Oye Music
 - SSLC Music
 - Steelbird Music
-- Aagaaz Times
-- Bharat AtoZ
+- Tunes 6
 - HNN 24x7
 - India Daily 24x7
 - KBC News
+- TNP News
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
@@ -118,4 +125,3 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - colors bangla cinema
 - Discovery Bangla
 - nick bangla
-- Disney International HD
