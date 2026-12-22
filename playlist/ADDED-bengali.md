@@ -1,24 +1,22 @@
-## SA-TV: wanted channels added - 2026-12-20 07:52 UTC
+## SA-TV: wanted channels added - 2026-12-22 05:31 UTC
 
 - Wanted: **15**
 - Added, link tested and works: **0**
-- Added but NOT verified (include_unverified): **4**
-- Already in the playlist (skipped): **7**
+- Added but NOT verified (include_unverified): **0**
+- Already in the playlist (skipped): **11**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **4**
 - Exact duplicate lines removed: **0**
 
-### Added but not verified
-- Colors Bangla HD
-- colors bangla cinema
-- Discovery Bangla
-- nick bangla
-
 ### Already in the playlist
 - Sun Bangla
 - colors bangla
+- colors bangla cinema
 - Zodiak TV
+- Colors Bangla HD
+- Discovery Bangla
+- nick bangla
 - M3U World 4k
 - Nickelodeon
 - Travelxp 4K HDR
@@ -35,5 +33,5 @@
 - Channel Vision  ->  Vision
 
 ### Debug
-- iptv-org names read: **3871**
+- iptv-org names read: **3351**
 - first names: Aakaash Aath, ABP Ananda, AKD Calcutta News, Akhon Kolkata, Ananda Barta, Ananda TV, ATN Bangla, ATN Bangla UK, ATN Music, Azan TV, Bangla Jago, Bangla Vision
