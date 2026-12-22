@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-20 07:51 UTC
+## SA-TV: wanted channels added - 2026-12-22 05:36 UTC
 
 - Wanted: **24**
 - Added, link tested and works: **0**
@@ -59,9 +59,9 @@
 - Documentary: 2
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
-- Epic Crimes  ->  Epic Crimes, Crimes
+- Epic Crimes  ->  Epic Crimes
 - Zee Horror Nights  ->  Zee Horror Nights
 
 ### Debug
-- iptv-org names read: **4068**
+- iptv-org names read: **3549**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
