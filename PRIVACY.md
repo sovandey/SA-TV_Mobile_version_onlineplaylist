@@ -1,19 +1,18 @@
-# SA-TV Privacy Policy (template - edit and publish it on your blog/website)
+# SA-TV Privacy Policy (template - edit it and publish it on your blog/website)
 
-SA-TV streams live TV and radio from public internet links.
+SA-TV streams live TV and radio from public internet links. We do not host any channel.
 
-**What we collect (only if you tap "Allow" on first start):** anonymous usage statistics through Google Firebase
-Analytics: approximate location (country/city, derived by Google from your internet connection), app version,
-device model, Android version, and which channels are opened. We do not collect your name, phone number, e-mail,
-contacts or exact GPS location.
+**Usage statistics (only if you tap "Allow" on first start):** an anonymous random id, the app version, whether the
+app runs on a phone or a TV, and the approximate location (country/city) that our server provider (Cloudflare) derives
+from your internet connection. We do not store your IP address, name, phone number, e-mail, contacts or exact GPS
+location. Statistics older than 90 days are deleted. You can say "No thanks" and the app works the same.
 
-**Ads:** the app may show ads from Google AdMob. Google may use an advertising ID to show ads; you can reset or
-delete it in your phone settings (Settings > Google > Ads).
+**Channel feedback:** when you tap "Is this channel working? Yes / No", the channel name, its link, your answer and the
+app version are sent to us (Google Forms).
 
-**Channel feedback:** when you tap "Yes / No, is this channel working", the channel name, its link, the answer and
-the app version are sent to us.
+**Notifications:** the app can show news notifications. You can switch them off in your phone settings
+(Settings > Apps > SA-TV > Notifications).
 
-**Your choice:** you can say "No thanks" to statistics and the app works the same. To change your mind, clear the
-app data or reinstall the app.
+**Updates:** the app downloads new versions only from our GitHub releases and checks that the file is signed by us.
 
 **Contact:** (write your e-mail here)

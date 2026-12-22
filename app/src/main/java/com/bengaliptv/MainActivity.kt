@@ -309,7 +309,7 @@ private fun SATVApp(bundled: List<Channel>) {
         loading = false
     }
     LaunchedEffect(Unit) {
-        delay(2300)
+        delay(3000)
         splash = false
     }
 
@@ -442,19 +442,7 @@ private fun UpdateDialog(cfg: RemoteConfig, force: Boolean, onLater: () -> Unit)
 
 @Composable
 private fun SplashScreen() {
-    val scale = remember { Animatable(0.9f) }
-    LaunchedEffect(Unit) { scale.animateTo(1f, tween(1500)) }
-    Box(Modifier.fillMaxSize().background(Color(0xFF0D0F14)), contentAlignment = Alignment.Center) {
-        Image(
-            painter = painterResource(id = R.drawable.satv_logo),
-            contentDescription = "SA-TV",
-            contentScale = ContentScale.Fit,
-            modifier = Modifier.fillMaxSize().graphicsLayer {
-                scaleX = scale.value
-                scaleY = scale.value
-            }
-        )
-    }
+    ChristmasSplash()
 }
 
 // ───────────────────────── Home ─────────────────────────
@@ -523,12 +511,7 @@ private fun SATVHome(
                     )
                 } else {
                     Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically) {
-                        Image(
-                            painter = painterResource(id = R.drawable.satv_logo),
-                            contentDescription = "SA-TV official logo",
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(48.dp).clip(RoundedCornerShape(10.dp))
-                        )
+                        AnimatedLogo(Modifier.size(48.dp).clip(RoundedCornerShape(10.dp)))
                         Spacer(Modifier.width(10.dp))
                         Column(verticalArrangement = Arrangement.Center) {
                             Text("SA-TV", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold)
@@ -630,12 +613,7 @@ private fun TvHome(
                 .padding(horizontal = 20.dp, vertical = 28.dp)
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Image(
-                    painter = painterResource(id = R.drawable.satv_logo),
-                    contentDescription = "SA-TV",
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier.size(60.dp).clip(RoundedCornerShape(14.dp))
-                )
+                AnimatedLogo(Modifier.size(60.dp).clip(RoundedCornerShape(14.dp)))
                 Spacer(Modifier.width(14.dp))
                 Column {
                     Text("SA-TV", color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.Bold)
@@ -942,6 +920,15 @@ private fun LivePlayerScreen(
     var qualities by remember { mutableStateOf<List<QualityOption>>(emptyList()) }
     var quality by remember { mutableStateOf(0) } // 0 = Auto
     var qualityOpen by remember { mutableStateOf(false) }
+    var trackVideo by remember { mutableStateOf<List<TrackOpt>>(emptyList()) }
+    var trackAudio by remember { mutableStateOf<List<TrackOpt>>(emptyList()) }
+    var videoMode by remember { mutableStateOf(0) }            // 0 auto, 1 none, 2 chosen qualities
+    var videoKeys by remember { mutableStateOf<Set<String>>(emptySet()) }
+    var audioKey by remember { mutableStateOf<String?>(null) }
+    var slowOn by remember {
+        mutableStateOf(context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).getBoolean("slow_mode", false))
+    }
+    var slowTick by remember { mutableStateOf(0) }
     var showReport by remember { mutableStateOf(false) }
     var playingHeight by remember { mutableStateOf(0) }
     var retryCount by remember { mutableStateOf(0) }
@@ -981,6 +968,36 @@ private fun LivePlayerScreen(
             0.5f
         }
     }
+    fun applyTracks(vMode: Int, vKeys: Set<String>, aKey: String?, slow: Boolean) {
+        val b = exoPlayer.trackSelectionParameters.buildUpon()
+        b.clearOverridesOfType(C.TRACK_TYPE_VIDEO)
+        b.clearOverridesOfType(C.TRACK_TYPE_AUDIO)
+        b.setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, vMode == 1)
+        var shownHeight = 0
+        if (vMode == 2) {
+            val chosen = trackVideo.filter { it.key in vKeys }
+            val g = chosen.firstOrNull()?.group
+            if (g != null) {
+                val same = chosen.filter { it.group == g }
+                b.setOverrideForType(TrackSelectionOverride(g, same.map { it.index }))
+                shownHeight = same.maxOf { it.height }
+            }
+        }
+        if (aKey != null) {
+            trackAudio.firstOrNull { it.key == aKey }?.let { b.setOverrideForType(TrackSelectionOverride(it.group, it.index)) }
+        }
+        b.setForceLowestBitrate(slow)
+        exoPlayer.trackSelectionParameters = b.build()
+        videoMode = vMode
+        videoKeys = vKeys
+        audioKey = aKey
+        quality = shownHeight
+        if (slow != slowOn) {
+            slowOn = slow
+            context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).edit().putBoolean("slow_mode", slow).apply()
+            slowTick++  // reload the channel so the "stay further behind live" setting is used
+        }
+    }
     fun applyQuality(opt: QualityOption?) {
         val b = exoPlayer.trackSelectionParameters.buildUpon()
         if (opt == null) b.clearOverridesOfType(C.TRACK_TYPE_VIDEO)
@@ -996,7 +1013,7 @@ private fun LivePlayerScreen(
     }
 
     // stream loading
-    LaunchedEffect(current.url, attempt) {
+    LaunchedEffect(current.url, attempt, slowTick) {
         if (attempt == 0) Stats.event("channel_play", "channel" to current.name, "category" to current.group.orEmpty())
         errorText = null
         retryCount = 0
@@ -1005,10 +1022,19 @@ private fun LivePlayerScreen(
         val links = listOf(current.url) + current.backupUrls
         quality = 0
         qualities = emptyList()
+        trackVideo = emptyList()
+        trackAudio = emptyList()
+        videoMode = 0
+        videoKeys = emptySet()
+        audioKey = null
         playingHeight = 0
         try {
             exoPlayer.trackSelectionParameters = exoPlayer.trackSelectionParameters.buildUpon()
-                .clearOverridesOfType(C.TRACK_TYPE_VIDEO).build()
+                .clearOverridesOfType(C.TRACK_TYPE_VIDEO)
+                .clearOverridesOfType(C.TRACK_TYPE_AUDIO)
+                .setTrackTypeDisabled(C.TRACK_TYPE_VIDEO, false)
+                .setForceLowestBitrate(slowOn)
+                .build()
             val meta = MediaMetadata.Builder()
                 .setTitle(current.name)
                 .setArtist(if (current.group == "FM Radio") "SA-TV Radio" else "SA-TV Live")
@@ -1019,12 +1045,22 @@ private fun LivePlayerScreen(
             // fresh decoder for every channel: re-using the old one is what leaves a green line on some TVs/phones
             exoPlayer.stop()
             exoPlayer.clearMediaItems()
-            exoPlayer.setMediaItem(
-                MediaItem.Builder()
-                    .setUri(links.getOrElse(attempt) { current.url })
-                    .setMediaMetadata(meta)
-                    .build()
-            )
+            val item = MediaItem.Builder()
+                .setUri(links.getOrElse(attempt) { current.url })
+                .setMediaMetadata(meta)
+            if (slowOn) {
+                // slow internet: stay ~30 seconds behind live and never speed up to catch up
+                item.setLiveConfiguration(
+                    MediaItem.LiveConfiguration.Builder()
+                        .setTargetOffsetMs(30_000)
+                        .setMinOffsetMs(15_000)
+                        .setMaxOffsetMs(90_000)
+                        .setMinPlaybackSpeed(1f)
+                        .setMaxPlaybackSpeed(1f)
+                        .build()
+                )
+            }
+            exoPlayer.setMediaItem(item.build())
             exoPlayer.volume = if (muted) 0f else 1f
             exoPlayer.prepare()
             exoPlayer.playWhenReady = true
@@ -1102,6 +1138,29 @@ private fun LivePlayerScreen(
                     }
                 }
                 qualities = found.values.sortedByDescending { it.height }
+                val vids = ArrayList<TrackOpt>()
+                val auds = ArrayList<TrackOpt>()
+                for (g in tracks.groups) {
+                    for (i in 0 until g.length) {
+                        if (!g.isTrackSupported(i)) continue
+                        val f = g.getTrackFormat(i)
+                        if (g.type == C.TRACK_TYPE_VIDEO && f.height > 0) {
+                            val size = if (f.width > 0) "${f.width} × ${f.height}" else "${f.height}p"
+                            val rate = if (f.bitrate > 0) ", " + String.format(java.util.Locale.US, "%.2f", f.bitrate / 1_000_000.0) + " Mbps" else ""
+                            vids.add(TrackOpt(g.mediaTrackGroup, i, size + rate, f.height))
+                        } else if (g.type == C.TRACK_TYPE_AUDIO) {
+                            val lang = f.language?.takeIf { it.isNotBlank() && it != "und" }
+                                ?.let { java.util.Locale(it).displayLanguage.ifBlank { it } }
+                            val parts = ArrayList<String>()
+                            (lang ?: f.label)?.takeIf { it.isNotBlank() }?.let { parts.add(it) }
+                            if (f.channelCount > 0) parts.add("${f.channelCount} ch")
+                            if (f.bitrate > 0) parts.add("${f.bitrate / 1000} kbps")
+                            auds.add(TrackOpt(g.mediaTrackGroup, i, if (parts.isEmpty()) "Audio ${auds.size + 1}" else parts.joinToString(", "), 0))
+                        }
+                    }
+                }
+                trackVideo = vids.sortedWith(compareByDescending<TrackOpt> { it.height }.thenBy { it.label })
+                trackAudio = auds
             }
         }
         exoPlayer.addListener(listener)
@@ -1454,28 +1513,26 @@ private fun LivePlayerScreen(
                             if (!isRadio) {
                                 Box {
                                     Pill(
-                                        if (quality == 0) {
-                                            if (playingHeight > 0) "AUTO · ${qLabel(playingHeight)}" else "AUTO"
-                                        } else qLabel(quality),
+                                        when {
+                                            videoMode == 1 -> "VIDEO OFF"
+                                            quality != 0 -> qLabel(quality)
+                                            slowOn -> if (playingHeight > 0) "SLOW · ${qLabel(playingHeight)}" else "SLOW"
+                                            playingHeight > 0 -> "AUTO · ${qLabel(playingHeight)}"
+                                            else -> "AUTO"
+                                        },
                                         onClick = { qualityOpen = true }
                                     )
-                                    DropdownMenu(expanded = qualityOpen, onDismissRequest = { qualityOpen = false }) {
-                                        DropdownMenuItem(
-                                            text = { Text(if (quality == 0) "✓  Auto" else "Auto") },
-                                            onClick = { applyQuality(null); qualityOpen = false }
+                                    if (qualityOpen) {
+                                        TrackDialog(
+                                            video = trackVideo,
+                                            audio = trackAudio,
+                                            startVideoMode = videoMode,
+                                            startVideoKeys = videoKeys,
+                                            startAudioKey = audioKey,
+                                            startSlow = slowOn,
+                                            onApply = { vm, vk, ak, sl -> applyTracks(vm, vk, ak, sl); qualityOpen = false },
+                                            onCancel = { qualityOpen = false }
                                         )
-                                        qualities.forEach { q ->
-                                            DropdownMenuItem(
-                                                text = { Text((if (quality == q.height) "✓  " else "") + qLabel(q.height)) },
-                                                onClick = { applyQuality(q); qualityOpen = false }
-                                            )
-                                        }
-                                        if (qualities.size < 2) {
-                                            DropdownMenuItem(
-                                                text = { Text("This stream has only one quality", color = Muted, fontSize = 12.sp) },
-                                                onClick = { qualityOpen = false }
-                                            )
-                                        }
                                     }
                                 }
                                 Spacer(Modifier.width(10.dp))

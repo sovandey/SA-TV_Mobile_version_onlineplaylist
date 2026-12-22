@@ -1,9 +1,10 @@
 // SA-TV stats: free Cloudflare Worker + D1 database.
 // - the app sends an anonymous "ping" (random id, app version, phone/tv) every ~5 minutes while it is in use
 // - Cloudflare adds the country / city of the connection (we never store the IP address)
-// - YOU open  https://<your-worker>.workers.dev/dash?key=<DASH_KEY>  to see the dashboard
+// - YOU open  https://<your-worker>.workers.dev/dash  and type your DASH_KEY once (it is NOT put in the web address)
 //
-// Needs: a D1 database bound as DB, a secret DASH_KEY (long random text), optional variable GITHUB_REPO = owner/repo
+// Needs: a D1 database bound as DB, a secret DASH_KEY (long random text, min 20 letters),
+// optional text variable GITHUB_REPO = owner/repo, optional MAX_NEW_PER_DAY (default 3000 new devices per day)
 
 const ONLINE_MS = 8 * 60 * 1000;   // "online now" = pinged in the last 8 minutes
 const WRITE_GAP_MS = 4 * 60 * 1000; // one database write per device per 4 minutes at most
@@ -15,6 +16,7 @@ async function init(env) {
   await env.DB.batch([
     env.DB.prepare("CREATE TABLE IF NOT EXISTS devices (id TEXT PRIMARY KEY, first_seen INTEGER NOT NULL, last_seen INTEGER NOT NULL, country TEXT, region TEXT, city TEXT, version TEXT, platform TEXT)"),
     env.DB.prepare("CREATE INDEX IF NOT EXISTS idx_devices_last ON devices(last_seen)"),
+    env.DB.prepare("CREATE TABLE IF NOT EXISTS meta (day TEXT PRIMARY KEY, n INTEGER NOT NULL)"),
   ]);
   ready = true;
 }
@@ -33,9 +35,10 @@ function same(a, b) {
   return r === 0;
 }
 
-function authed(url, env) {
+// the key travels in a header (never in the web address, so it is not saved in browser history or logs)
+function authed(request, env) {
   const key = env.DASH_KEY || "";
-  return key.length >= 12 && same(url.searchParams.get("key") || "", key);
+  return key.length >= 12 && same(request.headers.get("x-dash-key") || "", key);
 }
 
 async function ping(request, env) {
@@ -52,12 +55,23 @@ async function ping(request, env) {
   const city = String(cf.city || "").slice(0, 60);
   const now = Date.now();
   await init(env);
+  // a flood of fake ids must not use up the free database allowance: limit NEW devices per day
+  const known = await env.DB.prepare("SELECT 1 AS x FROM devices WHERE id = ?1").bind(id).first();
+  if (!known) {
+    const day = new Date(now).toISOString().slice(0, 10);
+    const cap = Number(env.MAX_NEW_PER_DAY) > 0 ? Number(env.MAX_NEW_PER_DAY) : 3000;
+    const row = await env.DB.prepare(
+      "INSERT INTO meta (day, n) VALUES (?1, 1) ON CONFLICT(day) DO UPDATE SET n = n + 1 RETURNING n"
+    ).bind(day).first();
+    if (row && row.n > cap) return new Response("daily limit", { status: 429 });
+  }
   await env.DB.prepare(
     "INSERT INTO devices (id, first_seen, last_seen, country, region, city, version, platform) VALUES (?1, ?2, ?2, ?3, ?4, ?5, ?6, ?7) " +
     "ON CONFLICT(id) DO UPDATE SET last_seen = ?2, country = ?3, region = ?4, city = ?5, version = ?6, platform = ?7 WHERE last_seen < ?2 - " + WRITE_GAP_MS
   ).bind(id, now, country, region, city, version, platform).run();
   if (Math.random() < 0.01) { // forget devices not seen for 90 days
     await env.DB.prepare("DELETE FROM devices WHERE last_seen < ?1").bind(now - 90 * DAY).run();
+    await env.DB.prepare("DELETE FROM meta WHERE day < ?1").bind(new Date(now - 7 * DAY).toISOString().slice(0, 10)).run();
   }
   return new Response("ok");
 }
@@ -87,8 +101,8 @@ async function heavy(env, now) {
   return data;
 }
 
-async function stats(url, env) {
-  if (!authed(url, env)) return json({ error: "wrong key" }, 401);
+async function stats(request, env) {
+  if (!authed(request, env)) return json({ error: "wrong key" }, 401);
   await init(env);
   const now = Date.now();
   const online = await env.DB.prepare(
@@ -107,9 +121,9 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/ping" && request.method === "POST") return await ping(request, env);
-      if (url.pathname === "/api/stats") return await stats(url, env);
+      if (url.pathname === "/api/stats") return await stats(request, env);
       if (url.pathname === "/dash") {
-        if (!authed(url, env)) return new Response("Wrong or missing key. Open /dash?key=YOUR_DASH_KEY", { status: 401 });
+        // the page itself holds no data; the numbers need the key (sent as a header)
         const repo = /^[\w.-]+\/[\w.-]+$/.test(env.GITHUB_REPO || "") ? env.GITHUB_REPO : "";
         return new Response(page(repo), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
       }
@@ -137,6 +151,10 @@ h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mu);font-size:12px;margin-bo
 .err{color:#ff8a8a}.note{color:var(--mu);font-size:12px;margin-top:8px}
 </style></head><body>
 <h1>SA-TV dashboard</h1><div class="sub" id="upd">loading...</div>
+<div class="sec" id="login" style="display:none"><h2>Dashboard key</h2>
+<input id="k" type="password" autocomplete="off" placeholder="type your DASH_KEY" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:#0b1118;color:var(--tx)">
+<button onclick="saveKey()" style="margin-top:8px;padding:10px 16px;border:0;border-radius:8px;background:var(--ac);color:#06222a;font-weight:700">Open</button>
+<div class="err" id="lerr"></div></div>
 <div class="grid">
 <div class="card"><div class="big" id="online">-</div><div class="lbl">Online now</div></div>
 <div class="card"><div class="big" id="d1">-</div><div class="lbl">Active 24 hours</div></div>
@@ -154,7 +172,9 @@ h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mu);font-size:12px;margin-bo
 <div class="note">Only people who tapped "Allow" in the app are counted. Location comes from the internet connection (country is reliable, city is approximate).</div>
 <script>
 var REPO = __REPO__;
-var KEY = new URLSearchParams(location.search).get('key') || '';
+var KEY = sessionStorage.getItem('satvkey') || '';
+function showLogin(msg){ document.getElementById('login').style.display = 'block'; document.getElementById('lerr').textContent = msg || ''; document.getElementById('upd').textContent = 'locked'; }
+function saveKey(){ KEY = document.getElementById('k').value.trim(); if (!KEY) return; sessionStorage.setItem('satvkey', KEY); document.getElementById('login').style.display = 'none'; load(); }
 var names = null;
 try { names = new Intl.DisplayNames(['en'], {type: 'region'}); } catch (e) {}
 function esc(s){ var d = document.createElement('div'); d.textContent = String(s == null ? '' : s); return d.innerHTML; }
@@ -178,9 +198,11 @@ function group(rows, keyFn, labelFn){
 function countryLabel(r){ return flag(r.country) + ' ' + esc(cname(r.country)); }
 function cityLabel(r){ return flag(r.country) + ' ' + esc(r.city || 'Unknown city') + ', ' + esc(cname(r.country)); }
 async function load(){
+  if (!KEY) { showLogin(''); return; }
   try {
-    var res = await fetch('/api/stats?key=' + encodeURIComponent(KEY));
-    if (!res.ok) throw new Error(res.status === 401 ? 'Wrong key' : 'Server error ' + res.status);
+    var res = await fetch('/api/stats', { headers: { 'x-dash-key': KEY } });
+    if (res.status === 401) { sessionStorage.removeItem('satvkey'); KEY = ''; showLogin('Wrong key, try again'); return; }
+    if (!res.ok) throw new Error('Server error ' + res.status);
     var d = await res.json();
     var on = d.online.reduce(function(a, r){ return a + r.n; }, 0);
     put('online', on); put('d1', d.counts.d1); put('d7', d.counts.d7); put('d30', d.counts.d30); put('total', d.counts.total);
