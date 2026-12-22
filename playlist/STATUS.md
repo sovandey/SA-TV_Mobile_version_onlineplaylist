@@ -1,13 +1,14 @@
-## SA-TV channel check - 2026-12-22 05:38 UTC
+## SA-TV channel check - 2026-12-22 13:05 UTC
 
-- Working links: **545 / 676**
+- Working links: **545 / 672**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **1**
-- Still failing from the test server: **106**
+- Still failing from the test server: **105**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Rupasi Bangla
 - Jalsha Movies
 - Bengali Beats
 - ATN Bangla
@@ -20,6 +21,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -38,7 +40,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - News 24
 - Nexus TV
+- Rajdhani TV
 - Somoy TV
+- SRK
 - Star News
 - Thikana
 - Sony Sports 1
@@ -56,7 +60,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Aaj Tak
 - ET Now Swadesh
 - ALL Time MOVIES
-- Gangaur TV
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -65,29 +68,29 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- SRK TV (1080p)
 - Cartoon Network HD
-- AIR FM Gold
-- AIR FM Rainbow
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
 - Zee Cafe
+- DD Chhattisgarh
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
+- Sony Max HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
+- SRK Live Movies
 - Zing
 - 9X Jalwa
-- DS9 Music
-- Gangaur
 - Only Music
+- SSLC Music
 - Steelbird Music
 - HNN 24x7
 - India Daily 24x7
@@ -110,7 +113,3 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Star Gold Romance
 - Star Gold Thrills
 - MTV
-- Colors Bangla HD
-- colors bangla cinema
-- Discovery Bangla
-- nick bangla
