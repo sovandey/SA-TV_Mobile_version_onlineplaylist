@@ -1,15 +1,14 @@
-## SA-TV channel check - 2026-12-22 04:38 UTC
+## SA-TV channel check - 2026-12-22 05:38 UTC
 
-- Working links: **542 / 676**
+- Working links: **545 / 676**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **109**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **106**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -21,7 +20,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -40,8 +38,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - News 24
 - Nexus TV
-- RTV
-- SA TV
 - Somoy TV
 - Star News
 - Thikana
@@ -61,7 +57,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ET Now Swadesh
 - ALL Time MOVIES
 - Gangaur TV
-- Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -70,11 +65,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
 - AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -82,16 +79,16 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
 - 9X Jalwa
+- DS9 Music
 - Gangaur
 - Only Music
-- SSLC Music
 - Steelbird Music
-- Tunes 6
 - HNN 24x7
 - India Daily 24x7
 - KBC News
