@@ -75,7 +75,7 @@ jobs:
           cp app/build/outputs/apk/release/app-release.apk SA-TV.apk
 
       - name: Upload SA-TV APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: SA-TV-apk
           path: SA-TV.apk
