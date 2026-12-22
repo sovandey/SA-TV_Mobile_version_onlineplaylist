@@ -1,0 +1,13 @@
+# Free: GitHub opens a pull request when a library or GitHub Action has a newer version.
+# Nothing changes by itself: you press "Merge" only after the new version built fine.
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
