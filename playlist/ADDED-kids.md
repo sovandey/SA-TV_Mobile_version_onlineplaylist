@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-17 19:16 UTC
+## SA-TV: wanted channels added - 2026-12-22 05:32 UTC
 
 - Wanted: **30**
 - Added, link tested and works: **0**
@@ -7,7 +7,7 @@
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **19**
-- Exact duplicate lines removed: **1**
+- Exact duplicate lines removed: **0**
 
 ### Already in the playlist
 - Pogo
@@ -43,9 +43,6 @@
 - Chintu TV (Kannada)
 - Kochu TV (Malayalam)
 
-### Duplicate lines removed
-- Epic Crimes (1080p)
-
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - Nick  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
 - Nick HD+  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
@@ -56,5 +53,5 @@
 - Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon, Nickelodeon HD
 
 ### Debug
-- iptv-org names read: **2103**
-- first names: 3ABN Kids, 4 Fun Kids, 4Kids TV, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, ADO TV
+- iptv-org names read: **3685**
+- first names: 3ABN Kids, 4 Fun Kids, 4Kids TV, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, Afarin Baxcha
