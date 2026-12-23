@@ -114,6 +114,8 @@ http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="local.matri-bhumi-tv" group-title="Bangladesh",Matri Bhumi TV 
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" group-title="Indian Bengali",Spondon
+https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
+#EXTINF:-1 tvg-id="Spondon.in" group-title="Indian Bengali",Spondon
 https://mumt05.tangotv.in/87NeALx2SPONDON/index.m3u8
 #EXTINF:-1 tvg-id="local.298c02a76a55" group-title="Indian Bengali",Bengali Beats
 https://live20.bozztv.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8
@@ -816,10 +818,10 @@ http://163.61.226.31:9981/stream/channelid/889274687?profile=pass
 https://fta.ektv.in/live/351/master.m3u8
 #EXTINF:-1 group-title="Hindi" tvg-id="QTV.in@SD",Q TV (576p)
 https://fta.ektv.in/live/25/master.m3u8
-#EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="Kids",Unique TV (576p)
-https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 #EXTINF:-1 group-title="Hindi" tvg-id="UniqueTV.in@SD",Unique TV (576p)
 https://fta.ektv.in/live/688/master.m3u8
+#EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="Kids",Unique TV (576p)
+https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 #EXTINF:-1 group-title="Hindi" tvg-id="MTV.in@SD",MTV (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 # --- Kids channels added 2026-12-07 ---
