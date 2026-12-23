@@ -1,27 +1,25 @@
-## SA-TV channel check - 2026-12-23 09:18 UTC
+## SA-TV channel check - 2026-12-23 18:21 UTC
 
-- Working links: **543 / 673**
-- Replaced automatically: **1**
+- Working links: **542 / 674**
+- Replaced automatically: **0**
 - Reordered (working link moved first): **1**
-- Still failing from the test server: **102**
-
-### Replaced automatically
-- Spondon
+- Still failing from the test server: **107**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Rupasi Bangla
-- Ruposhi Bangla HD
 - Sun Bangla
 - Jalsha Movies
-- Sangeet Bangla HD
 - Sananda BD
+- Sananda WB
+- Matri Bhumi TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
 - Asian TV
+- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
@@ -42,6 +40,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Green TV
 - Independent TV
 - Jamuna TV
+- ME TV
 - Mohona TV
 - Nagorik TV
 - News 24
@@ -71,6 +70,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
@@ -81,20 +81,22 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Pocket Films
 - &TV HD
 - Zee Cafe
-- Kadak
 - Sony SAB
 - The Q TV
 - TLC (India)
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
-- Paigham Television
 - SRK Live Movies
 - Zing
 - 9X Jalwa
+- 7X Music
 - Only Music
+- SSLC Music
+- Steelbird Music
 - HNN 24x7
 - KBC News
+- NDTV 24x7
 - TNP News
 - BBC History
 - Zee TV HD
