@@ -1,4 +1,4 @@
-## SA-TV Bangladesh sync - 2026-12-23 03:28 UTC
+## SA-TV Bangladesh sync - 2026-12-23 11:39 UTC
 
 - Channels in iptv-org's Bangladesh list: **35**
 - Already in your playlist: **30**
@@ -13,6 +13,6 @@
 - DBC News
 - Ekhon TV
 - Green TV
-- NAN TV
+- Matri Bhumi TV
 - Nexus TV
 - NTV
