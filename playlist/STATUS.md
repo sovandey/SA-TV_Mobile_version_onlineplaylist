@@ -1,18 +1,14 @@
-## SA-TV channel check - 2026-12-22 20:38 UTC
+## SA-TV channel check - 2026-12-23 00:52 UTC
 
-- Working links: **529 / 672**
-- Replaced automatically: **1**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **115**
-
-### Replaced automatically
-- News9Live
+- Working links: **548 / 673**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **101**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Ten TV Prime
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -39,6 +35,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Mohona TV
+- My TV
 - Nagorik TV
 - News 24
 - Nexus TV
@@ -59,8 +56,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Mastiii
-- Gangaur TV
 - Powran Media
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -68,46 +63,34 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
-- The Movie Club (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - SRK TV (1080p)
 - Cartoon Network HD
-- AIR FM Gold
-- AIR FM Rainbow
+- Radio City 91.1
 - M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
 - Zee Cafe
-- DD Chhattisgarh
 - Sony SAB
 - The Q TV
 - TLC (India)
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - SRK Live Movies
 - Zing
 - 9X Jalwa
-- DS9 Music
-- Gangaur
-- MTV Local
 - Only Music
 - Sana Plus
 - SSLC Music
 - Steelbird Music
 - HNN 24x7
-- India Daily 24x7
 - KBC News
-- MunsifTV
 - NDTV 24x7
-- Network10
 - TNP News
 - BBC History
 - Zee TV HD
