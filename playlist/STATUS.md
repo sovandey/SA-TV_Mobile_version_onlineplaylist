@@ -1,20 +1,19 @@
-## SA-TV channel check - 2026-12-23 18:21 UTC
+## SA-TV channel check - 2026-12-24 01:00 UTC
 
-- Working links: **542 / 674**
+- Working links: **538 / 674**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **107**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **109**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Rupasi Bangla
 - Sun Bangla
 - Jalsha Movies
 - Sananda BD
-- Sananda WB
 - Matri Bhumi TV
 - Bengali Beats
+- Sonar Bangla
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -45,6 +44,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - News 24
 - Nexus TV
+- SA TV
 - Somoy TV
 - SRK
 - Star News
@@ -60,6 +60,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5
 - Sony Sports 5 HD
 - Friends FM 91.9
+- Aaj Tak HD
 - Aaj Tak
 - ET Now Swadesh
 - Powran Media
@@ -70,7 +71,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
@@ -87,16 +87,18 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
+- Paigham Television
 - SRK Live Movies
 - Zing
 - 9X Jalwa
-- 7X Music
 - Only Music
 - SSLC Music
 - Steelbird Music
+- Bharat AtoZ
+- BT TV
 - HNN 24x7
+- India Daily 24x7
 - KBC News
-- NDTV 24x7
 - TNP News
 - BBC History
 - Zee TV HD
