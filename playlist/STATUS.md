@@ -1,21 +1,18 @@
-## SA-TV channel check - 2026-12-24 09:36 UTC
+## SA-TV channel check - 2026-12-24 18:00 UTC
 
-- Working links: **530 / 674**
+- Working links: **545 / 676**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **118**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **110**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- BHI Channel
-- Tara TV SD
+- Khushboo Bangla SD
 - Sananda BD
-- Matri Bhumi TV
 - Bengali Beats
-- AKD Calcutta News
-- CTVN AKD Plus
+- Dhoom Music Bangla
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -26,7 +23,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - DBC News
@@ -45,7 +42,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nagorik TV
 - News 24
 - Nexus TV
-- NTV Europe
 - Somoy TV
 - SRK
 - Star News
@@ -64,9 +60,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Aaj Tak
 - ET Now Swadesh
 - ALL Time MOVIES
-- Colors Cineplex
 - Gangaur TV
 - Powran Media
+- Sony YAY2!
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -79,8 +75,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Hindi (576p)
 - Gangaur TV (1080p)
 - SRK TV (1080p)
-- Zingabad (1080p)
 - Cartoon Network HD
+- AIR FM Gold
 - AIR FM Rainbow
 - M3U World 4k
 - Travelxp 4K HDR
@@ -98,17 +94,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - 9X Jalwa
 - Gangaur
 - Only Music
+- SSLC Music
 - Steelbird Music
-- Zingabad
-- Aagaaz Times
-- Cnews Bharat
-- Global India
 - HNN 24x7
-- Jan Setu News
 - KBC News
-- News TV India
-- TNP News
-- Punjabi Hits
+- MKN News
+- True History
+- History Hit
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
