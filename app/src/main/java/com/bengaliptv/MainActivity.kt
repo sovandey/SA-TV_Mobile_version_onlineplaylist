@@ -440,6 +440,8 @@ private fun UpdateDialog(cfg: RemoteConfig, force: Boolean, onLater: () -> Unit)
     )
 }
 
+private var slowAutoDone = false
+
 @Composable
 private fun SplashScreen() {
     ChristmasSplash()
@@ -929,6 +931,18 @@ private fun LivePlayerScreen(
         mutableStateOf(context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).getBoolean("slow_mode", false))
     }
     var slowTick by remember { mutableStateOf(0) }
+    var slowHint by remember { mutableStateOf(0) }                 // grows when the stream keeps stalling
+    val stalls = remember { ArrayList<Long>() }
+    val seenReady = remember { booleanArrayOf(false) }
+    LaunchedEffect(slowHint) {
+        if (slowHint > 0 && !slowOn && !slowAutoDone) {
+            slowAutoDone = true  // only once per app start, so it never fights with the user's choice
+            Toast.makeText(context, "Internet is slow: Slow internet mode is ON (lowest quality, more buffer). You can turn it off in the quality menu.", Toast.LENGTH_LONG).show()
+            slowOn = true
+            context.getSharedPreferences("satv_prefs", Context.MODE_PRIVATE).edit().putBoolean("slow_mode", true).apply()
+            slowTick++
+        }
+    }
     var showReport by remember { mutableStateOf(false) }
     var playingHeight by remember { mutableStateOf(0) }
     var retryCount by remember { mutableStateOf(0) }
@@ -1020,6 +1034,8 @@ private fun LivePlayerScreen(
         buffering = true
         videoRatio = 0f
         val links = listOf(current.url) + current.backupUrls
+        seenReady[0] = false
+        stalls.clear()
         quality = 0
         qualities = emptyList()
         trackVideo = emptyList()
@@ -1112,6 +1128,17 @@ private fun LivePlayerScreen(
                 if (state == Player.STATE_READY) {
                     errorText = null
                     retryCount = 0
+                    seenReady[0] = true
+                }
+                if (state == Player.STATE_BUFFERING && seenReady[0]) {
+                    // 3 stops within 2 minutes = the internet is too slow for this stream
+                    val now = android.os.SystemClock.elapsedRealtime()
+                    stalls.add(now)
+                    stalls.removeAll { now - it > 120_000L }
+                    if (stalls.size >= 3) {
+                        stalls.clear()
+                        slowHint++
+                    }
                 }
             }
             override fun onPlayWhenReadyChanged(playWhenReady: Boolean, reason: Int) {

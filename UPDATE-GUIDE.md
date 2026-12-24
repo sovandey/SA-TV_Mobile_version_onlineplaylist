@@ -339,3 +339,8 @@ Kivabe kaj kore: app "Allow" chapa user der phone theke prottek ~5 minute e ekta
 - **Seema:** test server USA te, tai je link shudhu Bangladesh er bhetor khole (BDIX), oigulo test e pass korbe na, tai add hobe na. Eta shobar jonno ek-i (tomar user der phone e chollew USA theke fail hole add hobe na).
 - GitHub public repo te 60 din kono activity na thakle schedule workflow bondho kore dey. Bondho dekhle Actions tab e "Enable workflow" chapo.
 - Ei workflow ar check-channels (3 ghontay) ek shathe chole na (ek-i `playlist-agent` queue). Check interval 1 ghonta korte `check-channels.yml` e cron `0 */3 * * *` ke `0 * * * *` koro.
+
+## 32. Low internet er jonno (Fixed37)
+- Prottek stop er por player ekhon 12 second video jomiye tarpor chole (age 5 second), tai bar bar atke na.
+- Stream 2 minute e 3 bar atkale app nijei **Slow internet mode** chalu kore (shobcheye kom quality, beshi buffer), ekbar prottek app start e. Quality menu theke bondho kora jay.
+- Stream e shudhu ekta quality thakle kom quality nei: er jonno kom quality er alada link lagbe.

@@ -26,7 +26,13 @@ object Playback {
         // If the hardware decoder fails to start, Android tries the next decoder (often a software one)
         // instead of giving a black screen / "Stream could not be played".
         val renderers = DefaultRenderersFactory(app).setEnableDecoderFallback(true)
+        // After a stall the player waits for 12 seconds of video (default 5) before it plays again, so on a
+        // slow connection it does not stop every few seconds.
+        val loadControl = androidx.media3.exoplayer.DefaultLoadControl.Builder()
+            .setBufferDurationsMs(50_000, 50_000, 2_500, 12_000)
+            .build()
         val p = ExoPlayer.Builder(app, renderers)
+            .setLoadControl(loadControl)
             .setMediaSourceFactory(
                 DefaultMediaSourceFactory(app)
                     .setDataSourceFactory(http)
