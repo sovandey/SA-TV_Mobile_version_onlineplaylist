@@ -654,9 +654,9 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C200/master.m3u8
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540" group-title="Kids",Sony Yay1!
 http://maxotts.maxdigitaltv.com/x-media/C39/master.m3u8
-#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony YAY!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" tvg-language="hin" tvg-country="IN" group-title="Kids",Sony YAY2!
+#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony YAY2!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" tvg-language="hin" tvg-country="IN" group-title="Kids",Sony YAY2!
 https://sliv.tgaadi.workers.dev/sonyyaysd.m3u8
-#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony Yay!" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-yay.png" tvg-chno="932" channel-id="SonyYay.in" tvg-country="IN" tvg-language="hin" group-title="Kids",Sony Yay 3!
+#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony Yay3!" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-yay.png" tvg-chno="932" channel-id="SonyYay.in" tvg-country="IN" tvg-language="hin" group-title="Kids",Sony Yay3!
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Kids",Discovery Kids
 http://maxotts.maxdigitaltv.com/x-media/C127/master.m3u8
