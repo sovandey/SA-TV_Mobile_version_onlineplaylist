@@ -303,14 +303,17 @@ http://maxotts.maxdigitaltv.com/x-media/C688/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C213/master.m3u8
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sports",Sony Sports 1
 https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 #EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sports",Sony Sports 1 HD
 https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sports",Sony Sports 2
 https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 #EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sports",Sony Sports 2 HD
 https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sports",Sony Sports 3 Hindi
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sports",Sony Sports 3 Hindi HD
 https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sports",Sony Sports 4 Tamil
@@ -321,6 +324,7 @@ https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1798171
 https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sports",Sony Sports 5
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sports",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 group-title="FM Radio",Radio Mirchi 98.3
