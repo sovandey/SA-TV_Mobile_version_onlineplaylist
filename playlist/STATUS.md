@@ -1,14 +1,18 @@
-## SA-TV channel check - 2026-12-24 22:31 UTC
+## SA-TV channel check - 2026-12-25 03:40 UTC
 
-- Working links: **539 / 676**
-- Replaced automatically: **0**
+- Working links: **538 / 676**
+- Replaced automatically: **1**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **110**
+- Still failing from the test server: **113**
+
+### Replaced automatically
+- Utsav Plus
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- SNB Cinema
 - Sananda BD
 - Bengali Beats
 - Dhoom Music Bangla
@@ -31,7 +35,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Duronto TV
 - Ekattor TV
 - Ekhon TV
+- Ekushey TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -58,7 +64,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Mastiii
+- Colors
+- Gangaur TV
 - Powran Media
 - Sony YAY2!
 - WOW Kidz (720p)
@@ -67,40 +74,39 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
-- The Movie Club (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - SRK TV (1080p)
 - Cartoon Network HD
+- AIR FM Gold
+- AIR FM Rainbow
 - M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
+- Star Bharat HD
 - Zee Cafe
 - Sony SAB
 - The Q TV
 - TLC (India)
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - SRK Live Movies
 - Zing
 - 9X Jalwa
-- DS9 Music
+- Gangaur
 - MTV Local
 - Only Music
-- Sana Plus
-- SSLC Music
 - Steelbird Music
+- Awaaz India TV
 - HNN 24x7
+- India Daily 24x7
 - KBC News
-- MKN News
-- MunsifTV
-- NDTV 24x7
-- Network10
-- Oscar Movies Bhojpuri
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
