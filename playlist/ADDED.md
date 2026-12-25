@@ -1,34 +1,13 @@
-## SA-TV: wanted channels added - 2026-12-20 07:51 UTC
+## SA-TV: wanted channels added - 2026-12-25 14:50 UTC
 
 - Wanted: **106**
-- Added, link tested and works: **1**
-- Added but NOT verified (include_unverified): **16**
-- Already in the playlist (skipped): **80**
+- Added, link tested and works: **0**
+- Added but NOT verified (include_unverified): **0**
+- Already in the playlist (skipped): **97**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
 - No link found in iptv-org (not added): **9**
 - Exact duplicate lines removed: **0**
-
-### Added (tested)
-- Star Gold Select
-
-### Added but not verified
-- Zee TV HD
-- Star Gold 2 HD
-- Star Gold Select HD
-- Zee Cinema HD
-- &pictures HD
-- &Xplor HD
-- MTV HD
-- EPIC Parivar
-- Sony Entertainment Television
-- Anmol Cinema
-- Sony MAX 1
-- Star Gold
-- Star Gold 2
-- Star Gold Romance
-- Star Gold Thrills
-- MTV
 
 ### Already in the playlist
 - Aaj Tak
@@ -71,11 +50,13 @@
 - DD National
 - DD National HD
 - EPIC Bharat
+- EPIC Parivar
 - &TV
 - &TV HD
 - Shemaroo TV
 - Shemaroo Umang
 - Sony Pal
+- Sony Entertainment Television
 - Sony Entertainment Television HD
 - Sony SAB
 - Sony SAB HD
@@ -85,7 +66,9 @@
 - Star Plus HD
 - Star Utsav
 - Zee TV
+- Zee TV HD
 - ALL Time MOVIES
+- Anmol Cinema
 - B4U Kadak
 - B4U Movies
 - Colors Cineplex
@@ -99,16 +82,29 @@
 - Sony MAX
 - Sony MAX HD
 - Sony MAX 2
+- Sony MAX 1
 - Sony Wah
+- Star Gold
 - Star Gold HD
+- Star Gold 2
+- Star Gold 2 HD
+- Star Gold Select
+- Star Gold Select HD
+- Star Gold Romance
+- Star Gold Thrills
 - Star Utsav Movies
 - Zee Bollywood
 - Zee Cinema
+- Zee Cinema HD
 - &pictures
+- &pictures HD
+- &Xplor HD
 - 9XM
 - B4U Music
 - EPIC Music
 - Mastiii
+- MTV
+- MTV HD
 - Zing
 - Zoom
 
@@ -130,5 +126,5 @@
 - Shemaroo Bollywood  ->  Bollywood
 
 ### Debug
-- iptv-org names read: **4068**
+- iptv-org names read: **3521**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
