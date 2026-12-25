@@ -1,18 +1,17 @@
-## SA-TV channel check - 2026-12-25 14:52 UTC
+## SA-TV channel check - 2026-12-25 20:19 UTC
 
-- Working links: **560 / 679**
+- Working links: **550 / 681**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **99**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **107**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
 - Sananda BD
-- Sananda WB
+- Ananda Barta
 - Bengali Beats
-- Dhoom Music Bangla
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -42,6 +41,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - NAN TV
 - News 24
 - Nexus TV
+- SA TV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -58,7 +58,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- ALL Time MOVIES
+- Colors Cineplex
+- Gangaur TV
 - Powran Media
 - Sony YAY2!
 - WOW Kidz (720p)
@@ -72,7 +73,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Cartoon Network HD
+- AIR FM Gold
 - M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
@@ -85,11 +88,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Hindi Movie Classic 24
 - Zing
 - 9X Jalwa
+- Gangaur
 - Only Music
+- SSLC Music
 - Steelbird Music
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
+- NDTV 24x7
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
@@ -107,3 +113,5 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Star Gold Romance
 - Star Gold Thrills
 - MTV
+- Sun Bangla
+- nick bangla
