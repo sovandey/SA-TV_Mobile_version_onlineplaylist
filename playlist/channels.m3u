@@ -947,6 +947,10 @@ https://toffee-obiramtv.emonsa4.workers.dev/sony-sab-hd.m3u8
 #EXTINF:-1 tvg-id="TheQTV.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_q_tv.png" group-title="Hindi",The Q TV
 https://ay-obiram.emonsa4.workers.dev/theq.m3u8
 #EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="Hindi",TLC (India)
+http://45.251.32.131:8096/TLC/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="Hindi",TLC (India)
+http://45.251.32.131:8096/TLC_HD/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="Hindi",TLC (India)
 https://ay-obiram.emonsa4.workers.dev/tlc-hd.m3u8
 #EXTINF:-1 tvg-id="History TV18 HD Hindi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/alone_by_history.png" group-title="Hindi",History TV18 HD Hindi
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/HistoryTV18HD.m3u8
