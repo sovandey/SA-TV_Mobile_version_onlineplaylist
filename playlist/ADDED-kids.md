@@ -1,12 +1,12 @@
-## SA-TV: wanted channels added - 2026-12-22 05:36 UTC
+## SA-TV: wanted channels added - 2026-12-25 14:50 UTC
 
 - Wanted: **30**
 - Added, link tested and works: **0**
 - Added but NOT verified (include_unverified): **0**
-- Already in the playlist (skipped): **11**
+- Already in the playlist (skipped): **10**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **19**
+- No link found in iptv-org (not added): **20**
 - Exact duplicate lines removed: **0**
 
 ### Already in the playlist
@@ -17,7 +17,6 @@
 - Disney Channel
 - Disney Junior
 - Discovery Kids
-- Sony YAY
 - Nickelodeon
 - EPIC Kids
 - Disney Channel HD
@@ -29,6 +28,7 @@
 - Nick Sonic
 - Hungama
 - Super Hungama
+- Sony YAY
 - Chutti TV
 - Gubbare
 - Kushi TV
@@ -47,11 +47,12 @@
 - Nick  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
 - Nick HD+  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
 - Super Hungama  ->  Super!
-- Baby TV  ->  BabyTV Latin America, BabyTV MENA, BabyTV Turkiye
+- Sony YAY  ->  Sony Yay!
+- Baby TV  ->  BabyTV Latin America, BabyTV MENA, BabyTV Netherlands
 - Nickelodeon (Nick)  ->  Nickelodeon, Nickelodeon HD
 - Nickelodeon Sonic (Sonic)  ->  Nickelodeon, Nickelodeon HD
 - Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon, Nickelodeon HD
 
 ### Debug
-- iptv-org names read: **3685**
+- iptv-org names read: **3657**
 - first names: 3ABN Kids, 4 Fun Kids, 4Kids TV, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, Afarin Baxcha
