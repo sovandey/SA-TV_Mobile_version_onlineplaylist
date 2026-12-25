@@ -1,4 +1,4 @@
-## SA-TV Bangladesh sync - 2026-12-25 16:42 UTC
+## SA-TV Bangladesh sync - 2026-12-25 21:59 UTC
 
 - Channels in iptv-org's Bangladesh list: **35**
 - Already in your playlist: **30**
@@ -11,9 +11,9 @@
 - ATN Bangla
 - Bangla Vision
 - DBC News
-- Disney International HD
 - Ekhon TV
 - Green TV
+- My TV
 - NAN TV
 - Nexus TV
 - NTV
