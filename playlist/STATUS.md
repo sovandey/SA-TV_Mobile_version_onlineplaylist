@@ -1,23 +1,23 @@
-## SA-TV channel check - 2026-12-26 17:03 UTC
+## SA-TV channel check - 2026-12-26 21:10 UTC
 
-- Working links: **553 / 681**
+- Working links: **549 / 681**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **106**
+- Still failing from the test server: **108**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Ten TV Prime
+- BHI Channel
 - Sananda BD
-- Sananda WB
 - Matri Bhumi TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
 - NTV
 - Asian TV
+- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
@@ -35,7 +35,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
-- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -46,7 +45,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - NTV Europe
-- RTV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -62,9 +60,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5 HD
 - Friends FM 91.9
 - Aaj Tak
+- CNBC Awaaz
 - ET Now Swadesh
 - Colors Cineplex
 - Network Payyanur
+- Powran Media
 - Sony YAY2!
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -73,10 +73,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -93,7 +95,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
-- Oscar Movies Bhojpuri
+- TNP News
 - BBC History
 - Madani Channel Bangla
 - Zee TV HD
