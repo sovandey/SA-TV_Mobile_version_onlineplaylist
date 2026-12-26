@@ -1,17 +1,18 @@
-## SA-TV channel check - 2026-12-26 09:13 UTC
+## SA-TV channel check - 2026-12-26 17:03 UTC
 
-- Working links: **550 / 681**
+- Working links: **553 / 681**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **107**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **106**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Khushboo Bangla SD
+- Ten TV Prime
 - Sananda BD
-- JTV Bangla
+- Sananda WB
+- Matri Bhumi TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -23,6 +24,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
 - Channel 16
 - Channel 24
 - Channel I
@@ -33,6 +35,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -43,7 +46,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - NTV Europe
-- SA TV
+- RTV
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -60,13 +63,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Sony Pal
-- Star Utsav
-- Colors Cineplex Bollywood
-- Colors Cineplex Superhits
-- Sony Wah
-- Star Utsav Movies
-- Powran Media
+- Colors Cineplex
+- Network Payyanur
 - Sony YAY2!
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -78,7 +76,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Manoranjan TV (576p)
 - Cartoon Network HD
 - Travelxp 4K HDR
 - Pocket Films
@@ -92,11 +89,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zing
 - 9X Jalwa
 - Only Music
-- Tunes 6
+- SSLC Music
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
+- Oscar Movies Bhojpuri
 - BBC History
+- Madani Channel Bangla
 - Zee TV HD
 - Star Gold 2 HD
 - Star Gold Select HD
