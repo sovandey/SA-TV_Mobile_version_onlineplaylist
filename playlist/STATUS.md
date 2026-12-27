@@ -1,14 +1,22 @@
-## SA-TV channel check - 2026-12-26 21:10 UTC
+## SA-TV channel check - 2026-12-27 03:07 UTC
 
-- Working links: **549 / 681**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **108**
+- Working links: **513 / 682**
+- Replaced automatically: **4**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **135**
+
+### Replaced automatically
+- Zee Bollywood
+- Discovery Channel HD
+- Discovery Science
+- Zee TV HD
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
+- Raatdin Bangla
+- Sangeet Bangla SD
 - BHI Channel
 - Sananda BD
 - Matri Bhumi TV
@@ -17,7 +25,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Bangla Vision
 - NTV
 - Asian TV
-- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
@@ -35,6 +42,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
 - Green TV
 - Independent TV
@@ -47,6 +55,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - NTV Europe
 - Somoy TV
 - Star News
+- Star Sports 1 HD
+- Star Sports 2 HD
+- DD CRICKET HD
+- A SPORTS HD
 - Sony Sports 1
 - Sony Sports 1 HD
 - Sony Sports 2
@@ -60,45 +72,66 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5 HD
 - Friends FM 91.9
 - Aaj Tak
-- CNBC Awaaz
 - ET Now Swadesh
 - Colors Cineplex
+- Mastiii
+- Gangaur TV
 - Network Payyanur
 - Powran Media
+- Pogo
+- Sony Yay1!
 - Sony YAY2!
+- Nick India
+- PLANET FUN HD
+- LTN FAMILY HD
+- KIDS ZONE
+- BBC CBEEBIES
+- JIM JAM
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
+- The Movie Club (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - Cartoon Network HD
-- M3U World 4k
+- AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
+- Colors HD
 - &TV HD
 - Zee Cafe
+- Kadak
 - Sony SAB
 - The Q TV
-- Zee Bollywood
+- Colors Cineplex HD
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
 - 9X Jalwa
+- DS9 Music
+- Gangaur
+- MTV Local
 - Only Music
+- Sana Plus
 - SSLC Music
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
-- TNP News
+- MunsifTV
+- Network10
+- Discovery Turbo
+- Animal Planet HD
+- Sony BBC Earth HD
+- RT Hindi
 - BBC History
 - Madani Channel Bangla
-- Zee TV HD
 - Star Gold 2 HD
 - Star Gold Select HD
 - Zee Cinema HD
