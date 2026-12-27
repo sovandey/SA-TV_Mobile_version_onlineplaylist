@@ -111,10 +111,10 @@ http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 #EXTINF:-1 tvg-id="local.13a774fd5195" group-title="Indian Bengali",Jtv Classic
 http://103.67.97.46/0.ts
-#EXTINF:-1 tvg-id="local.matri-bhumi-tv" group-title="Bangladesh",Matri Bhumi TV
-http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="local.matri-bhumi-tv" group-title="Bangladesh",Matri Bhumi TV 
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="local.matri-bhumi-tv" group-title="Bangladesh",Matri Bhumi TV
+http://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" group-title="Indian Bengali",Spondon
 https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
 #EXTINF:-1 tvg-id="Spondon.in" group-title="Indian Bengali",Spondon
@@ -1301,9 +1301,9 @@ http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Hindi",Discovery Channel HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/MaxDigitalTV/DiscoveryHD.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Hindi",Discovery Science
-http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Hindi",Discovery Science
 http://maxotts.maxdigitaltv.com/x-media/C90/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Hindi",Discovery Science
+http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/osCVMop.png" group-title="Hindi",Discovery Turbo
 http://maxotts.maxdigitaltv.com/x-media/C89/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Hindi",Animal Planet HD

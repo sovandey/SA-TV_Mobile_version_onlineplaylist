@@ -1,18 +1,16 @@
-## SA-TV channel check - 2026-12-27 12:16 UTC
+## SA-TV channel check - 2026-12-27 19:17 UTC
 
-- Working links: **557 / 687**
+- Working links: **555 / 687**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
+- Reordered (working link moved first): **2**
 - Still failing from the test server: **106**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Jalsha Movies
-- BHI Channel
-- Ten TV Prime
 - Sananda BD
-- Matri Bhumi TV
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -39,7 +37,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jamuna TV
 - Mohona TV
-- My TV
 - Nagorik TV
 - NAN TV
 - News 24
@@ -60,7 +57,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Colors Cineplex
 - Powran Media
 - Sony YAY2!
 - WOW Kidz (720p)
@@ -70,11 +66,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
+- Disney Junior
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
@@ -82,20 +79,23 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - Colors Cineplex HD
+- Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
 - 9X Jalwa
 - 7S Music
+- DS9 Music
 - Only Music
 - SSLC Music
 - Bharat AtoZ
-- Global India
 - HNN 24x7
+- India Daily 24x7
 - KBC News
 - NDTV 24x7
 - BBC History
 - Madani Channel Bangla
+- Zee TV HD
 - Star Gold 2 HD
 - Star Gold Select HD
 - Zee Cinema HD
@@ -111,6 +111,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Star Gold Romance
 - Star Gold Thrills
 - MTV
-- Disney International HD
 - Sun Bangla
 - nick bangla
+- Zee Bangla Sonar
