@@ -1,4 +1,4 @@
-## SA-TV Bangladesh sync - 2026-12-27 15:28 UTC
+## SA-TV Bangladesh sync - 2026-12-27 20:48 UTC
 
 - Channels in iptv-org's Bangladesh list: **36**
 - Already in your playlist: **31**
@@ -17,4 +17,4 @@
 - NAN TV
 - Nexus TV
 - NTV
-- RTV
+- Zee Bangla Sonar
