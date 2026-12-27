@@ -1386,3 +1386,6 @@ http://58.147.140.106:8000/play/a0bi/index.m3u8
 http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NickBangla.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nick-bangla-26fef2ac19.png" group-title="Indian Bengali",nick bangla
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
+# --- Bangladesh channels from iptv-org 2026-12-27 ---
+#EXTINF:-1 tvg-id="ZeeBanglaSonar.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540" group-title="Bangladesh",Zee Bangla Sonar
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8
