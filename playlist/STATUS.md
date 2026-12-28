@@ -1,24 +1,16 @@
-## SA-TV channel check - 2026-12-28 00:23 UTC
+## SA-TV channel check - 2026-12-28 10:32 UTC
 
-- Working links: **548 / 687**
+- Working links: **559 / 687**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **111**
+- Still failing from the test server: **100**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Amar Bangla
-- Amar Bangla Digital
-- ZB Cinema
 - Sananda BD
-- Sananda WB
-- Mon Bangla
-- ZillarBarta News
 - Bengali Beats
-- ZB Bhakti
-- ZB Cartoon (1080p)
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -50,7 +42,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nexus TV
 - Somoy TV
 - Star News
-- ZB Cartoon
 - Sony Sports 1
 - Sony Sports 1 HD
 - Sony Sports 2
@@ -63,9 +54,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5
 - Sony Sports 5 HD
 - Friends FM 91.9
-- Aaj Tak HD
 - Aaj Tak
 - ET Now Swadesh
+- Powran Media
 - Sony YAY2!
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -74,6 +65,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
@@ -88,18 +80,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- 9X Jalwa
-- 7S Music
 - DS9 Music
 - Only Music
 - SSLC Music
-- Bharat AtoZ
-- BT TV
 - HNN 24x7
 - India Daily 24x7
 - KBC News
+- News 11 Bharat
 - BBC History
-- Madani Channel Bangla
 - Zee TV HD
 - Star Gold 2 HD
 - Star Gold Select HD
@@ -116,6 +104,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Star Gold Romance
 - Star Gold Thrills
 - MTV
+- Disney International HD
 - Sun Bangla
 - nick bangla
 - Zee Bangla Sonar
