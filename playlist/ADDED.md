@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-25 14:50 UTC
+## SA-TV: wanted channels added - 2026-12-28 14:52 UTC
 
 - Wanted: **106**
 - Added, link tested and works: **0**
@@ -122,9 +122,7 @@
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - Jantantra  ->  Jantantra TV
 - Zee News HD  ->  Zee News
-- Action Cinema  ->  Cinema
-- Shemaroo Bollywood  ->  Bollywood
 
 ### Debug
-- iptv-org names read: **3521**
+- iptv-org names read: **1978**
 - first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
