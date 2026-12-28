@@ -1,29 +1,36 @@
-## SA-TV channel check - 2026-12-28 14:55 UTC
+## SA-TV channel check - 2026-12-28 21:47 UTC
 
-- Working links: **561 / 689**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **103**
+- Working links: **544 / 690**
+- Replaced automatically: **1**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **117**
+
+### Replaced automatically
+- Hindi Hits HD
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
 - Sananda BD
+- Ananda Barta
 - Bengali Beats
+- Sonar Bangla
 - ATN Bangla
 - Bangla Vision
 - NTV
+- Ananda TV
 - Asian TV
+- ATN Bangla UK
 - ATN News
 - Bangla TV
 - Bijoy TV
 - BTV Chattogram
 - BTV National
 - BTV News
-- Channel 16
 - Channel 24
 - Channel I
+- Channel S
 - DBC News
 - Deepto TV
 - Desh TV
@@ -31,15 +38,19 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Ekattor TV
 - Ekhon TV
 - Enter TV
+- G TV
 - Global TV
-- Green TV
 - Independent TV
+- Jago News 24
 - Jamuna TV
+- ME TV
 - Mohona TV
+- My TV
 - Nagorik TV
 - NAN TV
 - News 24
 - Nexus TV
+- NTV Europe
 - Somoy TV
 - Star News
 - Sony Sports 1
@@ -56,42 +67,48 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Colors Cineplex
-- Gangaur TV
+- ALL Time MOVIES
 - Sony YAY2!
+- Nick Pluto TV
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
+- B4U Kadak (1080p)
 - B4U Hindi (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Cartoon Network HD
-- AIR FM Gold
+- Vividh Bharati
 - M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - &TV HD
 - Zee Cafe
+- Indywood TV
 - Sony SAB
 - The Q TV
-- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
+- MBC Bollywood
+- Paigham Television
 - Zing
+- DS9 Music
 - Only Music
 - SSLC Music
+- C-10
+- Har Khabar
 - HNN 24x7
-- India Daily 24x7
 - KBC News
-- NDTV 24x7
-- News 11 Bharat
+- Non Stop Bharat
+- Apna Punjab TV
+- Punjabi Music
 - BBC History
+- Safari TV (480p)
 - Zee TV HD
 - Star Gold 2 HD
 - Star Gold Select HD
