@@ -1399,3 +1399,8 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
 # --- Bangladesh channels from iptv-org 2026-12-27 ---
 #EXTINF:-1 tvg-id="ZeeBanglaSonar.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540" group-title="Bangladesh",Zee Bangla Sonar
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8
+# --- FM Radio stations added 2026-12-28 ---
+#EXTINF:-1 tvg-logo="https://dt89je83l7epy.cloudfront.net/images/RADIO_817824.jpg" group-title="FM Radio",Akashvani Kolkata
+https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol01/air065_Auto.m3u8
+#EXTINF:-1 tvg-logo="https://dt89je83l7epy.cloudfront.net/images/RADIO_480353.jpg" group-title="FM Radio",Akashvani Kolkata
+https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8

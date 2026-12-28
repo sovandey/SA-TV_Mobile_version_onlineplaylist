@@ -1,11 +1,14 @@
-## SA-TV: FM radio stations - 2026-12-17 19:17 UTC
+## SA-TV: FM radio stations - 2026-12-28 14:53 UTC
 
 - Wanted: **14**
-- Added, stream tested and works: **0**
+- Added, stream tested and works: **1**
 - Added but NOT verified (include_unverified): **0**
 - Already in the playlist (skipped): **9**
 - Found but no stream answers from the test server (not added): **0**
-- Not found in radio-browser: **5**
+- Not found in radio-browser: **4**
+
+### Added (tested)
+- Akashvani Kolkata
 
 ### Already in the playlist
 - Radio City 91.1
@@ -22,5 +25,4 @@
 - Radio Nasha 94.3
 - Ishq FM 104.8
 - 107.8 Power FM (Bengali)
-- Akashvani Kolkata
 - Friends FM 91.9 FM (Bengali)
