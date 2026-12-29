@@ -1,4 +1,4 @@
-## SA-TV channel check - 2026-12-29 05:06 UTC
+## SA-TV channel check - 2026-12-29 14:07 UTC
 
 - Working links: **557 / 691**
 - Replaced automatically: **0**
@@ -9,11 +9,7 @@
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Amar Bangla
-- Amar Bangla Digital
 - Sananda BD
-- Sananda WB
-- Mon Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -50,6 +46,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nexus TV
 - NTV Europe
 - Somoy TV
+- SRK
 - Star News
 - Sony Sports 1
 - Sony Sports 1 HD
@@ -71,11 +68,15 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Horror Nights (1080p)
 - Zee Dil Se (1080p)
 - B4U Hindi (1080p)
+- Bollygold (1080p)
+- NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- SRK TV (1080p)
 - Cartoon Network HD
 - Travelxp 4K HDR
 - Pocket Films
@@ -86,14 +87,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
+- SRK Live Movies
 - Zing
-- DS9 Music
 - Only Music
-- SSLC Music
-- Bharat AtoZ
+- GTC News
 - HNN 24x7
 - KBC News
-- Baallee
+- MKN News
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
