@@ -1,14 +1,21 @@
-## SA-TV channel check - 2026-12-29 14:07 UTC
+## SA-TV channel check - 2026-12-29 21:40 UTC
 
-- Working links: **557 / 691**
-- Replaced automatically: **0**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **106**
+- Working links: **525 / 691**
+- Replaced automatically: **3**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **132**
+
+### Replaced automatically
+- SSLC Music
+- Discovery Science
+- Animal Planet HD
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Jalsha Movies
+- SNB Cinema
 - Sananda BD
 - Bengali Beats
 - ATN Bangla
@@ -38,6 +45,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jago News 24
 - Jamuna TV
+- ME TV
 - Mohona TV
 - My TV
 - Nagorik TV
@@ -48,6 +56,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Somoy TV
 - SRK
 - Star News
+- Star Sports 1 HD
+- Star Sports 2 HD
+- DD CRICKET HD
+- A SPORTS HD
 - Sony Sports 1
 - Sony Sports 1 HD
 - Sony Sports 2
@@ -62,7 +74,17 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Pogo
+- Sony Yay1!
 - Sony YAY2!
+- Discovery Kids
+- Nick India
+- PLANET FUN HD
+- LTN FAMILY HD
+- KIDS ZONE
+- BBC CBEEBIES
+- KARTOON CHANNEL
+- JIM JAM
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -78,22 +100,31 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Hindi (576p)
 - SRK TV (1080p)
 - Cartoon Network HD
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
+- Colors HD
 - &TV HD
 - Zee Cafe
 - Sony SAB
 - The Q TV
+- Star Gold HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - SRK Live Movies
 - Zing
+- NH BollyRaga
 - Only Music
-- GTC News
+- Steelbird Music
 - HNN 24x7
+- India Daily 24x7
 - KBC News
 - MKN News
+- NDTV 24x7
+- Discovery Turbo
+- Sony BBC Earth HD
+- RT Hindi
 - BBC History
 - Zee TV HD
 - Star Gold 2 HD
