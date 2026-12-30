@@ -826,10 +826,10 @@ http://163.61.226.31:9981/stream/channelid/889274687?profile=pass
 https://fta.ektv.in/live/351/master.m3u8
 #EXTINF:-1 group-title="Hindi" tvg-id="QTV.in@SD",Q TV (576p)
 https://fta.ektv.in/live/25/master.m3u8
-#EXTINF:-1 group-title="Hindi" tvg-id="UniqueTV.in@SD",Unique TV (576p)
-https://fta.ektv.in/live/688/master.m3u8
 #EXTINF:-1 tvg-id="UniqueTV.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png" group-title="Kids",Unique TV (576p)
 https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
+#EXTINF:-1 group-title="Hindi" tvg-id="UniqueTV.in@SD",Unique TV (576p)
+https://fta.ektv.in/live/688/master.m3u8
 #EXTINF:-1 group-title="Hindi" tvg-id="MTV.in@SD",MTV (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 # --- Kids channels added 2026-12-07 ---

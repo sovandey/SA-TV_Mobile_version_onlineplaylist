@@ -1,9 +1,9 @@
-## SA-TV channel check - 2026-12-30 13:18 UTC
+## SA-TV channel check - 2026-12-30 23:04 UTC
 
-- Working links: **534 / 696**
+- Working links: **532 / 696**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **126**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **128**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -67,7 +67,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- DD Bihar
+- Colors Cineplex
 - Pogo
 - Sony Yay1!
 - Sony YAY2!
@@ -88,11 +88,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
+- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - SRK TV (1080p)
 - Cartoon Network HD
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
@@ -107,10 +109,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - SRK Live Movies
 - Zing
 - Only Music
+- Bharat AtoZ
 - HNN 24x7
+- India News
 - KBC News
-- Zee Hindustan
-- Pitaara Comedy
 - Discovery Turbo
 - Sony BBC Earth HD
 - RT Hindi
