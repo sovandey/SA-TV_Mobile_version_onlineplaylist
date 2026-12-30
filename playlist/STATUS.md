@@ -1,23 +1,15 @@
-## SA-TV channel check - 2026-12-30 03:56 UTC
+## SA-TV channel check - 2026-12-30 13:18 UTC
 
-- Working links: **522 / 695**
-- Replaced automatically: **1**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **139**
-
-### Replaced automatically
-- NK TV Bangla
+- Working links: **534 / 696**
+- Replaced automatically: **0**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **126**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Amar Bangla
-- Amar Bangla Digital
-- SNB Cinema
 - Sananda BD
-- Sananda WB
-- Mon Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -28,6 +20,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ATN News
 - Bangla TV
 - Bijoy TV
+- Boishakhi TV
 - BTV Chattogram
 - BTV National
 - BTV News
@@ -56,7 +49,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Somoy TV
 - SRK
 - Star News
-- Thikana
 - Star Sports 1 HD
 - Star Sports 2 HD
 - DD CRICKET HD
@@ -75,8 +67,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Gangaur TV
-- Powran Media
+- DD Bihar
 - Pogo
 - Sony Yay1!
 - Sony YAY2!
@@ -88,8 +79,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BBC CBEEBIES
 - KARTOON CHANNEL
 - JIM JAM
-- Nick Pluto TV
-- Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -102,11 +91,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - SRK TV (1080p)
 - Cartoon Network HD
-- AIR FM Gold
-- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
@@ -120,13 +106,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Hindi Movie Classic 24
 - SRK Live Movies
 - Zing
-- Gangaur
 - Only Music
-- Steelbird Music
 - HNN 24x7
 - KBC News
-- MKN News
-- NDTV 24x7
+- Zee Hindustan
+- Pitaara Comedy
 - Discovery Turbo
 - Sony BBC Earth HD
 - RT Hindi
