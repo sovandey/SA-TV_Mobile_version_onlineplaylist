@@ -1,22 +1,23 @@
-## SA-TV channel check - 2026-12-29 21:40 UTC
+## SA-TV channel check - 2026-12-30 03:56 UTC
 
-- Working links: **525 / 691**
-- Replaced automatically: **3**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **132**
+- Working links: **522 / 695**
+- Replaced automatically: **1**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **139**
 
 ### Replaced automatically
-- SSLC Music
-- Discovery Science
-- Animal Planet HD
+- NK TV Bangla
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
+- Amar Bangla
+- Amar Bangla Digital
 - SNB Cinema
 - Sananda BD
+- Sananda WB
+- Mon Bangla
 - Bengali Beats
 - ATN Bangla
 - Bangla Vision
@@ -45,7 +46,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Independent TV
 - Jago News 24
 - Jamuna TV
-- ME TV
 - Mohona TV
 - My TV
 - Nagorik TV
@@ -56,6 +56,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Somoy TV
 - SRK
 - Star News
+- Thikana
 - Star Sports 1 HD
 - Star Sports 2 HD
 - DD CRICKET HD
@@ -74,6 +75,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Gangaur TV
+- Powran Media
 - Pogo
 - Sony Yay1!
 - Sony YAY2!
@@ -85,6 +88,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BBC CBEEBIES
 - KARTOON CHANNEL
 - JIM JAM
+- Nick Pluto TV
+- Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -94,13 +99,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
 - Zee South Flix (1080p)
-- Colors Cineplex (576p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
 - SRK TV (1080p)
 - Cartoon Network HD
-- M3U World 4k
+- AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
@@ -114,11 +120,10 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Hindi Movie Classic 24
 - SRK Live Movies
 - Zing
-- NH BollyRaga
+- Gangaur
 - Only Music
 - Steelbird Music
 - HNN 24x7
-- India Daily 24x7
 - KBC News
 - MKN News
 - NDTV 24x7
