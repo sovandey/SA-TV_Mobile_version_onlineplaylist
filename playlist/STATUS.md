@@ -1,9 +1,9 @@
-## SA-TV channel check - 2026-12-31 01:29 UTC
+## SA-TV channel check - 2026-12-31 09:57 UTC
 
-- Working links: **534 / 696**
+- Working links: **537 / 696**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **0**
-- Still failing from the test server: **128**
+- Reordered (working link moved first): **1**
+- Still failing from the test server: **124**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -47,7 +47,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Nexus TV
 - NTV Europe
 - Somoy TV
-- SRK
 - Star News
 - Star Sports 1 HD
 - Star Sports 2 HD
@@ -67,8 +66,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Colors Cineplex
-- Powran Media
 - Pogo
 - Sony Yay1!
 - Sony YAY2!
@@ -80,6 +77,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BBC CBEEBIES
 - KARTOON CHANNEL
 - JIM JAM
+- Nick Pluto TV
+- Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -92,27 +91,24 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- SRK TV (1080p)
 - Cartoon Network HD
-- Radio City 91.1
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
 - &TV HD
 - Zee Cafe
+- Kadak
 - Sony SAB
 - The Q TV
 - Star Gold HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
-- SRK Live Movies
 - Zing
 - Only Music
-- Bharat AtoZ
 - HNN 24x7
-- India News
 - KBC News
+- NDTV 24x7
 - Discovery Turbo
 - Sony BBC Earth HD
 - RT Hindi
