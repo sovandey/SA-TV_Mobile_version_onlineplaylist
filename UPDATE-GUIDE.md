@@ -344,3 +344,9 @@ Kivabe kaj kore: app "Allow" chapa user der phone theke prottek ~5 minute e ekta
 - Prottek stop er por player ekhon 12 second video jomiye tarpor chole (age 5 second), tai bar bar atke na.
 - Stream 2 minute e 3 bar atkale app nijei **Slow internet mode** chalu kore (shobcheye kom quality, beshi buffer), ekbar prottek app start e. Quality menu theke bondho kora jay.
 - Stream e shudhu ekta quality thakle kom quality nei: er jonno kom quality er alada link lagbe.
+
+## 33. Fixed38: New Year 2027 logo
+- Sob jaygay notun logo: app icon (adaptive + purano phone + round), TV banner, splash, header, TV menu, watermark, radio screen.
+- Splash animation: logo zoom-in, breathing, sona-r rong er shine, sona-r sparkle uthe twinkle kore, 3 ta firework phate.
+- Notun logo er jonno ei file gulo replace hoy: `drawable-nodpi/satv_logo.jpg`, `satv_splash.jpg`, `tv_banner.png`, `ic_launcher_fg.png`, `mipmap-*/ic_launcher*.png`, `values/ic_bg.xml`, `LogoAnim.kt`.
+- Purano Christmas logo e phirte `SA-TV_Fixed36_christmas_logo.zip` er file gulo abar upload koro.
