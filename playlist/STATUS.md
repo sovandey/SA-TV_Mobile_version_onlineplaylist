@@ -1,16 +1,21 @@
-## SA-TV channel check - 2026-12-31 09:57 UTC
+## SA-TV channel check - 2026-12-31 19:11 UTC
 
-- Working links: **537 / 696**
+- Working links: **533 / 696**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **124**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **130**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
+- Zee Bangla HD
 - Jalsha Movies
+- Raatdin Bangla
 - Sananda BD
+- JTV Bangla
+- Jtv Classic
 - Bengali Beats
+- Akhon Kolkata (478p)
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -20,7 +25,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - ATN News
 - Bangla TV
 - Bijoy TV
-- Boishakhi TV
 - BTV Chattogram
 - BTV National
 - BTV News
@@ -66,6 +70,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
+- Dangal
+- Powran Media
 - Pogo
 - Sony Yay1!
 - Sony YAY2!
@@ -92,12 +98,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
 - &TV HD
 - Zee Cafe
-- Kadak
 - Sony SAB
 - The Q TV
 - Star Gold HD
