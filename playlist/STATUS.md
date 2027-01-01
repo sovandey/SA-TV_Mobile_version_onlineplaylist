@@ -1,19 +1,18 @@
-## SA-TV channel check - 2027-01-01 04:29 UTC
+## SA-TV channel check - 2027-01-01 10:27 UTC
 
-- Working links: **516 / 697**
+- Working links: **531 / 703**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **141**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **137**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
-- Raatdin Bangla
 - Ten TV Prime
 - Sananda BD
+- Colors Bangla
 - Bengali Beats
-- Akhon Kolkata (478p)
 - ATN Bangla
 - Bangla Vision
 - NTV
@@ -73,8 +72,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- ALL Time MOVIES
-- Mastiii
+- Colors Cineplex
+- Gangaur TV
 - Powran Media
 - Sony Yay1!
 - Sony YAY2!
@@ -96,12 +95,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Bollygold (1080p)
 - NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
-- The Movie Club (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
 - Cartoon Network HD
+- AIR FM Gold
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
@@ -115,16 +114,13 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- DS9 Music
-- MTV Local
+- Gangaur
 - Only Music
-- Sana Plus
-- Bharat AtoZ
+- Tunes 6
 - HNN 24x7
 - KBC News
-- MunsifTV
-- Network10
 - Pardesi TV
+- Punjabi Music
 - Discovery Turbo
 - Sony BBC Earth HD
 - RT Hindi
