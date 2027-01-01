@@ -1,4 +1,4 @@
-## SA-TV: wanted channels added - 2026-12-22 05:36 UTC
+## SA-TV: wanted channels added - 2027-01-01 04:27 UTC
 
 - Wanted: **24**
 - Added, link tested and works: **0**
@@ -44,24 +44,24 @@
 ### Categories (group-title) found in the main list
 - News: 99
 - Religious: 49
-- Entertainment: 24
+- Entertainment: 26
 - Movies: 22
 - General: 20
 - Music: 19
-- Undefined: 15
+- Undefined: 14
+- Documentary: 6
+- Sports: 5
 - Culture: 5
-- Sports: 4
+- Lifestyle: 4
+- Kids: 4
 - Education: 3
 - Business: 3
-- Kids: 3
 - Legislative: 3
-- Lifestyle: 2
-- Documentary: 2
 
 ### Similar names found in iptv-org (rename the wanted name to match exactly, then run again)
 - Epic Crimes  ->  Epic Crimes
 - Zee Horror Nights  ->  Zee Horror Nights
 
 ### Debug
-- iptv-org names read: **3549**
-- first names: 7X Music, 9X Jalwa, 9XM, &TV International, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK, Aastha Bhajan
+- iptv-org names read: **3533**
+- first names: 7X Music, 9X Jalwa, 9XM, &TV International, A Sports, Aadinath TV, Aaj Ki Khabar, Aaj Tak, Aaj Tak HD, Aastha, Aastha HD, Aastha UK
