@@ -1,15 +1,16 @@
-## SA-TV channel check - 2027-01-01 01:45 UTC
+## SA-TV channel check - 2027-01-01 04:29 UTC
 
-- Working links: **534 / 696**
+- Working links: **516 / 697**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **1**
-- Still failing from the test server: **130**
+- Reordered (working link moved first): **2**
+- Still failing from the test server: **141**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
 - Jalsha Movies
 - Raatdin Bangla
+- Ten TV Prime
 - Sananda BD
 - Bengali Beats
 - Akhon Kolkata (478p)
@@ -25,6 +26,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BTV Chattogram
 - BTV National
 - BTV News
+- Channel 1
+- Channel 16
 - Channel 24
 - Channel I
 - Channel S
@@ -37,6 +40,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Enter TV
 - G TV
 - Global TV
+- Green TV
 - Independent TV
 - Jago News 24
 - Jamuna TV
@@ -47,6 +51,8 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - News 24
 - Nexus TV
 - NTV Europe
+- RTV
+- SA TV
 - Somoy TV
 - Star News
 - Star Sports 1 HD
@@ -67,9 +73,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Friends FM 91.9
 - Aaj Tak
 - ET Now Swadesh
-- Gangaur TV
+- ALL Time MOVIES
+- Mastiii
 - Powran Media
-- Pogo
 - Sony Yay1!
 - Sony YAY2!
 - Discovery Kids
@@ -90,11 +96,11 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Bollygold (1080p)
 - NH BollyFlix (1080p)
 - Shemaroo Filmi Gaane (1080p)
+- The Movie Club (1080p)
 - Zee South Flix (1080p)
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
-- Gangaur TV (1080p)
 - Cartoon Network HD
 - Travelxp 4K HDR
 - Pocket Films
@@ -104,16 +110,20 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - Star Gold HD
+- Colors Cineplex HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- Gangaur
+- DS9 Music
+- MTV Local
 - Only Music
-- Tunes 6
+- Sana Plus
 - Bharat AtoZ
 - HNN 24x7
 - KBC News
+- MunsifTV
+- Network10
 - Pardesi TV
 - Discovery Turbo
 - Sony BBC Earth HD
@@ -138,3 +148,4 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sun Bangla
 - nick bangla
 - Zee Bangla Sonar
+- Rupashi Bangla TV
