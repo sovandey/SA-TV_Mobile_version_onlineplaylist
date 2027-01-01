@@ -1419,3 +1419,6 @@ https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8
 # --- Bangladesh channels from iptv-org 2026-12-28 ---
 #EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png" group-title="Bangladesh",Rupashi Bangla TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
+# --- Kids channels added 2027-01-01 ---
+#EXTINF:-1 tvg-id="BabyTV.uk@UK" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids",Baby TV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8

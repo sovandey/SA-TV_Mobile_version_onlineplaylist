@@ -1,13 +1,16 @@
-## SA-TV: wanted channels added - 2026-12-25 14:50 UTC
+## SA-TV: wanted channels added - 2027-01-01 04:27 UTC
 
 - Wanted: **30**
-- Added, link tested and works: **0**
+- Added, link tested and works: **1**
 - Added but NOT verified (include_unverified): **0**
 - Already in the playlist (skipped): **10**
 - Skipped, its only link is already used by another channel: **0**
 - Link found but no link works from the test server (not added): **0**
-- No link found in iptv-org (not added): **20**
+- No link found in iptv-org (not added): **19**
 - Exact duplicate lines removed: **0**
+
+### Added (tested)
+- Baby TV
 
 ### Already in the playlist
 - Pogo
@@ -33,7 +36,6 @@
 - Gubbare
 - Kushi TV
 - ETV Bal Bharat
-- Baby TV
 - Nickelodeon (Nick)
 - Nickelodeon Sonic (Sonic)
 - Hungama TV
@@ -48,11 +50,10 @@
 - Nick HD+  ->  Nick Jr., Nick Jr. Arabia, Nick Jr. Club
 - Super Hungama  ->  Super!
 - Sony YAY  ->  Sony Yay!
-- Baby TV  ->  BabyTV Latin America, BabyTV MENA, BabyTV Netherlands
-- Nickelodeon (Nick)  ->  Nickelodeon, Nickelodeon HD
-- Nickelodeon Sonic (Sonic)  ->  Nickelodeon, Nickelodeon HD
-- Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon, Nickelodeon HD
+- Nickelodeon (Nick)  ->  Nickelodeon
+- Nickelodeon Sonic (Sonic)  ->  Nickelodeon
+- Nickelodeon HD+ (Nick HD+)  ->  Nickelodeon
 
 ### Debug
-- iptv-org names read: **3657**
-- first names: 3ABN Kids, 4 Fun Kids, 4Kids TV, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, Afarin Baxcha
+- iptv-org names read: **3631**
+- first names: 3ABN Kids, 4 Fun Kids, 9Go!, 13 Kids, 90's Kids, 90s Kids TV 2, 123TV, A+ Kids, ABC Entertains, ABC Kids, Afarin Baxcha, Afarin TV
