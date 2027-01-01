@@ -1,9 +1,9 @@
-## SA-TV channel check - 2027-01-01 10:27 UTC
+## SA-TV channel check - 2027-01-01 19:11 UTC
 
-- Working links: **531 / 703**
+- Working links: **534 / 703**
 - Replaced automatically: **0**
 - Reordered (working link moved first): **0**
-- Still failing from the test server: **137**
+- Still failing from the test server: **135**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
@@ -71,10 +71,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5 HD
 - Friends FM 91.9
 - Aaj Tak
+- CNBC Awaaz
 - ET Now Swadesh
-- Colors Cineplex
-- Gangaur TV
-- Powran Media
+- ALL Time MOVIES
 - Sony Yay1!
 - Sony YAY2!
 - Discovery Kids
@@ -85,8 +84,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BBC CBEEBIES
 - KARTOON CHANNEL
 - JIM JAM
-- Nick Pluto TV
-- Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
 - Zee Horror Nights (1080p)
@@ -99,8 +96,9 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Mango (576p)
 - Cartoon Network HD
-- AIR FM Gold
+- M3U World 4k
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
@@ -109,14 +107,14 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony SAB
 - The Q TV
 - Star Gold HD
-- Colors Cineplex HD
 - Zee Bollywood
+- Bollywood Movies
 - & Pictures
 - Hindi Movie Classic 24
 - Zing
-- Gangaur
 - Only Music
 - Tunes 6
+- Bharat AtoZ
 - HNN 24x7
 - KBC News
 - Pardesi TV
