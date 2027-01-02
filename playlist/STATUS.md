@@ -1,14 +1,13 @@
-## SA-TV channel check - 2027-01-02 09:43 UTC
+## SA-TV channel check - 2027-01-02 17:39 UTC
 
-- Working links: **530 / 703**
+- Working links: **526 / 703**
 - Replaced automatically: **0**
-- Reordered (working link moved first): **2**
-- Still failing from the test server: **135**
+- Reordered (working link moved first): **0**
+- Still failing from the test server: **143**
 
 ### Still failing (no working link found)
 Some may be India/Bangladesh-only and still work for your users. Remove or replace them in `playlist/channels.m3u` if they are really dead.
 
-- Zee Bangla HD
 - Jalsha Movies
 - Ten TV Prime
 - Sananda BD
@@ -55,6 +54,7 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - RTV
 - SA TV
 - Somoy TV
+- SRK
 - Star News
 - Star Sports 1 HD
 - Star Sports 2 HD
@@ -72,9 +72,12 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Sony Sports 5
 - Sony Sports 5 HD
 - Friends FM 91.9
+- Aaj Tak HD
 - Aaj Tak
 - ET Now Swadesh
 - ALL Time MOVIES
+- Gangaur TV
+- Powran Media
 - Sony Yay1!
 - Sony YAY2!
 - Discovery Kids
@@ -85,7 +88,6 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - BBC CBEEBIES
 - KARTOON CHANNEL
 - JIM JAM
-- Nick Pluto TV
 - Nick en Español
 - WOW Kidz (720p)
 - WOW Kidz Tamil (720p)
@@ -99,25 +101,31 @@ Some may be India/Bangladesh-only and still work for your users. Remove or repla
 - Goldmines 2 (576p)
 - Goldmines Bollywood (576p)
 - Goldmines Hindi (576p)
+- Gangaur TV (1080p)
+- SRK TV (1080p)
 - Cartoon Network HD
+- AIR FM Gold
+- AIR FM Rainbow
 - Travelxp 4K HDR
 - Pocket Films
 - Colors HD
 - &TV HD
 - Zee Cafe
+- DD Bharati
 - Sony SAB
 - The Q TV
 - Star Gold HD
 - Zee Bollywood
 - & Pictures
 - Hindi Movie Classic 24
+- SRK Live Movies
 - Zing
 - DS9 Music
+- Gangaur
 - Only Music
+- Awaaz India TV
 - HNN 24x7
 - KBC News
-- NDTV 24x7
-- Pardesi TV
 - Discovery Turbo
 - Sony BBC Earth HD
 - RT Hindi
